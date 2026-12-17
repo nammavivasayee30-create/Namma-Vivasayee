@@ -1,0 +1,932 @@
+{
+  "checked": "2026-10-12",
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "level": "central",
+      "category": "income",
+      "sort": 10,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://pmkisan.gov.in",
+      "sources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2275744&reg=3&lang=1"
+      ],
+      "verify": true,
+      "en": {
+        "title": "PM-KISAN income support",
+        "summary": "₹6,000 a year for every eligible farmer family, paid straight into the bank account.",
+        "benefit": "₹6,000 a year in three instalments of ₹2,000, paid by direct benefit transfer to an Aadhaar-seeded bank account. The 23rd instalment was paid on 20 June 2026.",
+        "eligibility": "Farmer families who own cultivable land. Not eligible: income-tax payers, government and PSU employees, and holders of constitutional posts.",
+        "documents": "Land records entered on the PM-KISAN portal, an Aadhaar-linked bank account, and e-KYC (OTP, fingerprint or face).",
+        "how": "Register at pmkisan.gov.in, in the PM-KISAN app or at a Common Service Centre (CSC), and complete e-KYC.",
+        "note": "The date of the 24th instalment has not been officially announced. Ignore messages that give a date without an official source."
+      },
+      "ta": {
+        "title": "பிஎம்-கிசான் வருமான உதவி",
+        "summary": "தகுதியுள்ள ஒவ்வொரு விவசாயக் குடும்பத்திற்கும் ஆண்டுக்கு ₹6,000, நேரடியாக வங்கிக் கணக்கில் செலுத்தப்படும்.",
+        "benefit": "ஆண்டுக்கு ₹6,000, ₹2,000 வீதம் மூன்று தவணைகளாக, Aadhaar இணைக்கப்பட்ட வங்கிக் கணக்கிற்கு நேரடிப் பயன் பரிமாற்றம் மூலம் செலுத்தப்படும். 23-வது தவணை 20 ஜூன் 2026 அன்று செலுத்தப்பட்டது.",
+        "eligibility": "பயிர் செய்யக்கூடிய நிலம் வைத்துள்ள விவசாயக் குடும்பங்கள். தகுதி இல்லாதவர்கள்: வருமான வரி செலுத்துபவர்கள், அரசு மற்றும் பொதுத்துறை (PSU) ஊழியர்கள், அரசியலமைப்புப் பதவி வகிப்பவர்கள்.",
+        "documents": "PM-KISAN இணையதளத்தில் பதிவான நில ஆவணங்கள், ஆதாருடன் இணைந்த வங்கிக் கணக்கு, e-KYC (OTP, கைரேகை அல்லது முகம்).",
+        "how": "pmkisan.gov.in, PM-KISAN செயலி அல்லது பொது சேவை மையத்தில் (CSC) பதிவு செய்து e-KYC-ஐ முடிக்கவும்.",
+        "note": "24-வது தவணையின் தேதி அதிகாரப்பூர்வமாக அறிவிக்கப்படவில்லை. அதிகாரப்பூர்வ ஆதாரம் இல்லாமல் தேதி சொல்லும் செய்திகளை நம்ப வேண்டாம்."
+      }
+    },
+    {
+      "id": "pmfby",
+      "level": "central",
+      "category": "insurance",
+      "sort": 20,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://pmfby.gov.in",
+      "sources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&reg=48&lang=2"
+      ],
+      "en": {
+        "title": "Crop insurance (PMFBY)",
+        "summary": "Low-premium insurance for notified crops against drought, flood, cyclone, pests and other losses.",
+        "benefit": "You pay at most 2% of the sum insured for kharif, 1.5% for rabi food and oilseed crops, and 5% for commercial and horticulture crops; the government pays the rest. Covers yield loss, prevented sowing (up to 25% of the sum insured) and post-harvest loss for 14 days.",
+        "eligibility": "All farmers, including tenants and sharecroppers, growing notified crops in notified areas. Farmers with crop loans are enrolled through their bank; others can join by choice.",
+        "documents": "Land records, or a tenancy agreement or sowing certificate, Aadhaar and bank account details. The exact list depends on the state.",
+        "how": "Enrol at pmfby.gov.in, your bank, a Common Service Centre or through an insurance agent before the season's last date. Helpline: 14447.",
+        "note": "In Tamil Nadu the scheme runs in 37 districts in 2026-27. Check your village's notified crops and last date at the Agricultural Extension Centre."
+      },
+      "ta": {
+        "title": "பயிர்க் காப்பீடு (PMFBY)",
+        "summary": "வறட்சி, வெள்ளம், புயல், பூச்சி மற்றும் பிற இழப்புகளுக்கு எதிராக அறிவிக்கப்பட்ட பயிர்களுக்குக் குறைந்த கட்டணக் காப்பீடு.",
+        "benefit": "காப்பீட்டுத் தொகையில் காரீஃப் பயிருக்கு அதிகபட்சம் 2%, ராபி உணவு மற்றும் எண்ணெய் வித்துப் பயிருக்கு 1.5%, வணிக மற்றும் தோட்டக்கலைப் பயிருக்கு 5% மட்டும் நீங்கள் செலுத்துவீர்கள்; மீதியை அரசு செலுத்தும். மகசூல் இழப்பு, விதைக்க முடியாமை (காப்பீட்டுத் தொகையில் 25% வரை), அறுவடைக்குப் பின் 14 நாள் இழப்பு ஆகியவற்றுக்குக் காப்பீடு உண்டு.",
+        "eligibility": "அறிவிக்கப்பட்ட பகுதிகளில் அறிவிக்கப்பட்ட பயிர் செய்யும் குத்தகைதாரர், பங்குச் சாகுபடியாளர் உட்பட அனைத்து விவசாயிகளும். பயிர்க் கடன் உள்ள விவசாயிகள் வங்கி மூலம் சேர்க்கப்படுவர்; மற்றவர்கள் விருப்பப்படி சேரலாம்.",
+        "documents": "நில ஆவணம், அல்லது குத்தகை ஒப்பந்தம் அல்லது விதைப்புச் சான்று, ஆதார், வங்கிக் கணக்கு விவரங்கள். சரியான பட்டியல் மாநிலத்தைப் பொறுத்தது.",
+        "how": "பருவத்தின் கடைசி தேதிக்கு முன் pmfby.gov.in, உங்கள் வங்கி, பொது சேவை மையம் அல்லது காப்பீட்டு முகவர் மூலம் சேரவும். உதவி எண்: 14447.",
+        "note": "தமிழ்நாட்டில் 2026-27-இல் இத்திட்டம் 37 மாவட்டங்களில் செயல்படுகிறது. உங்கள் கிராமத்துக்கு அறிவிக்கப்பட்ட பயிர்கள், கடைசி தேதியை வேளாண் விரிவாக்க மையத்தில் தெரிந்துகொள்ளுங்கள்."
+      }
+    },
+    {
+      "id": "kcc",
+      "level": "central",
+      "category": "credit",
+      "sort": 30,
+      "department": "Ministry of Agriculture & Farmers Welfare, RBI and NABARD",
+      "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004",
+      "sources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004&reg=3&lang=1"
+      ],
+      "en": {
+        "title": "Kisan Credit Card (KCC) crop loans",
+        "summary": "Short-term crop loans at an effective 4% interest when you repay on time.",
+        "benefit": "Crop loans at 7% interest come down to an effective 4% with the 3% prompt-repayment incentive. The interest-subsidised limit is ₹5 lakh (raised from ₹3 lakh in 2025-26). Loans up to ₹2 lakh need no collateral.",
+        "eligibility": "Owner farmers, tenant farmers, oral lessees, sharecroppers, self-help groups and joint liability groups.",
+        "documents": "A one-page KCC form, land records and crop details.",
+        "how": "Apply at any commercial bank, regional rural bank or cooperative bank.",
+        "note": "The same official note also mentions the older ₹3 lakh limit for the 3% incentive. Confirm the limit that applies to you with your bank."
+      },
+      "verify": true,
+      "ta": {
+        "title": "கிசான் கடன் அட்டை (KCC) பயிர்க் கடன்",
+        "summary": "சரியான நேரத்தில் திருப்பிச் செலுத்தினால் 4% பயனுள்ள வட்டியில் குறுகிய காலப் பயிர்க் கடன்.",
+        "benefit": "7% வட்டியிலான பயிர்க் கடன், 3% உடனடித் திருப்பிச் செலுத்தும் ஊக்கத்தொகையால் 4% ஆகக் குறைகிறது. வட்டி மானிய வரம்பு ₹5 லட்சம் (2025-26-இல் ₹3 லட்சத்திலிருந்து உயர்த்தப்பட்டது). ₹2 லட்சம் வரையிலான கடனுக்கு அடமானம் தேவையில்லை.",
+        "eligibility": "நில உரிமையாளர் விவசாயிகள், குத்தகை விவசாயிகள், வாய்மொழிக் குத்தகைதாரர்கள், பங்குச் சாகுபடியாளர்கள், சுய உதவிக் குழுக்கள், கூட்டுப் பொறுப்புக் குழுக்கள்.",
+        "documents": "ஒரு பக்க KCC விண்ணப்பம், நில ஆவணம், பயிர் விவரங்கள்.",
+        "how": "எந்த வணிக வங்கி, மண்டல ஊரக வங்கி அல்லது கூட்டுறவு வங்கியிலும் விண்ணப்பிக்கலாம்.",
+        "note": "அதே அதிகாரப்பூர்வ குறிப்பில் 3% ஊக்கத்தொகைக்கான பழைய ₹3 லட்சம் வரம்பும் குறிப்பிடப்பட்டுள்ளது. உங்களுக்குப் பொருந்தும் வரம்பை உங்கள் வங்கியிடம் உறுதிசெய்துகொள்ளுங்கள்."
+      }
+    },
+    {
+      "id": "pm-kusum",
+      "level": "central",
+      "category": "energy",
+      "sort": 40,
+      "department": "Ministry of New & Renewable Energy",
+      "link": "https://pmkusum.mnre.gov.in",
+      "sources": [
+        "https://mnre.gov.in/en/pradhan-mantri-kisan-urja-suraksha-evam-utthaan-mahabhiyaan-pm-kusum/",
+        "https://renewablewatch.in/2026/03/31/mnre-extends-timelines-for-projects-under-pm-kusum-scheme/"
+      ],
+      "verify": true,
+      "en": {
+        "title": "PM-KUSUM solar pumps",
+        "summary": "Subsidy for solar irrigation pumps and for solarising existing grid pumps.",
+        "benefit": "For standalone solar pumps up to 7.5 HP and for solarising grid-connected pumps: 30% from the Centre, at least 30% from the state, and the farmer pays at most 40%. With a bank loan the farmer may pay as little as 10% upfront.",
+        "eligibility": "Farmers without grid power (standalone pumps) or with grid-connected pumps (solarisation). Larger solar plants are open to farmers, groups, cooperatives, panchayats and FPOs.",
+        "documents": "Land records, Aadhaar, bank details and the pump connection details (for solarisation).",
+        "how": "Apply through the state agency. In Tamil Nadu, apply to the Agricultural Engineering Department (see the Chief Minister's solar pump scheme).",
+        "note": "In March 2026 the ministry extended deadlines only for projects sanctioned by 31 December 2025: individual pumps had to be installed by 30 September 2026 and feeder-level solar plants by 31 March 2027. PM-KUSUM 2.0 is proposed but not yet approved, so new applications may not be open — ask the Agricultural Engineering Department first."
+      },
+      "ta": {
+        "title": "PM-KUSUM சூரிய சக்தி பம்புகள்",
+        "summary": "சூரிய சக்திப் பாசன பம்புகளுக்கும், உள்ள மின் பம்புகளைச் சூரிய சக்திக்கு மாற்றவும் மானியம்.",
+        "benefit": "7.5 HP வரையிலான தனி சூரிய சக்தி பம்புகளுக்கும், மின் இணைப்புள்ள பம்புகளைச் சூரிய சக்திக்கு மாற்றவும்: மத்திய அரசு 30%, மாநில அரசு குறைந்தது 30%, விவசாயி அதிகபட்சம் 40% செலுத்துவார். வங்கிக் கடனுடன் விவசாயி முன்பணமாக 10% மட்டும் செலுத்தலாம்.",
+        "eligibility": "மின் இணைப்பு இல்லாத விவசாயிகள் (தனி பம்பு) அல்லது மின் இணைப்புள்ள பம்பு வைத்திருப்பவர்கள் (சூரிய சக்திக்கு மாற்றம்). பெரிய சூரிய மின் நிலையங்களுக்கு விவசாயிகள், குழுக்கள், கூட்டுறவுகள், ஊராட்சிகள், FPO-கள் விண்ணப்பிக்கலாம்.",
+        "documents": "நில ஆவணம், ஆதார், வங்கி விவரங்கள், பம்பு மின் இணைப்பு விவரங்கள் (சூரிய சக்திக்கு மாற்ற).",
+        "how": "மாநில அமைப்பு மூலம் விண்ணப்பிக்கவும். தமிழ்நாட்டில் வேளாண் பொறியியல் துறையிடம் விண்ணப்பிக்கவும் (முதலமைச்சரின் சூரிய சக்தி பம்புத் திட்டத்தைப் பார்க்கவும்).",
+        "note": "மார்ச் 2026-ல் அமைச்சகம் 31 டிசம்பர் 2025-க்குள் அனுமதி பெற்ற திட்டங்களுக்கு மட்டுமே காலக்கெடுவை நீட்டித்தது: தனிநபர் பம்புகள் 30 செப்டம்பர் 2026-க்குள்ளும், ஃபீடர் அளவிலான சோலார் மின் நிலையங்கள் 31 மார்ச் 2027-க்குள்ளும் நிறுவப்பட வேண்டும். PM-KUSUM 2.0 முன்மொழியப்பட்டுள்ளது, ஆனால் இன்னும் ஒப்புதல் கிடைக்கவில்லை, எனவே புதிய விண்ணப்பங்கள் திறந்திருக்காமல் இருக்கலாம் — முதலில் வேளாண் பொறியியல் துறையிடம் கேளுங்கள்."
+      }
+    },
+    {
+      "id": "soil-health-card",
+      "level": "central",
+      "category": "soil",
+      "sort": 50,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://soilhealth.dac.gov.in",
+      "sources": [
+        "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=155036&ModuleId=3&reg=48&lang=2"
+      ],
+      "en": {
+        "title": "Soil Health Card",
+        "summary": "Free soil test and a card that tells you how much fertilizer your crop needs.",
+        "benefit": "Your soil is tested free of cost and you get a card with nutrient levels and fertilizer advice for your crops.",
+        "eligibility": "All farmers.",
+        "documents": "Your name, survey number and mobile number. Samples are usually collected by department staff after harvest.",
+        "how": "Contact the Agricultural Extension Centre or soil testing lab, or see soilhealth.dac.gov.in. In Tamil Nadu you can download your card from the Tamil Mann Valam service."
+      },
+      "ta": {
+        "title": "மண் வள அட்டை",
+        "summary": "இலவச மண் பரிசோதனையும், உங்கள் பயிருக்கு எவ்வளவு உரம் தேவை என்று சொல்லும் அட்டையும்.",
+        "benefit": "உங்கள் மண் இலவசமாகப் பரிசோதிக்கப்பட்டு, சத்து அளவுகளும் உங்கள் பயிர்களுக்கான உர ஆலோசனையும் கொண்ட அட்டை கிடைக்கும்.",
+        "eligibility": "அனைத்து விவசாயிகளும்.",
+        "documents": "உங்கள் பெயர், சர்வே எண், கைபேசி எண். பொதுவாக அறுவடைக்குப் பின் துறைப் பணியாளர்கள் மண் மாதிரிகளைச் சேகரிப்பார்கள்.",
+        "how": "வேளாண் விரிவாக்க மையம் அல்லது மண் பரிசோதனை ஆய்வகத்தைத் தொடர்புகொள்ளவும், அல்லது soilhealth.dac.gov.in-ஐப் பார்க்கவும். தமிழ்நாட்டில் தமிழ் மண் வளம் சேவையில் உங்கள் அட்டையைப் பதிவிறக்கலாம்."
+      }
+    },
+    {
+      "id": "pdmc-micro-irrigation",
+      "level": "central",
+      "category": "irrigation",
+      "sort": 60,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://pdmc.da.gov.in",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9732_20260829_12330401.pdf"
+      ],
+      "en": {
+        "title": "Per Drop More Crop (drip and sprinkler)",
+        "summary": "Central assistance for drip and sprinkler irrigation, topped up by states.",
+        "benefit": "55% assistance for small and marginal farmers and 45% for other farmers. States may add more — Tamil Nadu raises it to 100% and 75%.",
+        "eligibility": "Up to 5 hectares per farmer. The same land can get help again only after 7 years.",
+        "documents": "Land records, Aadhaar and bank details.",
+        "how": "Apply through the state horticulture or agriculture department, or at pdmc.da.gov.in."
+      },
+      "ta": {
+        "title": "ஒவ்வொரு துளிக்கும் அதிக பயிர் (சொட்டு நீர் மற்றும் தெளிப்பு நீர்)",
+        "summary": "சொட்டு நீர், தெளிப்பு நீர்ப் பாசனத்துக்கு மத்திய அரசு உதவி; மாநிலங்கள் கூடுதலாக வழங்கும்.",
+        "benefit": "சிறு, குறு விவசாயிகளுக்கு 55% உதவி, மற்ற விவசாயிகளுக்கு 45%. மாநிலங்கள் கூடுதலாக வழங்கலாம் — தமிழ்நாடு இதை 100% மற்றும் 75% ஆக உயர்த்துகிறது.",
+        "eligibility": "ஒரு விவசாயிக்கு 5 ஹெக்டேர் வரை. அதே நிலத்துக்கு 7 ஆண்டுகளுக்குப் பிறகே மீண்டும் உதவி கிடைக்கும்.",
+        "documents": "நில ஆவணம், ஆதார், வங்கி விவரங்கள்.",
+        "how": "மாநிலத் தோட்டக்கலை அல்லது வேளாண் துறை மூலம், அல்லது pdmc.da.gov.in-இல் விண்ணப்பிக்கவும்."
+      }
+    },
+    {
+      "id": "farm-mechanisation",
+      "level": "central",
+      "category": "machinery",
+      "sort": 70,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://agrimachinery.nic.in",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202679916301.pdf",
+        "https://aed.tn.gov.in/en/schemes/agricultural-mechanisation/sub-mission-on-agricultural-mechanization/"
+      ],
+      "en": {
+        "title": "Farm machinery subsidy (SMAM)",
+        "summary": "Subsidy on tractors, tillers, harvesters and other machines, and on custom hiring centres.",
+        "benefit": "40% of the machine cost for general farmers and 50% for SC/ST, small, marginal and women farmers. In Tamil Nadu small and marginal SC/ST farmers get an extra 20%. Custom hiring centres get 40% of the project cost and village farm machinery banks get 80%.",
+        "eligibility": "Individual farmers, farmer groups, FPOs and custom hiring centre operators.",
+        "documents": "Aadhaar, land records, bank passbook, photo, and caste or small/marginal farmer certificate where it applies.",
+        "how": "Apply to the Assistant Executive Engineer, Agricultural Engineering Department, or on agrimachinery.nic.in. In the Uzhavan app this is under input booking → farm machinery."
+      },
+      "ta": {
+        "title": "பண்ணை இயந்திர மானியம் (SMAM)",
+        "summary": "டிராக்டர், பவர் டில்லர், அறுவடை இயந்திரம் மற்றும் பிற இயந்திரங்களுக்கும், வாடகை இயந்திர மையங்களுக்கும் மானியம்.",
+        "benefit": "பொது விவசாயிகளுக்கு இயந்திர விலையில் 40%, SC/ST, சிறு, குறு மற்றும் பெண் விவசாயிகளுக்கு 50%. தமிழ்நாட்டில் சிறு, குறு SC/ST விவசாயிகளுக்கு கூடுதலாக 20% கிடைக்கும். வாடகை இயந்திர மையங்களுக்கு திட்டச் செலவில் 40%, கிராம பண்ணை இயந்திர வங்கிகளுக்கு 80% கிடைக்கும்.",
+        "eligibility": "தனிப்பட்ட விவசாயிகள், விவசாயக் குழுக்கள், FPO-கள், வாடகை இயந்திர மைய நடத்துநர்கள்.",
+        "documents": "ஆதார், நில ஆவணம், வங்கிக் கணக்குப் புத்தகம், புகைப்படம், பொருந்தினால் சாதிச் சான்று அல்லது சிறு/குறு விவசாயி சான்று.",
+        "how": "வேளாண் பொறியியல் துறை உதவி செயற்பொறியாளரிடம் அல்லது agrimachinery.nic.in-இல் விண்ணப்பிக்கவும். Uzhavan செயலியில் இது இடுபொருள் முன்பதிவு → பண்ணை இயந்திரங்கள் பகுதியில் உள்ளது."
+      }
+    },
+    {
+      "id": "pkvy-organic",
+      "level": "central",
+      "category": "organic",
+      "sort": 80,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://www.jaivikkheti.in",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025106657801.pdf"
+      ],
+      "en": {
+        "title": "Organic farming (PKVY)",
+        "summary": "Support for groups of farmers who switch to certified organic farming.",
+        "benefit": "₹31,500 per hectare over 3 years: ₹15,000 for organic inputs (paid to the farmer), ₹4,500 for marketing, ₹3,000 for certification and ₹9,000 for training.",
+        "eligibility": "Farmers with up to 2 hectares who join a 20-hectare cluster and get PGS-India certification.",
+        "documents": "Land records, Aadhaar and bank details.",
+        "how": "Join a cluster through the Agricultural Extension Centre."
+      },
+      "ta": {
+        "title": "இயற்கை வேளாண்மை (PKVY)",
+        "summary": "சான்றளிக்கப்பட்ட இயற்கை வேளாண்மைக்கு மாறும் விவசாயக் குழுக்களுக்கு உதவி.",
+        "benefit": "3 ஆண்டுகளில் ஹெக்டேருக்கு ₹31,500: இயற்கை இடுபொருட்களுக்கு ₹15,000 (விவசாயிக்கு வழங்கப்படும்), சந்தைப்படுத்தலுக்கு ₹4,500, சான்றிதழுக்கு ₹3,000, பயிற்சிக்கு ₹9,000.",
+        "eligibility": "20 ஹெக்டேர் தொகுப்பில் சேர்ந்து PGS-India சான்றிதழ் பெறும், 2 ஹெக்டேர் வரை நிலமுள்ள விவசாயிகள்.",
+        "documents": "நில ஆவணம், ஆதார், வங்கி விவரங்கள்.",
+        "how": "வேளாண் விரிவாக்க மையம் மூலம் ஒரு தொகுப்பில் சேரவும்."
+      }
+    },
+    {
+      "id": "nmnf-natural-farming",
+      "level": "central",
+      "category": "organic",
+      "sort": 90,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://naturalfarming.dac.gov.in",
+      "sources": [
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155019&reg=3&lang=2"
+      ],
+      "en": {
+        "title": "National Mission on Natural Farming",
+        "summary": "Incentive for farmers who take up natural farming in a cluster.",
+        "benefit": "₹4,000 per acre per year for 2 years, for up to 1 acre per farmer, with training and bio-input resource centres.",
+        "eligibility": "Farmers in clusters chosen by the state.",
+        "documents": "Aadhaar, land records and bank details.",
+        "how": "Join a cluster at the start of a season through the Agricultural Extension Centre."
+      },
+      "ta": {
+        "title": "தேசிய இயற்கை வேளாண்மை இயக்கம்",
+        "summary": "தொகுப்பாக இயற்கை வேளாண்மை செய்யும் விவசாயிகளுக்கு ஊக்கத்தொகை.",
+        "benefit": "2 ஆண்டுகளுக்கு ஆண்டுக்கு ஏக்கருக்கு ₹4,000, ஒரு விவசாயிக்கு 1 ஏக்கர் வரை; பயிற்சியும் உயிர் இடுபொருள் மையங்களும் உண்டு.",
+        "eligibility": "மாநிலம் தேர்ந்தெடுத்த தொகுப்புகளில் உள்ள விவசாயிகள்.",
+        "documents": "ஆதார், நில ஆவணம், வங்கி விவரங்கள்.",
+        "how": "பருவத்தின் தொடக்கத்தில் வேளாண் விரிவாக்க மையம் மூலம் ஒரு தொகுப்பில் (கிளஸ்டர்) சேருங்கள்."
+      }
+    },
+    {
+      "id": "aif",
+      "level": "central",
+      "category": "credit",
+      "sort": 100,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://agriinfra.dac.gov.in",
+      "sources": [
+        "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154999&reg=3&lang=2"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Agriculture Infrastructure Fund",
+        "summary": "Cheaper loans for warehouses, cold storage, sorting and other post-harvest units.",
+        "benefit": "3% a year interest subvention on loans up to ₹2 crore for up to 7 years, with the interest rate capped at 9%, and a credit guarantee whose fee is paid by the government.",
+        "eligibility": "Farmers, FPOs, primary agricultural credit societies, cooperatives, self-help group federations, agri-entrepreneurs and start-ups.",
+        "documents": "Project report, land documents, KYC and bank details.",
+        "how": "Apply at agriinfra.dac.gov.in and then through a lending bank.",
+        "note": "Loan disbursement was scheduled to end with 2025-26. Ask your bank whether new loans are still being sanctioned."
+      },
+      "ta": {
+        "title": "வேளாண் உள்கட்டமைப்பு நிதி",
+        "summary": "கிடங்கு, குளிர்பதனக் கிடங்கு, தரம் பிரித்தல் மற்றும் பிற அறுவடைக்குப் பிந்தைய அலகுகளுக்குக் குறைந்த வட்டிக் கடன்.",
+        "benefit": "₹2 கோடி வரையிலான கடனுக்கு 7 ஆண்டுகள் வரை ஆண்டுக்கு 3% வட்டி மானியம், வட்டி விகிதம் அதிகபட்சம் 9%; கடன் உத்தரவாதக் கட்டணத்தை அரசு செலுத்தும்.",
+        "eligibility": "விவசாயிகள், FPO-கள், தொடக்க வேளாண் கூட்டுறவுக் கடன் சங்கங்கள், கூட்டுறவுகள், சுய உதவிக் குழுக் கூட்டமைப்புகள், வேளாண் தொழில்முனைவோர், ஸ்டார்ட்-அப்கள்.",
+        "documents": "திட்ட அறிக்கை, நில ஆவணங்கள், KYC, வங்கி விவரங்கள்.",
+        "how": "agriinfra.dac.gov.in-இல் விண்ணப்பித்து, பின் கடன் வழங்கும் வங்கி மூலம் தொடரவும்.",
+        "note": "கடன் வழங்கல் 2025-26 உடன் முடிவதாகத் திட்டமிடப்பட்டிருந்தது. புதிய கடன்கள் இன்னும் அனுமதிக்கப்படுகின்றனவா என்று உங்கள் வங்கியிடம் கேளுங்கள்."
+      }
+    },
+    {
+      "id": "pm-dhan-dhaanya",
+      "level": "central",
+      "category": "development",
+      "sort": 110,
+      "department": "Ministry of Agriculture & Farmers Welfare and NITI Aayog",
+      "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2145146",
+      "sources": [
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2145146&reg=48&lang=2"
+      ],
+      "en": {
+        "title": "PM Dhan-Dhaanya Krishi Yojana",
+        "summary": "Brings 36 schemes together in 100 low-productivity districts for 6 years from 2025-26.",
+        "benefit": "Better irrigation, storage at panchayat and block level, crop diversification and easier credit in the selected districts.",
+        "eligibility": "Farmers in the 100 selected districts.",
+        "documents": "As required by each underlying scheme.",
+        "how": "No separate application — benefits come through the district agriculture plan and the schemes it combines."
+      },
+      "ta": {
+        "title": "பிரதம மந்திரி தன்-தான்ய கிருஷி யோஜனா",
+        "summary": "குறைந்த உற்பத்தித்திறன் உள்ள 100 மாவட்டங்களில் 2025-26 முதல் 6 ஆண்டுகளுக்கு 36 திட்டங்களை ஒன்றிணைக்கிறது.",
+        "benefit": "தேர்ந்தெடுக்கப்பட்ட மாவட்டங்களில் சிறந்த பாசனம், ஊராட்சி மற்றும் வட்டார அளவில் சேமிப்புக் கிடங்கு, பயிர்ப் பல்வகைப்படுத்தல், எளிதான கடன்.",
+        "eligibility": "தேர்ந்தெடுக்கப்பட்ட 100 மாவட்டங்களில் உள்ள விவசாயிகள்.",
+        "documents": "ஒவ்வொரு உட்திட்டத்துக்கும் தேவையானபடி.",
+        "how": "தனி விண்ணப்பம் இல்லை — மாவட்ட வேளாண் திட்டம் மற்றும் அது இணைக்கும் திட்டங்கள் மூலம் பலன்கள் கிடைக்கும்."
+      }
+    },
+    {
+      "id": "pulses-mission",
+      "level": "central",
+      "category": "crops",
+      "sort": 120,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251011663801.pdf",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251011663801.pdf",
+        "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Mission for self-reliance in pulses",
+        "summary": "Seed kits, certified seed and assured purchase of tur, urad and masoor at MSP.",
+        "benefit": "Full procurement of tur, urad and masoor at minimum support price in participating states for 4 years, free seed kits and certified seed. In Tamil Nadu: block demonstrations at ₹2,500 per hectare and certified seed support of ₹3,000–6,000 per quintal (up to 50%).",
+        "eligibility": "Pulse growers in participating states.",
+        "documents": "Aadhaar, land records and bank details.",
+        "how": "Contact the Block Agricultural Officer.",
+        "note": "The mission got no allocation in the Union Budget 2026-27; check what is available this season."
+      },
+      "ta": {
+        "title": "பருப்பு வகைகளில் தன்னிறைவு இயக்கம்",
+        "summary": "விதைத் தொகுப்புகள், சான்று விதை, துவரை, உளுந்து, மசூர் பருப்பை குறைந்தபட்ச ஆதரவு விலையில் (MSP) உறுதியான கொள்முதல்.",
+        "benefit": "பங்கேற்கும் மாநிலங்களில் 4 ஆண்டுகளுக்கு துவரை, உளுந்து, மசூர் பருப்பை குறைந்தபட்ச ஆதரவு விலையில் முழுக் கொள்முதல், இலவச விதைத் தொகுப்புகள், சான்று விதை. தமிழ்நாட்டில்: ஹெக்டேருக்கு ₹2,500-இல் வட்டார செயல்விளக்கங்கள், குவிண்டாலுக்கு ₹3,000–6,000 சான்று விதை உதவி (50% வரை).",
+        "eligibility": "பங்கேற்கும் மாநிலங்களில் பருப்பு சாகுபடி செய்யும் விவசாயிகள்.",
+        "documents": "ஆதார், நில ஆவணம், வங்கி விவரங்கள்.",
+        "how": "வட்டார வேளாண் அலுவலரைத் தொடர்புகொள்ளவும்.",
+        "note": "மத்திய பட்ஜெட் 2026-27-இல் இந்த இயக்கத்துக்கு நிதி ஒதுக்கப்படவில்லை; இந்தப் பருவத்தில் என்ன கிடைக்கிறது என்று சரிபாருங்கள்."
+      }
+    },
+    {
+      "id": "enam",
+      "level": "central",
+      "category": "market",
+      "sort": 130,
+      "department": "Ministry of Agriculture & Farmers Welfare (SFAC)",
+      "link": "https://enam.gov.in",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026413845801.pdf"
+      ],
+      "en": {
+        "title": "e-NAM online market",
+        "summary": "Sell your produce online to buyers across 1,656 mandis.",
+        "benefit": "Online bidding, payment to your bank account, trade between states and warehouse-receipt sales.",
+        "eligibility": "Farmers and FPOs selling at e-NAM mandis.",
+        "documents": "Aadhaar, bank details and mobile number.",
+        "how": "Register at enam.gov.in, in the e-NAM app or at the nearest e-NAM mandi."
+      },
+      "ta": {
+        "title": "e-NAM இணையச் சந்தை",
+        "summary": "1,656 மண்டிகளில் உள்ள வாங்குபவர்களுக்கு உங்கள் விளைபொருளை இணையத்தில் விற்கலாம்.",
+        "benefit": "இணைய ஏலம், உங்கள் வங்கிக் கணக்குக்கு நேரடிப் பணம், மாநிலங்களுக்கு இடையே வர்த்தகம், கிடங்கு ரசீது மூலம் விற்பனை.",
+        "eligibility": "e-NAM மண்டிகளில் விற்பனை செய்யும் விவசாயிகள், FPO-கள்.",
+        "documents": "ஆதார், வங்கி விவரங்கள், கைபேசி எண்.",
+        "how": "enam.gov.in, e-NAM செயலி அல்லது அருகிலுள்ள e-NAM மண்டியில் பதிவு செய்யவும்."
+      }
+    },
+    {
+      "id": "pm-kmy-pension",
+      "level": "central",
+      "category": "income",
+      "sort": 140,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://pmkmy.gov.in",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc202499390501.pdf"
+      ],
+      "en": {
+        "title": "PM Kisan Maandhan pension",
+        "summary": "₹3,000 a month pension after 60 for small and marginal farmers.",
+        "benefit": "₹3,000 a month after age 60. You pay ₹55–200 a month depending on your age when you join, and the government pays the same amount. Your spouse gets ₹1,500 a month as family pension.",
+        "eligibility": "Farmers aged 18 to 40 with up to 2 hectares of land.",
+        "documents": "Aadhaar, bank account with IFSC, mobile number, and spouse details.",
+        "how": "Join at a Common Service Centre or online at pmkmy.gov.in."
+      },
+      "ta": {
+        "title": "PM Kisan Maandhan ஓய்வூதியம்",
+        "summary": "சிறு, குறு விவசாயிகளுக்கு 60 வயதுக்குப் பின் மாதம் ₹3,000 ஓய்வூதியம்.",
+        "benefit": "60 வயதுக்குப் பின் மாதம் ₹3,000. சேரும்போது உங்கள் வயதைப் பொறுத்து மாதம் ₹55–200 நீங்கள் செலுத்த வேண்டும்; அதே தொகையை அரசும் செலுத்தும். உங்கள் வாழ்க்கைத் துணைக்குக் குடும்ப ஓய்வூதியமாக மாதம் ₹1,500 கிடைக்கும்.",
+        "eligibility": "2 ஹெக்டேர் வரை நிலமுள்ள 18 முதல் 40 வயது வரையிலான விவசாயிகள்.",
+        "documents": "ஆதார், IFSC உடன் வங்கிக் கணக்கு, கைபேசி எண், வாழ்க்கைத் துணை விவரங்கள்.",
+        "how": "பொது சேவை மையத்தில் அல்லது pmkmy.gov.in-இல் இணையம் வழியாகச் சேரவும்."
+      }
+    },
+    {
+      "id": "nlm-entrepreneurship",
+      "level": "central",
+      "category": "livestock",
+      "sort": 150,
+      "department": "Department of Animal Husbandry & Dairying",
+      "link": "https://dahd.gov.in",
+      "sources": [
+        "https://dahd.gov.in/sites/default/files/2025-04/LS418.pdf"
+      ],
+      "verify": true,
+      "en": {
+        "title": "National Livestock Mission — entrepreneurship",
+        "summary": "50% capital subsidy for poultry, sheep, goat, pig and fodder enterprises.",
+        "benefit": "50% capital subsidy up to ₹50 lakh: poultry up to ₹25 lakh, sheep and goat ₹10–50 lakh, piggery ₹15–30 lakh, fodder and silage units up to ₹50 lakh.",
+        "eligibility": "Individuals, FPOs, self-help groups, joint liability groups, farmer cooperatives and Section 8 companies.",
+        "documents": "Project report, bank loan sanction, KYC and land documents.",
+        "how": "Apply online on the National Livestock Mission portal with a bank loan.",
+        "note": "Continuation after 2025-26 is not yet confirmed — check with the Animal Husbandry Department."
+      },
+      "ta": {
+        "title": "தேசிய கால்நடை இயக்கம் — தொழில்முனைவு",
+        "summary": "கோழி, செம்மறியாடு, வெள்ளாடு, பன்றி, தீவனத் தொழில்களுக்கு 50% மூலதன மானியம்.",
+        "benefit": "₹50 லட்சம் வரை 50% மூலதன மானியம்: கோழிப் பண்ணை ₹25 லட்சம் வரை, செம்மறியாடு மற்றும் வெள்ளாடு ₹10–50 லட்சம், பன்றிப் பண்ணை ₹15–30 லட்சம், தீவனம் மற்றும் ஊறுகாய்ப்புல் (சைலேஜ்) அலகுகள் ₹50 லட்சம் வரை.",
+        "eligibility": "தனிநபர்கள், FPO-கள், சுய உதவிக் குழுக்கள், கூட்டுப் பொறுப்புக் குழுக்கள், விவசாயக் கூட்டுறவுகள், பிரிவு 8 நிறுவனங்கள்.",
+        "documents": "திட்ட அறிக்கை, வங்கிக் கடன் அனுமதி, KYC, நில ஆவணங்கள்.",
+        "how": "வங்கிக் கடனுடன் தேசிய கால்நடை இயக்க இணையதளத்தில் விண்ணப்பிக்கவும்.",
+        "note": "2025-26-க்குப் பின் தொடர்வது இன்னும் உறுதியாகவில்லை — கால்நடைப் பராமரிப்புத் துறையிடம் கேட்டுத் தெரிந்துகொள்ளுங்கள்."
+      }
+    },
+    {
+      "id": "rashtriya-gokul",
+      "level": "central",
+      "category": "livestock",
+      "sort": 160,
+      "department": "Department of Animal Husbandry & Dairying",
+      "link": "https://www.dahd.gov.in",
+      "sources": [
+        "https://pmindia.gov.in/?p=16579152",
+        "https://dahd.gov.in/sites/default/files/2026-05/AARGM2026-27-1.pdf"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Rashtriya Gokul Mission (dairy breeding)",
+        "summary": "Free artificial insemination at your door and help for better dairy breeds.",
+        "benefit": "Free artificial insemination at the farmer's doorstep, 35% one-time help for heifer rearing centres and 3% interest subvention on loans to buy high-merit heifers.",
+        "eligibility": "Dairy farmers.",
+        "documents": "Aadhaar and animal ear-tag (Pashu Aadhaar) details.",
+        "how": "Contact the veterinary dispensary or your milk society.",
+        "note": "Continued for 2026-27 on an interim approval (₹800 crore) until the scheme for the next cycle is approved."
+      },
+      "ta": {
+        "title": "ராஷ்ட்ரிய கோகுல் இயக்கம் (கறவை மாட்டு இனவிருத்தி)",
+        "summary": "வீடு தேடி இலவச செயற்கைக் கருவூட்டல், சிறந்த கறவை இனங்களுக்கு உதவி.",
+        "benefit": "விவசாயியின் வீட்டு வாசலில் இலவச செயற்கைக் கருவூட்டல், கிடேரி வளர்ப்பு மையங்களுக்கு ஒருமுறை 35% உதவி, உயர் தரக் கிடேரிகள் வாங்கும் கடனுக்கு 3% வட்டி மானியம்.",
+        "eligibility": "பால் பண்ணை விவசாயிகள்.",
+        "documents": "ஆதார், கால்நடைக் காது அடையாள வில்லை (Pashu Aadhaar) விவரங்கள்.",
+        "how": "கால்நடை மருந்தகம் அல்லது உங்கள் பால் கூட்டுறவுச் சங்கத்தைத் தொடர்புகொள்ளவும்.",
+        "note": "அடுத்த சுற்றுக்கான திட்டம் ஒப்புதல் பெறும் வரை, இடைக்கால ஒப்புதலின் கீழ் (₹800 கோடி) 2026-27-க்கு தொடர்கிறது."
+      }
+    },
+    {
+      "id": "fpo-10000",
+      "level": "central",
+      "category": "development",
+      "sort": 170,
+      "department": "Ministry of Agriculture & Farmers Welfare (SFAC, NABARD, NCDC)",
+      "link": "https://sfacindia.com",
+      "sources": [
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025228510101.pdf"
+      ],
+      "en": {
+        "title": "Farmer Producer Organisations (FPO) support",
+        "summary": "Money and handholding for registered farmer producer organisations.",
+        "benefit": "Up to ₹18 lakh per FPO over 3 years for management, a matching equity grant of ₹2,000 per farmer (up to ₹15 lakh per FPO) and a credit guarantee on loans up to ₹2 crore.",
+        "eligibility": "FPOs registered as producer companies or cooperatives.",
+        "documents": "Registration certificate, member list, bank details.",
+        "how": "Contact NABARD, SFAC or NCDC through your FPO's cluster-based business organisation."
+      },
+      "ta": {
+        "title": "உழவர் உற்பத்தியாளர் நிறுவனங்கள் (FPO) உதவி",
+        "summary": "பதிவுசெய்த உழவர் உற்பத்தியாளர் நிறுவனங்களுக்கு நிதியும் வழிகாட்டலும்.",
+        "benefit": "நிர்வாகத்துக்கு 3 ஆண்டுகளில் ஒரு FPO-க்கு ₹18 லட்சம் வரை, ஒரு விவசாயிக்கு ₹2,000 இணை பங்கு மூலதன மானியம் (ஒரு FPO-க்கு ₹15 லட்சம் வரை), ₹2 கோடி வரையிலான கடனுக்குக் கடன் உத்தரவாதம்.",
+        "eligibility": "உற்பத்தியாளர் நிறுவனங்களாக அல்லது கூட்டுறவுகளாகப் பதிவுசெய்த FPO-கள்.",
+        "documents": "பதிவுச் சான்றிதழ், உறுப்பினர் பட்டியல், வங்கி விவரங்கள்.",
+        "how": "உங்கள் FPO-வின் தொகுப்பு அடிப்படையிலான வணிக அமைப்பு (CBBO) மூலம் NABARD, SFAC அல்லது NCDC-ஐத் தொடர்புகொள்ளவும்."
+      }
+    },
+    {
+      "id": "midh-horticulture",
+      "level": "central",
+      "category": "horticulture",
+      "sort": 180,
+      "department": "Ministry of Agriculture & Farmers Welfare",
+      "link": "https://tnhorticulture.tn.gov.in/Tanhoda",
+      "sources": [
+        "https://nhb.gov.in/writereaddata/082825102800MIDH%20Guideline%202025.pdf"
+      ],
+      "en": {
+        "title": "Horticulture development (MIDH)",
+        "summary": "Subsidy for new fruit and vegetable areas, protected cultivation and post-harvest units.",
+        "benefit": "40% of the cost of new orchards and vegetable areas (50% in hill and scheduled areas), up to 2 hectares, and credit-linked subsidy for cold storage and post-harvest units.",
+        "eligibility": "Horticulture farmers, groups and entrepreneurs.",
+        "documents": "Land records, Aadhaar, bank details and photos.",
+        "how": "Apply to the block Assistant Director of Horticulture or online on the TN Horticulture portal."
+      },
+      "ta": {
+        "title": "தோட்டக்கலை வளர்ச்சி (MIDH)",
+        "summary": "புதிய பழம், காய்கறிப் பரப்பு, பசுமைக்குடில் சாகுபடி, அறுவடைக்குப் பிந்தைய அலகுகளுக்கு மானியம்.",
+        "benefit": "புதிய பழத்தோட்டங்கள் மற்றும் காய்கறிப் பரப்புச் செலவில் 40% (மலை மற்றும் பட்டியலிடப்பட்ட பகுதிகளில் 50%), 2 ஹெக்டேர் வரை; குளிர்பதனக் கிடங்கு மற்றும் அறுவடைக்குப் பிந்தைய அலகுகளுக்குக் கடன் இணைந்த மானியம்.",
+        "eligibility": "தோட்டக்கலை விவசாயிகள், குழுக்கள், தொழில்முனைவோர்.",
+        "documents": "நில ஆவணம், ஆதார், வங்கி விவரங்கள், புகைப்படங்கள்.",
+        "how": "வட்டாரத் தோட்டக்கலை உதவி இயக்குநரிடம் அல்லது TN தோட்டக்கலை இணையதளத்தில் விண்ணப்பிக்கவும்."
+      }
+    },
+    {
+      "id": "tn-mannuyir",
+      "level": "state",
+      "category": "soil",
+      "sort": 210,
+      "department": "Agriculture & Farmers Welfare Department, Tamil Nadu",
+      "link": "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details",
+      "sources": [
+        "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details",
+        "https://agritech.tnau.ac.in/pdf/IAB_e_2026_27%20(1).pdf"
+      ],
+      "en": {
+        "title": "Chief Minister's Mannuyir Kaathu Mannuyir Kaapom",
+        "summary": "Soil health scheme — green manure seed and other soil-building inputs at subsidy.",
+        "benefit": "Green manure seed at 50% of the cost or ₹70 per kg, whichever is lower, plus other soil-health components.",
+        "eligibility": "Farmers in all districts except Chennai, the Nilgiris, Coimbatore and Kanyakumari (for the green manure component).",
+        "documents": "Aadhaar, chitta and bank details.",
+        "how": "Apply at the Block Agricultural Extension Centre.",
+        "note": "Announced by the previous government (last mentioned in the interim budget of February 2026). The 2026-27 budget of 6 August 2026 started a new Soil Conservation Mission instead, so ask your Agricultural Extension Centre whether this scheme is still open."
+      },
+      "verify": true,
+      "ta": {
+        "title": "முதலமைச்சரின் மண்ணுயிர் காத்து மன்னுயிர் காப்போம்",
+        "summary": "மண்வளத் திட்டம் — பசுந்தாள் உர விதை மற்றும் பிற மண்வள இடுபொருட்கள் மானியத்தில்.",
+        "benefit": "பசுந்தாள் உர விதை விலையில் 50% அல்லது கிலோவுக்கு ₹70, இவற்றில் எது குறைவோ அது; மேலும் பிற மண்வளக் கூறுகள்.",
+        "eligibility": "சென்னை, நீலகிரி, கோயம்புத்தூர், கன்னியாகுமரி தவிர அனைத்து மாவட்ட விவசாயிகளும் (பசுந்தாள் உரக் கூறுக்கு).",
+        "documents": "ஆதார், சிட்டா, வங்கி விவரங்கள்.",
+        "how": "வட்டார வேளாண் விரிவாக்க மையத்தில் விண்ணப்பிக்கவும்.",
+        "note": "முந்தைய அரசால் அறிவிக்கப்பட்டது (கடைசியாக பிப்ரவரி 2026 இடைக்கால பட்ஜெட்டில் குறிப்பிடப்பட்டது). 6 ஆகஸ்ட் 2026 அன்று தாக்கல் செய்யப்பட்ட 2026-27 பட்ஜெட் இதற்குப் பதிலாக புதிய மண் வள பாதுகாப்பு இயக்கத்தைத் தொடங்கியது, எனவே இந்தத் திட்டம் இன்னும் நடைமுறையில் உள்ளதா என உங்கள் வேளாண் விரிவாக்க மையத்தில் கேளுங்கள்."
+      }
+    },
+    {
+      "id": "micro-irrigation",
+      "level": "state",
+      "category": "irrigation",
+      "sort": 220,
+      "department": "Horticulture & Plantation Crops Department, Tamil Nadu",
+      "link": "https://tnhorticulture.tn.gov.in/Tanhoda",
+      "sources": [
+        "https://krishnagiri.nic.in/scheme/pradhan-mantri-krishi-sinchayee-yojana/",
+        "https://thesouthfirst.com/tamilnadu/from-vetri-vivasayi-awards-to-vetri-illatharasi-home-gardens-whats-new-in-tvks-maiden-agriculture-budget/"
+      ],
+      "en": {
+        "title": "Micro irrigation — 100% / 75% subsidy",
+        "summary": "Drip and sprinkler systems free for small and marginal farmers, 75% for others.",
+        "benefit": "100% subsidy for small and marginal farmers and 75% for other farmers. ₹785 crore set aside in 2026-27 for about 95,000 farmers.",
+        "eligibility": "Up to 5 hectares per farmer; the same land can get help again only after 7 years.",
+        "documents": "Chitta and adangal, FMB sketch, Aadhaar, soil and water test reports, small/marginal farmer certificate, a registered 7-year lease for tenants, and 3 photos.",
+        "how": "Apply to the block Assistant Director of Horticulture or Agriculture, or online on the TN Horticulture portal.",
+        "note": "The 2026-27 budget confirms 100% subsidy for small and marginal farmers and 75% for others."
+      },
+      "verify": false,
+      "ta": {
+        "title": "நுண்ணீர்ப் பாசனம் — 100% / 75% மானியம்",
+        "summary": "சிறு, குறு விவசாயிகளுக்குச் சொட்டு நீர், தெளிப்பு நீர் அமைப்புகள் இலவசம், மற்றவர்களுக்கு 75%.",
+        "benefit": "சிறு, குறு விவசாயிகளுக்கு 100% மானியம், மற்ற விவசாயிகளுக்கு 75%. 2026-27-இல் சுமார் 95,000 விவசாயிகளுக்காக ₹785 கோடி ஒதுக்கப்பட்டுள்ளது.",
+        "eligibility": "ஒரு விவசாயிக்கு 5 ஹெக்டேர் வரை; அதே நிலத்துக்கு 7 ஆண்டுகளுக்குப் பிறகே மீண்டும் உதவி கிடைக்கும்.",
+        "documents": "சிட்டா, அடங்கல், FMB வரைபடம், ஆதார், மண் மற்றும் நீர்ப் பரிசோதனை அறிக்கைகள், சிறு/குறு விவசாயி சான்று, குத்தகைதாரர்களுக்குப் பதிவுசெய்த 7 ஆண்டு குத்தகை ஒப்பந்தம், 3 புகைப்படங்கள்.",
+        "how": "வட்டாரத் தோட்டக்கலை அல்லது வேளாண் உதவி இயக்குநரிடம், அல்லது TN தோட்டக்கலை இணையதளத்தில் விண்ணப்பிக்கவும்.",
+        "note": "சிறு, குறு விவசாயிகளுக்கு 100% மானியமும் மற்றவர்களுக்கு 75% மானியமும் என 2026-27 பட்ஜெட் உறுதிப்படுத்துகிறது."
+      }
+    },
+    {
+      "id": "tn-solar-pumps",
+      "level": "state",
+      "category": "energy",
+      "sort": 230,
+      "department": "Agricultural Engineering Department, Tamil Nadu",
+      "link": "https://aed.tn.gov.in/en/schemes/renewal-energy-in-agriculture/chief-ministers-scheme-of-solar-powered-pumpsets",
+      "sources": [
+        "https://aed.tn.gov.in/en/schemes/renewal-energy-in-agriculture/chief-ministers-scheme-of-solar-powered-pumpsets"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Chief Minister's solar powered pumpsets",
+        "summary": "70% subsidy for off-grid solar pumps (40% state + 30% central).",
+        "benefit": "70% subsidy for standalone solar pumps, with an extra 20% for small and marginal SC/ST farmers. The 2026-27 budget announced up to 80% subsidy for 1,000 farmers.",
+        "eligibility": "All farmers and farmer groups in all districts except Chennai.",
+        "documents": "Chitta, adangal, Aadhaar, bank details and water source details.",
+        "how": "Apply to the Assistant Executive Engineer, Agricultural Engineering Department, at the revenue division.",
+        "note": "Reports differ on whether the 80% rate is for all farmers or only SC/ST farmers — confirm with the department."
+      },
+      "ta": {
+        "title": "முதலமைச்சரின் சூரிய சக்தி பம்புசெட்டுகள்",
+        "summary": "மின் இணைப்பு இல்லாத சூரிய சக்தி பம்புகளுக்கு 70% மானியம் (மாநிலம் 40% + மத்திய அரசு 30%).",
+        "benefit": "தனி சூரிய சக்தி பம்புகளுக்கு 70% மானியம், SC/ST சிறு, குறு விவசாயிகளுக்குக் கூடுதலாக 20%. 2026-27 பட்ஜெட்டில் 1,000 விவசாயிகளுக்கு 80% வரை மானியம் அறிவிக்கப்பட்டது.",
+        "eligibility": "சென்னை தவிர அனைத்து மாவட்டங்களிலும் உள்ள அனைத்து விவசாயிகளும் விவசாயக் குழுக்களும்.",
+        "documents": "சிட்டா, அடங்கல், ஆதார், வங்கி விவரங்கள், நீர் ஆதார விவரங்கள்.",
+        "how": "வருவாய்க் கோட்ட அளவில் வேளாண் பொறியியல் துறை உதவி செயற்பொறியாளரிடம் விண்ணப்பிக்கவும்.",
+        "note": "80% மானியம் அனைத்து விவசாயிகளுக்குமா அல்லது SC/ST விவசாயிகளுக்கு மட்டுமா என்பதில் செய்திகள் வேறுபடுகின்றன — துறையிடம் உறுதிசெய்யவும்."
+      }
+    },
+    {
+      "id": "tn-crop-loan-waiver-2026",
+      "level": "state",
+      "category": "credit",
+      "sort": 240,
+      "department": "Co-operation Department, Tamil Nadu",
+      "link": "https://www.deccanchronicle.com/southern-states/tamil-nadu/tn-cm-vijay-announces-full-waiver-of-coop-crop-loans-up-to-rs-75000-1963952",
+      "sources": [
+        "https://www.deccanchronicle.com/southern-states/tamil-nadu/tn-cm-vijay-announces-full-waiver-of-coop-crop-loans-up-to-rs-75000-1963952",
+        "https://www.thehansindia.com/tamilnadu/tamil-nadu-halts-crop-loan-recovery-orders-fresh-credit-to-eligible-farmers-1124446"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Cooperative crop loan waiver 2026",
+        "summary": "Cooperative crop loans up to ₹75,000 fully waived; ₹35,000 waived on larger loans.",
+        "benefit": "Full waiver of cooperative crop loans up to ₹75,000. For loans above ₹75,000, ₹35,000 is waived.",
+        "eligibility": "Crop loans from cooperative banks and societies given between 1 May 2025 and 28 February 2026, whatever the land size.",
+        "documents": "No application reported — the waiver is done through your cooperative society.",
+        "how": "Ask your primary agricultural cooperative credit society (PACS) about your waiver status and fresh crop loans.",
+        "note": "Based on news reports of the June 2026 announcement; the official order was not checked."
+      },
+      "ta": {
+        "title": "கூட்டுறவுப் பயிர்க் கடன் தள்ளுபடி 2026",
+        "summary": "₹75,000 வரையிலான கூட்டுறவுப் பயிர்க் கடன் முழுவதும் தள்ளுபடி; பெரிய கடன்களுக்கு ₹35,000 தள்ளுபடி.",
+        "benefit": "₹75,000 வரையிலான கூட்டுறவுப் பயிர்க் கடன் முழுமையாகத் தள்ளுபடி. ₹75,000-க்கு மேலான கடன்களுக்கு ₹35,000 தள்ளுபடி.",
+        "eligibility": "1 மே 2025 முதல் 28 பிப்ரவரி 2026 வரை கூட்டுறவு வங்கிகள், சங்கங்களிடமிருந்து பெற்ற பயிர்க் கடன்கள், நில அளவு எதுவாக இருந்தாலும்.",
+        "documents": "விண்ணப்பம் தேவை என்று தகவல் இல்லை — தள்ளுபடி உங்கள் கூட்டுறவுச் சங்கம் மூலம் செய்யப்படும்.",
+        "how": "உங்கள் தள்ளுபடி நிலை, புதிய பயிர்க் கடன் பற்றி உங்கள் தொடக்க வேளாண் கூட்டுறவுக் கடன் சங்கத்திடம் (PACS) கேளுங்கள்.",
+        "note": "ஜூன் 2026 அறிவிப்பு பற்றிய செய்திகளின் அடிப்படையில்; அதிகாரப்பூர்வ அரசாணை சரிபார்க்கப்படவில்லை."
+      }
+    },
+    {
+      "id": "tn-coop-crop-loans",
+      "level": "state",
+      "category": "credit",
+      "sort": 250,
+      "department": "Co-operation Department, Tamil Nadu",
+      "link": "https://www.tnsc.bank.in/corporate/rural/agricultural-advances/",
+      "sources": [
+        "https://www.tnsc.bank.in/corporate/rural/agricultural-advances/"
+      ],
+      "en": {
+        "title": "Cooperative crop loans with repayment incentive",
+        "summary": "Crop loans from cooperatives; prompt repayment earns a 7% interest incentive.",
+        "benefit": "Crop loans at 7% interest; farmers who repay on time get a 7% interest incentive from the state.",
+        "eligibility": "Members of a primary agricultural cooperative credit society.",
+        "documents": "Society membership, chitta and Aadhaar.",
+        "how": "Apply at your local cooperative society (PACS)."
+      },
+      "ta": {
+        "title": "திருப்பிச் செலுத்தும் ஊக்கத்தொகையுடன் கூட்டுறவுப் பயிர்க் கடன்",
+        "summary": "கூட்டுறவுகளிடமிருந்து பயிர்க் கடன்; சரியான நேரத்தில் திருப்பிச் செலுத்தினால் 7% வட்டி ஊக்கத்தொகை.",
+        "benefit": "7% வட்டியில் பயிர்க் கடன்; சரியான நேரத்தில் திருப்பிச் செலுத்தும் விவசாயிகளுக்கு மாநில அரசு 7% வட்டி ஊக்கத்தொகை வழங்கும்.",
+        "eligibility": "தொடக்க வேளாண் கூட்டுறவுக் கடன் சங்க உறுப்பினர்கள்.",
+        "documents": "சங்க உறுப்பினர் சான்று, சிட்டா, ஆதார்.",
+        "how": "உங்கள் உள்ளூர் கூட்டுறவுச் சங்கத்தில் (PACS) விண்ணப்பிக்கவும்."
+      }
+    },
+    {
+      "id": "tn-free-power",
+      "level": "state",
+      "category": "energy",
+      "sort": 260,
+      "department": "Energy Department / TNPDCL, Tamil Nadu",
+      "link": "https://www.tnebltd.gov.in",
+      "sources": [
+        "https://www.dtnext.in/amp/story/news/tamilnadu/tn-assembly-minister-vinoth-presents-tvk-governments-first-agriculture-budget",
+        "https://www.newkerala.com/news/a/tn-agriculture-minister-vinoth-presents-agriculture-budget-announces-158.htm"
+      ],
+      "en": {
+        "title": "Free electricity for farm pumpsets",
+        "summary": "Free power supply for agricultural pump connections.",
+        "benefit": "Electricity for farm pumpsets is free; the state pays the power utility for it (₹7,432.58 crore in the 2026-27 budget).",
+        "eligibility": "Holders of agricultural service connections.",
+        "documents": "For a new connection: land records, Aadhaar and well or borewell details.",
+        "how": "Apply for a new agricultural connection at your TNPDCL section office."
+      },
+      "ta": {
+        "title": "விவசாய பம்புசெட்டுகளுக்கு இலவச மின்சாரம்",
+        "summary": "விவசாய பம்பு மின் இணைப்புகளுக்கு இலவச மின்சாரம்.",
+        "benefit": "விவசாய பம்புசெட்டுகளுக்கு மின்சாரம் இலவசம்; அதற்கான தொகையை மாநில அரசு மின் வாரியத்துக்கு செலுத்துகிறது (2026-27 பட்ஜெட்டில் ₹7,432.58 கோடி).",
+        "eligibility": "விவசாய மின் இணைப்பு வைத்திருப்பவர்கள்.",
+        "documents": "புதிய இணைப்புக்கு: நில ஆவணம், ஆதார், கிணறு அல்லது ஆழ்துளைக் கிணறு விவரங்கள்.",
+        "how": "புதிய விவசாய மின் இணைப்புக்கு உங்கள் TNPDCL பிரிவு அலுவலகத்தில் விண்ணப்பிக்கவும்."
+      }
+    },
+    {
+      "id": "tn-farm-ponds",
+      "level": "state",
+      "category": "irrigation",
+      "sort": 270,
+      "department": "Agricultural Engineering Department, Tamil Nadu",
+      "link": "https://aed.tn.gov.in",
+      "sources": [
+        "https://www.dtnext.in/news/tamilnadu/tn-assembly-minister-vinoth-presents-tvk-governments-first-agriculture-budget"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Farm ponds",
+        "summary": "New farm ponds at full subsidy and help to desilt old ponds.",
+        "benefit": "2026-27: 500 new farm ponds at 100% subsidy and desilting of 500 existing ponds at 75% subsidy.",
+        "eligibility": "Farmers with suitable land; priority rules are set by the department.",
+        "documents": "Chitta, adangal, FMB sketch and Aadhaar.",
+        "how": "Apply to the Agricultural Engineering Department office.",
+        "note": "Amounts come from news coverage of the 2026-27 budget."
+      },
+      "ta": {
+        "title": "பண்ணைக் குட்டைகள்",
+        "summary": "முழு மானியத்தில் புதிய பண்ணைக் குட்டைகள், பழைய குட்டைகளைத் தூர்வார உதவி.",
+        "benefit": "2026-27: 100% மானியத்தில் 500 புதிய பண்ணைக் குட்டைகள், 75% மானியத்தில் 500 பழைய குட்டைகள் தூர்வாருதல்.",
+        "eligibility": "பொருத்தமான நிலம் உள்ள விவசாயிகள்; முன்னுரிமை விதிகளைத் துறை முடிவு செய்யும்.",
+        "documents": "சிட்டா, அடங்கல், FMB வரைபடம், ஆதார்.",
+        "how": "வேளாண் பொறியியல் துறை அலுவலகத்தில் விண்ணப்பிக்கவும்.",
+        "note": "தொகைகள் 2026-27 பட்ஜெட் பற்றிய செய்திகளிலிருந்து எடுக்கப்பட்டவை."
+      }
+    },
+    {
+      "id": "tn-uzhavar-sandhai",
+      "level": "state",
+      "category": "market",
+      "sort": 280,
+      "department": "Agricultural Marketing & Agri Business Department, Tamil Nadu",
+      "link": "https://www.tnagrisnet.tn.gov.in",
+      "sources": [
+        "https://www.dtnext.in/news/tamilnadu/tn-assembly-minister-vinoth-presents-tvk-governments-first-agriculture-budget"
+      ],
+      "en": {
+        "title": "Uzhavar Sandhai (farmers' markets)",
+        "summary": "Sell directly to consumers with no commission at 194 farmers' markets.",
+        "benefit": "Free stall space, no commission and fair daily prices. ₹20 crore set aside in 2026-27 to renovate markets and add live price boards.",
+        "eligibility": "Farmers who hold an Uzhavar Sandhai identity card.",
+        "documents": "Identity card from the market officer, land records and Aadhaar.",
+        "how": "Meet the officer at your nearest Uzhavar Sandhai."
+      },
+      "ta": {
+        "title": "உழவர் சந்தை (விவசாயிகள் சந்தை)",
+        "summary": "194 உழவர் சந்தைகளில் கமிஷன் இல்லாமல் நுகர்வோருக்கு நேரடியாக விற்கலாம்.",
+        "benefit": "இலவசக் கடை இடம், கமிஷன் இல்லை, நியாயமான தினசரி விலை. சந்தைகளைப் புதுப்பிக்கவும் நேரலை விலைப் பலகைகள் அமைக்கவும் 2026-27-இல் ₹20 கோடி ஒதுக்கப்பட்டுள்ளது.",
+        "eligibility": "உழவர் சந்தை அடையாள அட்டை வைத்திருக்கும் விவசாயிகள்.",
+        "documents": "சந்தை அலுவலர் வழங்கும் அடையாள அட்டை, நில ஆவணம், ஆதார்.",
+        "how": "உங்கள் அருகிலுள்ள உழவர் சந்தையின் அலுவலரைச் சந்திக்கவும்."
+      }
+    },
+    {
+      "id": "tn-paddy-package",
+      "level": "state",
+      "category": "crops",
+      "sort": 290,
+      "department": "Agriculture & Farmers Welfare Department, Tamil Nadu",
+      "link": "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details",
+      "sources": [
+        "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details"
+      ],
+      "en": {
+        "title": "Kuruvai and paddy special packages",
+        "summary": "Seed, bio-fertilizer, micronutrient and planting support for paddy growers.",
+        "benefit": "Seed paddy at 50% or ₹20 per kg, liquid bio-fertilizer at 50% or ₹60 per acre, micronutrients at 50% or ₹147.6 per acre, and ₹4,000 per acre for machine transplanting or direct seeding.",
+        "eligibility": "Delta package: Thanjavur, Thiruvarur, Nagapattinam, Mayiladuthurai, Cuddalore, Trichy and Ariyalur. A separate package covers about 29 other districts.",
+        "documents": "Aadhaar, chitta and bank details.",
+        "how": "Apply at the Block Agricultural Extension Centre."
+      },
+      "ta": {
+        "title": "குறுவை மற்றும் நெல் சிறப்புத் தொகுப்புகள்",
+        "summary": "நெல் விவசாயிகளுக்கு விதை, உயிர் உரம், நுண்ணூட்டம், நடவு உதவி.",
+        "benefit": "விதை நெல் 50% அல்லது கிலோவுக்கு ₹20, திரவ உயிர் உரம் 50% அல்லது ஏக்கருக்கு ₹60, நுண்ணூட்டம் 50% அல்லது ஏக்கருக்கு ₹147.6, இயந்திர நடவு அல்லது நேரடி விதைப்புக்கு ஏக்கருக்கு ₹4,000.",
+        "eligibility": "டெல்டா தொகுப்பு: தஞ்சாவூர், திருவாரூர், நாகப்பட்டினம், மயிலாடுதுறை, கடலூர், திருச்சி, அரியலூர். சுமார் 29 பிற மாவட்டங்களுக்குத் தனித் தொகுப்பு உண்டு.",
+        "documents": "ஆதார், சிட்டா, வங்கி விவரங்கள்.",
+        "how": "வட்டார வேளாண் விரிவாக்க மையத்தில் விண்ணப்பிக்கவும்."
+      }
+    },
+    {
+      "id": "tn-ambedkar-assistance",
+      "level": "state",
+      "category": "development",
+      "sort": 300,
+      "department": "Agriculture & Farmers Welfare Department, Tamil Nadu",
+      "link": "https://www.tnagrisnet.tn.gov.in",
+      "sources": [
+        "https://thesouthfirst.com/tamilnadu/from-vetri-vivasayi-awards-to-vetri-illatharasi-home-gardens-whats-new-in-tvks-maiden-agriculture-budget/",
+        "https://www.dtnext.in/news/tamilnadu/tn-agri-budget-2026-special-scheme-to-support-sc-and-st-cultivators"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Annal Ambedkar agricultural assistance (SC/ST)",
+        "summary": "Extra 20% subsidy for SC/ST farmers on greenhouses, shade nets, dryers and machinery.",
+        "benefit": "Total help of up to 70% on greenhouses, shade nets, solar dryers and farm machinery, and 80% on solar pumps. Borewells and solar pumps at 100% for up to 300 farmers in rain-fed areas.",
+        "eligibility": "SC/ST farmers.",
+        "documents": "Community certificate, chitta, Aadhaar and bank details.",
+        "how": "Apply at the Block Agricultural Extension Centre.",
+        "note": "Announced in the 2026-27 budget (news reports); check the government order for details."
+      },
+      "ta": {
+        "title": "அண்ணல் அம்பேத்கர் வேளாண் உதவி (SC/ST)",
+        "summary": "பசுமைக்குடில், நிழல் வலை, உலர்த்தி, இயந்திரங்களுக்கு SC/ST விவசாயிகளுக்குக் கூடுதல் 20% மானியம்.",
+        "benefit": "பசுமைக்குடில்கள், நிழல் வலைகள், சோலார் உலர்த்திகள் மற்றும் பண்ணை இயந்திரங்களுக்கு மொத்தம் 70% வரையும், சோலார் பம்புகளுக்கு 80%-ம் உதவி. மானாவாரி பகுதிகளில் 300 விவசாயிகள் வரை ஆழ்துளைக் கிணறுகளும் சோலார் பம்புகளும் 100% மானியத்தில்.",
+        "eligibility": "SC/ST விவசாயிகள்.",
+        "documents": "சாதிச் சான்றிதழ், சிட்டா, ஆதார், வங்கி விவரங்கள்.",
+        "how": "வட்டார வேளாண் விரிவாக்க மையத்தில் விண்ணப்பிக்கவும்.",
+        "note": "2026-27 பட்ஜெட்டில் அறிவிக்கப்பட்டது (செய்திகள்); விவரங்களுக்கு அரசாணையைப் பார்க்கவும்."
+      }
+    },
+    {
+      "id": "tn-soil-mission",
+      "level": "state",
+      "category": "soil",
+      "sort": 310,
+      "department": "Agriculture & Farmers Welfare Department, Tamil Nadu",
+      "link": "https://newsonair.gov.in/tamil-nadu-government-presents-revised-agriculture-budget-for-2026-27-in-the-state-assembly/",
+      "sources": [
+        "https://newsonair.gov.in/tamil-nadu-government-presents-revised-agriculture-budget-for-2026-27-in-the-state-assembly/",
+        "https://www.dtnext.in/news/tamilnadu/tn-budget-2026-tamil-nadu-govt-introduces-carbon-trading-for-farmers-launches-rs-600-crore-soil-mission"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Tamil Nadu Soil Conservation Mission",
+        "summary": "New five-year mission to restore soil health (₹600 crore).",
+        "benefit": "₹122.51 crore in 2026-27 and ₹600 crore over 5 years across 10 components.",
+        "eligibility": "To be announced in the government order.",
+        "documents": "To be announced.",
+        "how": "Watch for the notification at your Agricultural Extension Centre.",
+        "note": "Component details were not published when this was checked."
+      },
+      "ta": {
+        "title": "தமிழ்நாடு மண் வள பாதுகாப்பு இயக்கம்",
+        "summary": "மண் வளத்தை மீட்க புதிய ஐந்தாண்டு இயக்கம் (₹600 கோடி).",
+        "benefit": "2026-27-இல் ₹122.51 கோடி, 5 ஆண்டுகளில் 10 கூறுகளுக்கு ₹600 கோடி.",
+        "eligibility": "அரசாணையில் அறிவிக்கப்படும்.",
+        "documents": "அறிவிக்கப்படும்.",
+        "how": "உங்கள் வேளாண் விரிவாக்க மையத்தில் அறிவிப்பைக் கவனியுங்கள்.",
+        "note": "சரிபார்த்தபோது கூறுகளின் விவரங்கள் வெளியிடப்படவில்லை."
+      }
+    },
+    {
+      "id": "tn-pulses-oilseeds",
+      "level": "state",
+      "category": "crops",
+      "sort": 320,
+      "department": "Agriculture & Farmers Welfare Department, Tamil Nadu",
+      "link": "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details",
+      "sources": [
+        "https://www.dtnext.in/news/tamilnadu/tn-assembly-minister-vinoth-presents-tvk-governments-first-agriculture-budget",
+        "https://www.tnagrisnet.tn.gov.in/HHBM/scheme-details"
+      ],
+      "en": {
+        "title": "Self-sufficiency in pulses and oilseeds",
+        "summary": "Seed, demonstration and input support for pulses and oilseed growers.",
+        "benefit": "₹203.64 crore in 2026-27 for pulses and oilseeds, including certified seed support (for example groundnut seed up to ₹11,400 per quintal under cluster seed distribution).",
+        "eligibility": "Pulse and oilseed farmers.",
+        "documents": "Aadhaar, chitta and bank details.",
+        "how": "Apply at the Block Agricultural Extension Centre."
+      },
+      "ta": {
+        "title": "பருப்பு மற்றும் எண்ணெய் வித்துகளில் தன்னிறைவு",
+        "summary": "பருப்பு, எண்ணெய் வித்து விவசாயிகளுக்கு விதை, செயல்விளக்கம், இடுபொருள் உதவி.",
+        "benefit": "2026-27-இல் பருப்பு மற்றும் எண்ணெய் வித்துகளுக்கு ₹203.64 கோடி; சான்று விதை உதவியும் இதில் அடங்கும் (எ.கா. தொகுப்பு விதை விநியோகத்தில் நிலக்கடலை விதைக்குக் குவிண்டாலுக்கு ₹11,400 வரை).",
+        "eligibility": "பருப்பு, எண்ணெய் வித்து விவசாயிகள்.",
+        "documents": "ஆதார், சிட்டா, வங்கி விவரங்கள்.",
+        "how": "வட்டார வேளாண் விரிவாக்க மையத்தில் விண்ணப்பிக்கவும்."
+      }
+    },
+    {
+      "id": "tn-uzhavar-pathukappu",
+      "level": "state",
+      "category": "welfare",
+      "sort": 330,
+      "department": "Revenue & Disaster Management Department (Social Security), Tamil Nadu",
+      "link": "https://karur.nic.in/departments/social-welfare-and-women-empowerment-department/social-security-schemes/",
+      "sources": [
+        "https://karur.nic.in/departments/social-welfare-and-women-empowerment-department/social-security-schemes/",
+        "https://cra.tn.gov.in/cm_uzhavar.php",
+        "https://agritech.tnau.ac.in/pdf/IAB_e_2026_27%20(1).pdf"
+      ],
+      "verify": true,
+      "en": {
+        "title": "Chief Minister's Uzhavar Pathukappu Thittam",
+        "summary": "Welfare support for farmer families who hold the scheme card.",
+        "benefit": "For members: accident death relief ₹1,00,000 (₹20,000 to ₹1,00,000 for injuries), natural death ₹20,000, funeral ₹2,500, old-age pension ₹1,200 a month, marriage help ₹8,000 (son) or ₹10,000 (daughter). For dependants: education help ₹1,250 to ₹6,750 a year for ITI, polytechnic and degree courses.",
+        "eligibility": "Holders of the Uzhavar Pathukappu card (small and marginal farmers and farm workers).",
+        "documents": "Scheme card, ration card; for education help also a bonafide and community certificate.",
+        "how": "Apply to the Special Tahsildar (Social Security) at your taluk office.",
+        "note": "Amounts are from the Commissionerate of Revenue Administration page (cra.tn.gov.in), which does not say which year they apply to. The February 2026 interim budget said accident-death relief for landless labourers was raised to ₹2 lakh. Confirm the current amounts at your taluk office."
+      },
+      "ta": {
+        "title": "முதலமைச்சரின் உழவர் பாதுகாப்புத் திட்டம்",
+        "summary": "திட்ட அட்டை வைத்திருக்கும் விவசாயக் குடும்பங்களுக்கு நல உதவி.",
+        "benefit": "உறுப்பினர்களுக்கு: விபத்து மரண நிவாரணம் ₹1,00,000 (காயங்களுக்கு ₹20,000 முதல் ₹1,00,000 வரை), இயற்கை மரணம் ₹20,000, ஈமச்சடங்கு ₹2,500, முதியோர் ஓய்வூதியம் மாதம் ₹1,200, திருமண உதவி ₹8,000 (மகன்) அல்லது ₹10,000 (மகள்). சார்ந்திருப்போருக்கு: ITI, பாலிடெக்னிக் மற்றும் பட்டப் படிப்புகளுக்கு ஆண்டுக்கு ₹1,250 முதல் ₹6,750 வரை கல்வி உதவி.",
+        "eligibility": "உழவர் பாதுகாப்பு அட்டை வைத்திருப்பவர்கள் (சிறு, குறு விவசாயிகள் மற்றும் விவசாயத் தொழிலாளர்கள்).",
+        "documents": "திட்ட அட்டை, குடும்ப அட்டை; கல்வி உதவிக்குக் கல்விச் சான்று (போனஃபைடு) மற்றும் சாதிச் சான்றிதழும்.",
+        "how": "உங்கள் வட்டாட்சியர் அலுவலகத்தில் உள்ள தனி வட்டாட்சியரிடம் (சமூகப் பாதுகாப்புத் திட்டம்) விண்ணப்பிக்கவும்.",
+        "note": "தொகைகள் வருவாய் நிர்வாக ஆணையரகத்தின் இணையப் பக்கத்திலிருந்து (cra.tn.gov.in) எடுக்கப்பட்டவை; அவை எந்த ஆண்டுக்குப் பொருந்தும் என அதில் குறிப்பிடப்படவில்லை. நிலமற்ற தொழிலாளர்களுக்கான விபத்து மரண நிவாரணம் ₹2 லட்சமாக உயர்த்தப்பட்டதாக பிப்ரவரி 2026 இடைக்கால பட்ஜெட் கூறியது. தற்போதைய தொகைகளை உங்கள் தாலுகா அலுவலகத்தில் உறுதி செய்யுங்கள்."
+      }
+    },
+    {
+      "id": "tn-kalaignar-village",
+      "level": "state",
+      "category": "development",
+      "sort": 340,
+      "department": "Agriculture & Farmers Welfare Department, Tamil Nadu",
+      "link": "https://www.tnagrisnet.tn.gov.in",
+      "sources": [
+        "https://www.dtnext.in/news/tamilnadu/tamil-nadu-rs-270-crore-final-phase-of-kalaignars-agri-plan-to-cover-2338-villages-838358"
+      ],
+      "verify": true,
+      "en": {
+        "title": "All Village Integrated Agricultural Development Programme",
+        "summary": "Village-wide programme to bring fallow land under cultivation (Kalaignarin scheme).",
+        "benefit": "Clearing fallow land, water sources, borewell power connections and input support in the selected village panchayats.",
+        "eligibility": "Farmers in the panchayats selected for each year.",
+        "documents": "Chitta, Aadhaar and bank details.",
+        "how": "Ask at the Block Agricultural Extension Centre.",
+        "note": "The planned final phase ended in 2025-26 and the scheme is not mentioned in the 2026-27 budget coverage. Check whether it continues."
+      },
+      "ta": {
+        "title": "அனைத்து கிராம ஒருங்கிணைந்த வேளாண் வளர்ச்சித் திட்டம்",
+        "summary": "தரிசு நிலத்தைச் சாகுபடிக்குக் கொண்டுவரும் கிராம அளவிலான திட்டம் (கலைஞரின் திட்டம்).",
+        "benefit": "தேர்ந்தெடுக்கப்பட்ட கிராம ஊராட்சிகளில் தரிசு நிலச் சீரமைப்பு, நீர் ஆதாரங்கள், ஆழ்துளைக் கிணறு மின் இணைப்பு, இடுபொருள் உதவி.",
+        "eligibility": "ஒவ்வொரு ஆண்டும் தேர்ந்தெடுக்கப்படும் ஊராட்சிகளில் உள்ள விவசாயிகள்.",
+        "documents": "சிட்டா, ஆதார், வங்கி விவரங்கள்.",
+        "how": "வட்டார வேளாண் விரிவாக்க மையத்தில் கேளுங்கள்.",
+        "note": "திட்டமிட்ட இறுதிக் கட்டம் 2025-26-இல் முடிந்தது; 2026-27 பட்ஜெட் செய்திகளில் இத்திட்டம் குறிப்பிடப்படவில்லை. தொடர்கிறதா என்று சரிபாருங்கள்."
+      }
+    }
+  ]
+}

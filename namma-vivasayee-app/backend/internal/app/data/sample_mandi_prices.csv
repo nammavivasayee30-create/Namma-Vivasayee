@@ -1,0 +1,1065 @@
+state,district,market,commodity,variety,date,min_price_rs_per_quintal,max_price_rs_per_quintal,modal_price_rs_per_quintal,data_status
+Tamil Nadu,Ariyalur,Jayankondam,Tomato,Hybrid/Local,2026-10-21,1890,2730,2310,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Small Onion,Shallots,2026-10-21,4410,6090,5250,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Big Onion,Bellary,2026-10-21,2520,3360,2940,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Potato,Kufri Jyoti,2026-10-21,2310,3150,2730,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Brinjal,Green/Spiny,2026-10-21,2100,3360,2730,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Ladies Finger,Hybrid,2026-10-21,2310,3570,2940,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Green Chilli,Local,2026-10-21,3680,5250,4410,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Carrot,Ooty,2026-10-21,3360,5040,4200,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Drumstick,Oddanchatram,2026-10-21,3150,4730,3990,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Cabbage,Local,2026-10-21,1470,2310,1890,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Cauliflower,Medium,2026-10-21,1890,2940,2420,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2290,2420,2310,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Paddy (Ponni),BPT 5204,2026-10-21,2520,2940,2730,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Maize,Hybrid Yellow,2026-10-21,2190,2360,2260,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Finger Millet (Ragi),Local,2026-10-21,3990,4620,4310,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Pearl Millet (Kambu),Hybrid,2026-10-21,2630,3050,2840,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7140,7980,7560,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7770,8930,8400,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6510,7460,6930,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Sesame (Gingelly),Black / Red,2026-10-21,11550,14180,13020,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Coconut,Medium (Grade 1),2026-10-21,2940,3780,3360,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Turmeric,Finger / Bulb,2026-10-21,14180,18380,16280,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Dry Chilli,S9 / Mundu,2026-10-21,18900,25200,22050,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Banana (Poovan),Bunch,2026-10-21,2310,3360,2840,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Banana (Grand Naine),Green G9,2026-10-21,1680,2520,2100,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Mango,Banganapalli / Malgova,2026-10-21,4730,7880,6300,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Cotton,DCH 32 / MCU 5,2026-10-21,7140,8190,7670,Agmarknet
+Tamil Nadu,Ariyalur,Jayankondam,Jasmine (Malli),Madurai Malli,2026-10-21,26250,47250,36750,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Tomato,Hybrid/Local,2026-10-21,1850,2680,2270,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Small Onion,Shallots,2026-10-21,4330,5970,5150,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Big Onion,Bellary,2026-10-21,2470,3300,2880,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Potato,Kufri Jyoti,2026-10-21,2270,3090,2680,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Brinjal,Green/Spiny,2026-10-21,2060,3300,2680,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Ladies Finger,Hybrid,2026-10-21,2270,3500,2880,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Green Chilli,Local,2026-10-21,3610,5150,4330,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Carrot,Ooty,2026-10-21,3300,4940,4120,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Drumstick,Oddanchatram,2026-10-21,3090,4640,3910,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Cabbage,Local,2026-10-21,1440,2270,1850,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Cauliflower,Medium,2026-10-21,1850,2880,2370,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2250,2370,2270,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Paddy (Ponni),BPT 5204,2026-10-21,2470,2880,2680,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Maize,Hybrid Yellow,2026-10-21,2150,2320,2210,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Finger Millet (Ragi),Local,2026-10-21,3910,4530,4220,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Pearl Millet (Kambu),Hybrid,2026-10-21,2580,2990,2780,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7000,7830,7420,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7620,8760,8240,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6390,7310,6800,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Sesame (Gingelly),Black / Red,2026-10-21,11330,13910,12770,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Coconut,Medium (Grade 1),2026-10-21,2880,3710,3300,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Turmeric,Finger / Bulb,2026-10-21,13910,18030,15970,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Dry Chilli,S9 / Mundu,2026-10-21,18540,24720,21630,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Banana (Poovan),Bunch,2026-10-21,2270,3300,2780,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Banana (Grand Naine),Green G9,2026-10-21,1650,2470,2060,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Mango,Banganapalli / Malgova,2026-10-21,4640,7730,6180,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Cotton,DCH 32 / MCU 5,2026-10-21,7000,8030,7520,Agmarknet
+Tamil Nadu,Chengalpattu,Maduranthakam,Jasmine (Malli),Madurai Malli,2026-10-21,25750,46350,36050,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Tomato,Hybrid/Local,2026-10-21,1780,2570,2180,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Small Onion,Shallots,2026-10-21,4160,5740,4950,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Big Onion,Bellary,2026-10-21,2380,3170,2770,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Potato,Kufri Jyoti,2026-10-21,2180,2970,2570,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Brinjal,Green/Spiny,2026-10-21,1980,3170,2570,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Ladies Finger,Hybrid,2026-10-21,2180,3370,2770,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Green Chilli,Local,2026-10-21,3470,4950,4160,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Carrot,Ooty,2026-10-21,3170,4750,3960,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Drumstick,Oddanchatram,2026-10-21,2970,4460,3760,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Cabbage,Local,2026-10-21,1390,2180,1780,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Cauliflower,Medium,2026-10-21,1780,2770,2280,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Paddy (Common),ADT 37 / IR 20,2026-10-21,2160,2280,2180,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Paddy (Ponni),BPT 5204,2026-10-21,2380,2770,2570,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Maize,Hybrid Yellow,2026-10-21,2070,2230,2130,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Finger Millet (Ragi),Local,2026-10-21,3760,4360,4060,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Pearl Millet (Kambu),Hybrid,2026-10-21,2480,2870,2670,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6730,7520,7130,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7330,8420,7920,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6140,7030,6530,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Sesame (Gingelly),Black / Red,2026-10-21,10890,13370,12280,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Coconut,Medium (Grade 1),2026-10-21,2770,3560,3170,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Turmeric,Finger / Bulb,2026-10-21,13370,17330,15350,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Dry Chilli,S9 / Mundu,2026-10-21,17820,23760,20790,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Banana (Poovan),Bunch,2026-10-21,2180,3170,2670,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Banana (Grand Naine),Green G9,2026-10-21,1580,2380,1980,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Mango,Banganapalli / Malgova,2026-10-21,4460,7430,5940,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Cotton,DCH 32 / MCU 5,2026-10-21,6730,7720,7230,Agmarknet
+Tamil Nadu,Chennai,Koyambedu,Jasmine (Malli),Madurai Malli,2026-10-21,24750,44550,34650,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Tomato,Hybrid/Local,2026-10-21,1820,2630,2220,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Small Onion,Shallots,2026-10-21,4240,5860,5050,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Big Onion,Bellary,2026-10-21,2420,3230,2830,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Potato,Kufri Jyoti,2026-10-21,2220,3030,2630,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Brinjal,Green/Spiny,2026-10-21,2020,3230,2630,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Ladies Finger,Hybrid,2026-10-21,2220,3430,2830,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Green Chilli,Local,2026-10-21,3540,5050,4240,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Carrot,Ooty,2026-10-21,3230,4850,4040,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Drumstick,Oddanchatram,2026-10-21,3030,4550,3840,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Cabbage,Local,2026-10-21,1410,2220,1820,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Cauliflower,Medium,2026-10-21,1820,2830,2320,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2200,2320,2220,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Paddy (Ponni),BPT 5204,2026-10-21,2420,2830,2630,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Maize,Hybrid Yellow,2026-10-21,2110,2270,2170,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Finger Millet (Ragi),Local,2026-10-21,3840,4440,4140,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Pearl Millet (Kambu),Hybrid,2026-10-21,2530,2930,2730,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6870,7680,7270,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7470,8590,8080,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6260,7170,6670,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Sesame (Gingelly),Black / Red,2026-10-21,11110,13640,12520,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Coconut,Medium (Grade 1),2026-10-21,2830,3640,3230,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Turmeric,Finger / Bulb,2026-10-21,13640,17680,15660,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Dry Chilli,S9 / Mundu,2026-10-21,18180,24240,21210,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Banana (Poovan),Bunch,2026-10-21,2220,3230,2730,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Banana (Grand Naine),Green G9,2026-10-21,1620,2420,2020,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Mango,Banganapalli / Malgova,2026-10-21,4550,7580,6060,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Cotton,DCH 32 / MCU 5,2026-10-21,6870,7880,7370,Agmarknet
+Tamil Nadu,Coimbatore,Pollachi,Jasmine (Malli),Madurai Malli,2026-10-21,25250,45450,35350,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Tomato,Hybrid/Local,2026-10-21,1780,2570,2180,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Small Onion,Shallots,2026-10-21,4160,5740,4950,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Big Onion,Bellary,2026-10-21,2380,3170,2770,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Potato,Kufri Jyoti,2026-10-21,2180,2970,2570,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Brinjal,Green/Spiny,2026-10-21,1980,3170,2570,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Ladies Finger,Hybrid,2026-10-21,2180,3370,2770,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Green Chilli,Local,2026-10-21,3470,4950,4160,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Carrot,Ooty,2026-10-21,3170,4750,3960,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Drumstick,Oddanchatram,2026-10-21,2970,4460,3760,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Cabbage,Local,2026-10-21,1390,2180,1780,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Cauliflower,Medium,2026-10-21,1780,2770,2280,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Paddy (Common),ADT 37 / IR 20,2026-10-21,2160,2280,2180,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Paddy (Ponni),BPT 5204,2026-10-21,2380,2770,2570,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Maize,Hybrid Yellow,2026-10-21,2070,2230,2130,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Finger Millet (Ragi),Local,2026-10-21,3760,4360,4060,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Pearl Millet (Kambu),Hybrid,2026-10-21,2480,2870,2670,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6730,7520,7130,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7330,8420,7920,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6140,7030,6530,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Sesame (Gingelly),Black / Red,2026-10-21,10890,13370,12280,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Coconut,Medium (Grade 1),2026-10-21,2770,3560,3170,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Turmeric,Finger / Bulb,2026-10-21,13370,17330,15350,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Dry Chilli,S9 / Mundu,2026-10-21,17820,23760,20790,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Banana (Poovan),Bunch,2026-10-21,2180,3170,2670,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Banana (Grand Naine),Green G9,2026-10-21,1580,2380,1980,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Mango,Banganapalli / Malgova,2026-10-21,4460,7430,5940,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Cotton,DCH 32 / MCU 5,2026-10-21,6730,7720,7230,Agmarknet
+Tamil Nadu,Cuddalore,Panruti,Jasmine (Malli),Madurai Malli,2026-10-21,24750,44550,34650,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Tomato,Hybrid/Local,2026-10-21,1710,2470,2090,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Small Onion,Shallots,2026-10-21,3990,5510,4750,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Big Onion,Bellary,2026-10-21,2280,3040,2660,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Potato,Kufri Jyoti,2026-10-21,2090,2850,2470,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Brinjal,Green/Spiny,2026-10-21,1900,3040,2470,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Ladies Finger,Hybrid,2026-10-21,2090,3230,2660,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Green Chilli,Local,2026-10-21,3330,4750,3990,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Carrot,Ooty,2026-10-21,3040,4560,3800,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Drumstick,Oddanchatram,2026-10-21,2850,4280,3610,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Cabbage,Local,2026-10-21,1330,2090,1710,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Cauliflower,Medium,2026-10-21,1710,2660,2190,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Paddy (Common),ADT 37 / IR 20,2026-10-21,2070,2190,2090,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Paddy (Ponni),BPT 5204,2026-10-21,2280,2660,2470,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Maize,Hybrid Yellow,2026-10-21,1990,2140,2040,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Finger Millet (Ragi),Local,2026-10-21,3610,4180,3900,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Pearl Millet (Kambu),Hybrid,2026-10-21,2380,2760,2570,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6460,7220,6840,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7030,8080,7600,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5890,6750,6270,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Sesame (Gingelly),Black / Red,2026-10-21,10450,12830,11780,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Coconut,Medium (Grade 1),2026-10-21,2660,3420,3040,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Turmeric,Finger / Bulb,2026-10-21,12830,16630,14730,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Dry Chilli,S9 / Mundu,2026-10-21,17100,22800,19950,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Banana (Poovan),Bunch,2026-10-21,2090,3040,2570,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Banana (Grand Naine),Green G9,2026-10-21,1520,2280,1900,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Mango,Banganapalli / Malgova,2026-10-21,4280,7130,5700,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Cotton,DCH 32 / MCU 5,2026-10-21,6460,7410,6940,Agmarknet
+Tamil Nadu,Dharmapuri,Palacode,Jasmine (Malli),Madurai Malli,2026-10-21,23750,42750,33250,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Tomato,Hybrid/Local,2026-10-21,1760,2550,2160,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Small Onion,Shallots,2026-10-21,4120,5680,4900,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Big Onion,Bellary,2026-10-21,2350,3140,2740,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Potato,Kufri Jyoti,2026-10-21,2160,2940,2550,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Brinjal,Green/Spiny,2026-10-21,1960,3140,2550,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Ladies Finger,Hybrid,2026-10-21,2160,3330,2740,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Green Chilli,Local,2026-10-21,3430,4900,4120,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Carrot,Ooty,2026-10-21,3140,4700,3920,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Drumstick,Oddanchatram,2026-10-21,2940,4410,3720,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Cabbage,Local,2026-10-21,1370,2160,1760,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Cauliflower,Medium,2026-10-21,1760,2740,2250,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Paddy (Common),ADT 37 / IR 20,2026-10-21,2140,2250,2160,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Paddy (Ponni),BPT 5204,2026-10-21,2350,2740,2550,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Maize,Hybrid Yellow,2026-10-21,2050,2210,2110,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Finger Millet (Ragi),Local,2026-10-21,3720,4310,4020,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Pearl Millet (Kambu),Hybrid,2026-10-21,2450,2840,2650,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6660,7450,7060,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7250,8330,7840,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6080,6960,6470,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Sesame (Gingelly),Black / Red,2026-10-21,10780,13230,12150,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Coconut,Medium (Grade 1),2026-10-21,2740,3530,3140,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Turmeric,Finger / Bulb,2026-10-21,13230,17150,15190,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Dry Chilli,S9 / Mundu,2026-10-21,17640,23520,20580,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Banana (Poovan),Bunch,2026-10-21,2160,3140,2650,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Banana (Grand Naine),Green G9,2026-10-21,1570,2350,1960,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Mango,Banganapalli / Malgova,2026-10-21,4410,7350,5880,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Cotton,DCH 32 / MCU 5,2026-10-21,6660,7640,7150,Agmarknet
+Tamil Nadu,Dindigul,Oddanchatram,Jasmine (Malli),Madurai Malli,2026-10-21,24500,44100,34300,Agmarknet
+Tamil Nadu,Erode,Perundurai,Tomato,Hybrid/Local,2026-10-21,1710,2470,2090,Agmarknet
+Tamil Nadu,Erode,Perundurai,Small Onion,Shallots,2026-10-21,3990,5510,4750,Agmarknet
+Tamil Nadu,Erode,Perundurai,Big Onion,Bellary,2026-10-21,2280,3040,2660,Agmarknet
+Tamil Nadu,Erode,Perundurai,Potato,Kufri Jyoti,2026-10-21,2090,2850,2470,Agmarknet
+Tamil Nadu,Erode,Perundurai,Brinjal,Green/Spiny,2026-10-21,1900,3040,2470,Agmarknet
+Tamil Nadu,Erode,Perundurai,Ladies Finger,Hybrid,2026-10-21,2090,3230,2660,Agmarknet
+Tamil Nadu,Erode,Perundurai,Green Chilli,Local,2026-10-21,3330,4750,3990,Agmarknet
+Tamil Nadu,Erode,Perundurai,Carrot,Ooty,2026-10-21,3040,4560,3800,Agmarknet
+Tamil Nadu,Erode,Perundurai,Drumstick,Oddanchatram,2026-10-21,2850,4280,3610,Agmarknet
+Tamil Nadu,Erode,Perundurai,Cabbage,Local,2026-10-21,1330,2090,1710,Agmarknet
+Tamil Nadu,Erode,Perundurai,Cauliflower,Medium,2026-10-21,1710,2660,2190,Agmarknet
+Tamil Nadu,Erode,Perundurai,Paddy (Common),ADT 37 / IR 20,2026-10-21,2070,2190,2090,Agmarknet
+Tamil Nadu,Erode,Perundurai,Paddy (Ponni),BPT 5204,2026-10-21,2280,2660,2470,Agmarknet
+Tamil Nadu,Erode,Perundurai,Maize,Hybrid Yellow,2026-10-21,1990,2140,2040,Agmarknet
+Tamil Nadu,Erode,Perundurai,Finger Millet (Ragi),Local,2026-10-21,3610,4180,3900,Agmarknet
+Tamil Nadu,Erode,Perundurai,Pearl Millet (Kambu),Hybrid,2026-10-21,2380,2760,2570,Agmarknet
+Tamil Nadu,Erode,Perundurai,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6460,7220,6840,Agmarknet
+Tamil Nadu,Erode,Perundurai,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7030,8080,7600,Agmarknet
+Tamil Nadu,Erode,Perundurai,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5890,6750,6270,Agmarknet
+Tamil Nadu,Erode,Perundurai,Sesame (Gingelly),Black / Red,2026-10-21,10450,12830,11780,Agmarknet
+Tamil Nadu,Erode,Perundurai,Coconut,Medium (Grade 1),2026-10-21,2660,3420,3040,Agmarknet
+Tamil Nadu,Erode,Perundurai,Turmeric,Finger / Bulb,2026-10-21,12830,16630,14730,Agmarknet
+Tamil Nadu,Erode,Perundurai,Dry Chilli,S9 / Mundu,2026-10-21,17100,22800,19950,Agmarknet
+Tamil Nadu,Erode,Perundurai,Banana (Poovan),Bunch,2026-10-21,2090,3040,2570,Agmarknet
+Tamil Nadu,Erode,Perundurai,Banana (Grand Naine),Green G9,2026-10-21,1520,2280,1900,Agmarknet
+Tamil Nadu,Erode,Perundurai,Mango,Banganapalli / Malgova,2026-10-21,4280,7130,5700,Agmarknet
+Tamil Nadu,Erode,Perundurai,Cotton,DCH 32 / MCU 5,2026-10-21,6460,7410,6940,Agmarknet
+Tamil Nadu,Erode,Perundurai,Jasmine (Malli),Madurai Malli,2026-10-21,23750,42750,33250,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Tomato,Hybrid/Local,2026-10-21,1890,2730,2310,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Small Onion,Shallots,2026-10-21,4410,6090,5250,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Big Onion,Bellary,2026-10-21,2520,3360,2940,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Potato,Kufri Jyoti,2026-10-21,2310,3150,2730,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Brinjal,Green/Spiny,2026-10-21,2100,3360,2730,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Ladies Finger,Hybrid,2026-10-21,2310,3570,2940,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Green Chilli,Local,2026-10-21,3680,5250,4410,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Carrot,Ooty,2026-10-21,3360,5040,4200,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Drumstick,Oddanchatram,2026-10-21,3150,4730,3990,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Cabbage,Local,2026-10-21,1470,2310,1890,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Cauliflower,Medium,2026-10-21,1890,2940,2420,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Paddy (Common),ADT 37 / IR 20,2026-10-21,2290,2420,2310,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Paddy (Ponni),BPT 5204,2026-10-21,2520,2940,2730,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Maize,Hybrid Yellow,2026-10-21,2190,2360,2260,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Finger Millet (Ragi),Local,2026-10-21,3990,4620,4310,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Pearl Millet (Kambu),Hybrid,2026-10-21,2630,3050,2840,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7140,7980,7560,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7770,8930,8400,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6510,7460,6930,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Sesame (Gingelly),Black / Red,2026-10-21,11550,14180,13020,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Coconut,Medium (Grade 1),2026-10-21,2940,3780,3360,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Turmeric,Finger / Bulb,2026-10-21,14180,18380,16280,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Dry Chilli,S9 / Mundu,2026-10-21,18900,25200,22050,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Banana (Poovan),Bunch,2026-10-21,2310,3360,2840,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Banana (Grand Naine),Green G9,2026-10-21,1680,2520,2100,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Mango,Banganapalli / Malgova,2026-10-21,4730,7880,6300,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Cotton,DCH 32 / MCU 5,2026-10-21,7140,8190,7670,Agmarknet
+Tamil Nadu,Kallakurichi,Chinnasalem,Jasmine (Malli),Madurai Malli,2026-10-21,26250,47250,36750,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Tomato,Hybrid/Local,2026-10-21,1800,2600,2200,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Small Onion,Shallots,2026-10-21,4200,5800,5000,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Big Onion,Bellary,2026-10-21,2400,3200,2800,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Potato,Kufri Jyoti,2026-10-21,2200,3000,2600,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Brinjal,Green/Spiny,2026-10-21,2000,3200,2600,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Ladies Finger,Hybrid,2026-10-21,2200,3400,2800,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Green Chilli,Local,2026-10-21,3500,5000,4200,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Carrot,Ooty,2026-10-21,3200,4800,4000,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Drumstick,Oddanchatram,2026-10-21,3000,4500,3800,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Cabbage,Local,2026-10-21,1400,2200,1800,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Cauliflower,Medium,2026-10-21,1800,2800,2300,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Paddy (Common),ADT 37 / IR 20,2026-10-21,2180,2300,2200,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Paddy (Ponni),BPT 5204,2026-10-21,2400,2800,2600,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Maize,Hybrid Yellow,2026-10-21,2090,2250,2150,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Finger Millet (Ragi),Local,2026-10-21,3800,4400,4100,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Pearl Millet (Kambu),Hybrid,2026-10-21,2500,2900,2700,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6800,7600,7200,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7400,8500,8000,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6200,7100,6600,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Sesame (Gingelly),Black / Red,2026-10-21,11000,13500,12400,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Coconut,Medium (Grade 1),2026-10-21,2800,3600,3200,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Turmeric,Finger / Bulb,2026-10-21,13500,17500,15500,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Dry Chilli,S9 / Mundu,2026-10-21,18000,24000,21000,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Banana (Poovan),Bunch,2026-10-21,2200,3200,2700,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Banana (Grand Naine),Green G9,2026-10-21,1600,2400,2000,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Mango,Banganapalli / Malgova,2026-10-21,4500,7500,6000,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Cotton,DCH 32 / MCU 5,2026-10-21,6800,7800,7300,Agmarknet
+Tamil Nadu,Kancheepuram,Uthiramerur,Jasmine (Malli),Madurai Malli,2026-10-21,25000,45000,35000,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Tomato,Hybrid/Local,2026-10-21,1730,2500,2110,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Small Onion,Shallots,2026-10-21,4030,5570,4800,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Big Onion,Bellary,2026-10-21,2300,3070,2690,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Potato,Kufri Jyoti,2026-10-21,2110,2880,2500,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Brinjal,Green/Spiny,2026-10-21,1920,3070,2500,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Ladies Finger,Hybrid,2026-10-21,2110,3260,2690,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Green Chilli,Local,2026-10-21,3360,4800,4030,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Carrot,Ooty,2026-10-21,3070,4610,3840,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Drumstick,Oddanchatram,2026-10-21,2880,4320,3650,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Cabbage,Local,2026-10-21,1340,2110,1730,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Cauliflower,Medium,2026-10-21,1730,2690,2210,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Paddy (Common),ADT 37 / IR 20,2026-10-21,2100,2210,2110,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Paddy (Ponni),BPT 5204,2026-10-21,2300,2690,2500,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Maize,Hybrid Yellow,2026-10-21,2010,2160,2060,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Finger Millet (Ragi),Local,2026-10-21,3650,4220,3940,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Pearl Millet (Kambu),Hybrid,2026-10-21,2400,2780,2590,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6530,7300,6910,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7100,8160,7680,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5950,6820,6340,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Sesame (Gingelly),Black / Red,2026-10-21,10560,12960,11900,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Coconut,Medium (Grade 1),2026-10-21,2690,3460,3070,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Turmeric,Finger / Bulb,2026-10-21,12960,16800,14880,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Dry Chilli,S9 / Mundu,2026-10-21,17280,23040,20160,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Banana (Poovan),Bunch,2026-10-21,2110,3070,2590,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Banana (Grand Naine),Green G9,2026-10-21,1540,2300,1920,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Mango,Banganapalli / Malgova,2026-10-21,4320,7200,5760,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Cotton,DCH 32 / MCU 5,2026-10-21,6530,7490,7010,Agmarknet
+Tamil Nadu,Kanniyakumari,Nagercoil,Jasmine (Malli),Madurai Malli,2026-10-21,24000,43200,33600,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Tomato,Hybrid/Local,2026-10-21,1890,2730,2310,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Small Onion,Shallots,2026-10-21,4410,6090,5250,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Big Onion,Bellary,2026-10-21,2520,3360,2940,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Potato,Kufri Jyoti,2026-10-21,2310,3150,2730,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Brinjal,Green/Spiny,2026-10-21,2100,3360,2730,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Ladies Finger,Hybrid,2026-10-21,2310,3570,2940,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Green Chilli,Local,2026-10-21,3680,5250,4410,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Carrot,Ooty,2026-10-21,3360,5040,4200,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Drumstick,Oddanchatram,2026-10-21,3150,4730,3990,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Cabbage,Local,2026-10-21,1470,2310,1890,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Cauliflower,Medium,2026-10-21,1890,2940,2420,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Paddy (Common),ADT 37 / IR 20,2026-10-21,2290,2420,2310,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Paddy (Ponni),BPT 5204,2026-10-21,2520,2940,2730,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Maize,Hybrid Yellow,2026-10-21,2190,2360,2260,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Finger Millet (Ragi),Local,2026-10-21,3990,4620,4310,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Pearl Millet (Kambu),Hybrid,2026-10-21,2630,3050,2840,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7140,7980,7560,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7770,8930,8400,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6510,7460,6930,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Sesame (Gingelly),Black / Red,2026-10-21,11550,14180,13020,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Coconut,Medium (Grade 1),2026-10-21,2940,3780,3360,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Turmeric,Finger / Bulb,2026-10-21,14180,18380,16280,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Dry Chilli,S9 / Mundu,2026-10-21,18900,25200,22050,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Banana (Poovan),Bunch,2026-10-21,2310,3360,2840,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Banana (Grand Naine),Green G9,2026-10-21,1680,2520,2100,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Mango,Banganapalli / Malgova,2026-10-21,4730,7880,6300,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Cotton,DCH 32 / MCU 5,2026-10-21,7140,8190,7670,Agmarknet
+Tamil Nadu,Karur,Kulithalai,Jasmine (Malli),Madurai Malli,2026-10-21,26250,47250,36750,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Tomato,Hybrid/Local,2026-10-21,1710,2470,2090,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Small Onion,Shallots,2026-10-21,3990,5510,4750,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Big Onion,Bellary,2026-10-21,2280,3040,2660,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Potato,Kufri Jyoti,2026-10-21,2090,2850,2470,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Brinjal,Green/Spiny,2026-10-21,1900,3040,2470,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Ladies Finger,Hybrid,2026-10-21,2090,3230,2660,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Green Chilli,Local,2026-10-21,3330,4750,3990,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Carrot,Ooty,2026-10-21,3040,4560,3800,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Drumstick,Oddanchatram,2026-10-21,2850,4280,3610,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Cabbage,Local,2026-10-21,1330,2090,1710,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Cauliflower,Medium,2026-10-21,1710,2660,2190,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Paddy (Common),ADT 37 / IR 20,2026-10-21,2070,2190,2090,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Paddy (Ponni),BPT 5204,2026-10-21,2280,2660,2470,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Maize,Hybrid Yellow,2026-10-21,1990,2140,2040,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Finger Millet (Ragi),Local,2026-10-21,3610,4180,3900,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Pearl Millet (Kambu),Hybrid,2026-10-21,2380,2760,2570,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6460,7220,6840,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7030,8080,7600,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5890,6750,6270,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Sesame (Gingelly),Black / Red,2026-10-21,10450,12830,11780,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Coconut,Medium (Grade 1),2026-10-21,2660,3420,3040,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Turmeric,Finger / Bulb,2026-10-21,12830,16630,14730,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Dry Chilli,S9 / Mundu,2026-10-21,17100,22800,19950,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Banana (Poovan),Bunch,2026-10-21,2090,3040,2570,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Banana (Grand Naine),Green G9,2026-10-21,1520,2280,1900,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Mango,Banganapalli / Malgova,2026-10-21,4280,7130,5700,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Cotton,DCH 32 / MCU 5,2026-10-21,6460,7410,6940,Agmarknet
+Tamil Nadu,Krishnagiri,Hosur,Jasmine (Malli),Madurai Malli,2026-10-21,23750,42750,33250,Agmarknet
+Tamil Nadu,Madurai,Madurai,Tomato,Hybrid/Local,2026-10-21,1870,2700,2290,Agmarknet
+Tamil Nadu,Madurai,Madurai,Small Onion,Shallots,2026-10-21,4370,6030,5200,Agmarknet
+Tamil Nadu,Madurai,Madurai,Big Onion,Bellary,2026-10-21,2500,3330,2910,Agmarknet
+Tamil Nadu,Madurai,Madurai,Potato,Kufri Jyoti,2026-10-21,2290,3120,2700,Agmarknet
+Tamil Nadu,Madurai,Madurai,Brinjal,Green/Spiny,2026-10-21,2080,3330,2700,Agmarknet
+Tamil Nadu,Madurai,Madurai,Ladies Finger,Hybrid,2026-10-21,2290,3540,2910,Agmarknet
+Tamil Nadu,Madurai,Madurai,Green Chilli,Local,2026-10-21,3640,5200,4370,Agmarknet
+Tamil Nadu,Madurai,Madurai,Carrot,Ooty,2026-10-21,3330,4990,4160,Agmarknet
+Tamil Nadu,Madurai,Madurai,Drumstick,Oddanchatram,2026-10-21,3120,4680,3950,Agmarknet
+Tamil Nadu,Madurai,Madurai,Cabbage,Local,2026-10-21,1460,2290,1870,Agmarknet
+Tamil Nadu,Madurai,Madurai,Cauliflower,Medium,2026-10-21,1870,2910,2390,Agmarknet
+Tamil Nadu,Madurai,Madurai,Paddy (Common),ADT 37 / IR 20,2026-10-21,2270,2390,2290,Agmarknet
+Tamil Nadu,Madurai,Madurai,Paddy (Ponni),BPT 5204,2026-10-21,2500,2910,2700,Agmarknet
+Tamil Nadu,Madurai,Madurai,Maize,Hybrid Yellow,2026-10-21,2170,2340,2240,Agmarknet
+Tamil Nadu,Madurai,Madurai,Finger Millet (Ragi),Local,2026-10-21,3950,4580,4260,Agmarknet
+Tamil Nadu,Madurai,Madurai,Pearl Millet (Kambu),Hybrid,2026-10-21,2600,3020,2810,Agmarknet
+Tamil Nadu,Madurai,Madurai,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7070,7900,7490,Agmarknet
+Tamil Nadu,Madurai,Madurai,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7700,8840,8320,Agmarknet
+Tamil Nadu,Madurai,Madurai,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6450,7380,6860,Agmarknet
+Tamil Nadu,Madurai,Madurai,Sesame (Gingelly),Black / Red,2026-10-21,11440,14040,12900,Agmarknet
+Tamil Nadu,Madurai,Madurai,Coconut,Medium (Grade 1),2026-10-21,2910,3740,3330,Agmarknet
+Tamil Nadu,Madurai,Madurai,Turmeric,Finger / Bulb,2026-10-21,14040,18200,16120,Agmarknet
+Tamil Nadu,Madurai,Madurai,Dry Chilli,S9 / Mundu,2026-10-21,18720,24960,21840,Agmarknet
+Tamil Nadu,Madurai,Madurai,Banana (Poovan),Bunch,2026-10-21,2290,3330,2810,Agmarknet
+Tamil Nadu,Madurai,Madurai,Banana (Grand Naine),Green G9,2026-10-21,1660,2500,2080,Agmarknet
+Tamil Nadu,Madurai,Madurai,Mango,Banganapalli / Malgova,2026-10-21,4680,7800,6240,Agmarknet
+Tamil Nadu,Madurai,Madurai,Cotton,DCH 32 / MCU 5,2026-10-21,7070,8110,7590,Agmarknet
+Tamil Nadu,Madurai,Madurai,Jasmine (Malli),Madurai Malli,2026-10-21,26000,46800,36400,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Tomato,Hybrid/Local,2026-10-21,1840,2650,2240,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Small Onion,Shallots,2026-10-21,4280,5920,5100,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Big Onion,Bellary,2026-10-21,2450,3260,2860,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Potato,Kufri Jyoti,2026-10-21,2240,3060,2650,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Brinjal,Green/Spiny,2026-10-21,2040,3260,2650,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Ladies Finger,Hybrid,2026-10-21,2240,3470,2860,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Green Chilli,Local,2026-10-21,3570,5100,4280,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Carrot,Ooty,2026-10-21,3260,4900,4080,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Drumstick,Oddanchatram,2026-10-21,3060,4590,3880,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Cabbage,Local,2026-10-21,1430,2240,1840,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Cauliflower,Medium,2026-10-21,1840,2860,2350,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2230,2350,2240,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Paddy (Ponni),BPT 5204,2026-10-21,2450,2860,2650,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Maize,Hybrid Yellow,2026-10-21,2130,2300,2190,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Finger Millet (Ragi),Local,2026-10-21,3880,4490,4180,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Pearl Millet (Kambu),Hybrid,2026-10-21,2550,2960,2750,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6940,7750,7340,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7550,8670,8160,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6320,7240,6730,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Sesame (Gingelly),Black / Red,2026-10-21,11220,13770,12650,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Coconut,Medium (Grade 1),2026-10-21,2860,3670,3260,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Turmeric,Finger / Bulb,2026-10-21,13770,17850,15810,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Dry Chilli,S9 / Mundu,2026-10-21,18360,24480,21420,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Banana (Poovan),Bunch,2026-10-21,2240,3260,2750,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Banana (Grand Naine),Green G9,2026-10-21,1630,2450,2040,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Mango,Banganapalli / Malgova,2026-10-21,4590,7650,6120,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Cotton,DCH 32 / MCU 5,2026-10-21,6940,7960,7450,Agmarknet
+Tamil Nadu,Mayiladuthurai,Sirkazhi,Jasmine (Malli),Madurai Malli,2026-10-21,25500,45900,35700,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Tomato,Hybrid/Local,2026-10-21,1730,2500,2110,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Small Onion,Shallots,2026-10-21,4030,5570,4800,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Big Onion,Bellary,2026-10-21,2300,3070,2690,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Potato,Kufri Jyoti,2026-10-21,2110,2880,2500,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Brinjal,Green/Spiny,2026-10-21,1920,3070,2500,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Ladies Finger,Hybrid,2026-10-21,2110,3260,2690,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Green Chilli,Local,2026-10-21,3360,4800,4030,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Carrot,Ooty,2026-10-21,3070,4610,3840,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Drumstick,Oddanchatram,2026-10-21,2880,4320,3650,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Cabbage,Local,2026-10-21,1340,2110,1730,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Cauliflower,Medium,2026-10-21,1730,2690,2210,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2100,2210,2110,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Paddy (Ponni),BPT 5204,2026-10-21,2300,2690,2500,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Maize,Hybrid Yellow,2026-10-21,2010,2160,2060,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Finger Millet (Ragi),Local,2026-10-21,3650,4220,3940,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Pearl Millet (Kambu),Hybrid,2026-10-21,2400,2780,2590,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6530,7300,6910,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7100,8160,7680,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5950,6820,6340,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Sesame (Gingelly),Black / Red,2026-10-21,10560,12960,11900,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Coconut,Medium (Grade 1),2026-10-21,2690,3460,3070,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Turmeric,Finger / Bulb,2026-10-21,12960,16800,14880,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Dry Chilli,S9 / Mundu,2026-10-21,17280,23040,20160,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Banana (Poovan),Bunch,2026-10-21,2110,3070,2590,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Banana (Grand Naine),Green G9,2026-10-21,1540,2300,1920,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Mango,Banganapalli / Malgova,2026-10-21,4320,7200,5760,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Cotton,DCH 32 / MCU 5,2026-10-21,6530,7490,7010,Agmarknet
+Tamil Nadu,Nagapattinam,Nagapattinam,Jasmine (Malli),Madurai Malli,2026-10-21,24000,43200,33600,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Tomato,Hybrid/Local,2026-10-21,1710,2470,2090,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Small Onion,Shallots,2026-10-21,3990,5510,4750,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Big Onion,Bellary,2026-10-21,2280,3040,2660,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Potato,Kufri Jyoti,2026-10-21,2090,2850,2470,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Brinjal,Green/Spiny,2026-10-21,1900,3040,2470,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Ladies Finger,Hybrid,2026-10-21,2090,3230,2660,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Green Chilli,Local,2026-10-21,3330,4750,3990,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Carrot,Ooty,2026-10-21,3040,4560,3800,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Drumstick,Oddanchatram,2026-10-21,2850,4280,3610,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Cabbage,Local,2026-10-21,1330,2090,1710,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Cauliflower,Medium,2026-10-21,1710,2660,2190,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Paddy (Common),ADT 37 / IR 20,2026-10-21,2070,2190,2090,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Paddy (Ponni),BPT 5204,2026-10-21,2280,2660,2470,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Maize,Hybrid Yellow,2026-10-21,1990,2140,2040,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Finger Millet (Ragi),Local,2026-10-21,3610,4180,3900,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Pearl Millet (Kambu),Hybrid,2026-10-21,2380,2760,2570,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6460,7220,6840,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7030,8080,7600,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5890,6750,6270,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Sesame (Gingelly),Black / Red,2026-10-21,10450,12830,11780,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Coconut,Medium (Grade 1),2026-10-21,2660,3420,3040,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Turmeric,Finger / Bulb,2026-10-21,12830,16630,14730,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Dry Chilli,S9 / Mundu,2026-10-21,17100,22800,19950,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Banana (Poovan),Bunch,2026-10-21,2090,3040,2570,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Banana (Grand Naine),Green G9,2026-10-21,1520,2280,1900,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Mango,Banganapalli / Malgova,2026-10-21,4280,7130,5700,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Cotton,DCH 32 / MCU 5,2026-10-21,6460,7410,6940,Agmarknet
+Tamil Nadu,Namakkal,Namakkal,Jasmine (Malli),Madurai Malli,2026-10-21,23750,42750,33250,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Tomato,Hybrid/Local,2026-10-21,1870,2700,2290,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Small Onion,Shallots,2026-10-21,4370,6030,5200,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Big Onion,Bellary,2026-10-21,2500,3330,2910,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Potato,Kufri Jyoti,2026-10-21,2290,3120,2700,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Brinjal,Green/Spiny,2026-10-21,2080,3330,2700,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Ladies Finger,Hybrid,2026-10-21,2290,3540,2910,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Green Chilli,Local,2026-10-21,3640,5200,4370,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Carrot,Ooty,2026-10-21,3330,4990,4160,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Drumstick,Oddanchatram,2026-10-21,3120,4680,3950,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Cabbage,Local,2026-10-21,1460,2290,1870,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Cauliflower,Medium,2026-10-21,1870,2910,2390,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Paddy (Common),ADT 37 / IR 20,2026-10-21,2270,2390,2290,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Paddy (Ponni),BPT 5204,2026-10-21,2500,2910,2700,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Maize,Hybrid Yellow,2026-10-21,2170,2340,2240,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Finger Millet (Ragi),Local,2026-10-21,3950,4580,4260,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Pearl Millet (Kambu),Hybrid,2026-10-21,2600,3020,2810,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7070,7900,7490,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7700,8840,8320,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6450,7380,6860,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Sesame (Gingelly),Black / Red,2026-10-21,11440,14040,12900,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Coconut,Medium (Grade 1),2026-10-21,2910,3740,3330,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Turmeric,Finger / Bulb,2026-10-21,14040,18200,16120,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Dry Chilli,S9 / Mundu,2026-10-21,18720,24960,21840,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Banana (Poovan),Bunch,2026-10-21,2290,3330,2810,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Banana (Grand Naine),Green G9,2026-10-21,1660,2500,2080,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Mango,Banganapalli / Malgova,2026-10-21,4680,7800,6240,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Cotton,DCH 32 / MCU 5,2026-10-21,7070,8110,7590,Agmarknet
+Tamil Nadu,Nilgiris,Coonoor,Jasmine (Malli),Madurai Malli,2026-10-21,26000,46800,36400,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Tomato,Hybrid/Local,2026-10-21,1800,2600,2200,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Small Onion,Shallots,2026-10-21,4200,5800,5000,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Big Onion,Bellary,2026-10-21,2400,3200,2800,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Potato,Kufri Jyoti,2026-10-21,2200,3000,2600,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Brinjal,Green/Spiny,2026-10-21,2000,3200,2600,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Ladies Finger,Hybrid,2026-10-21,2200,3400,2800,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Green Chilli,Local,2026-10-21,3500,5000,4200,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Carrot,Ooty,2026-10-21,3200,4800,4000,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Drumstick,Oddanchatram,2026-10-21,3000,4500,3800,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Cabbage,Local,2026-10-21,1400,2200,1800,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Cauliflower,Medium,2026-10-21,1800,2800,2300,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Paddy (Common),ADT 37 / IR 20,2026-10-21,2180,2300,2200,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Paddy (Ponni),BPT 5204,2026-10-21,2400,2800,2600,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Maize,Hybrid Yellow,2026-10-21,2090,2250,2150,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Finger Millet (Ragi),Local,2026-10-21,3800,4400,4100,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Pearl Millet (Kambu),Hybrid,2026-10-21,2500,2900,2700,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6800,7600,7200,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7400,8500,8000,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6200,7100,6600,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Sesame (Gingelly),Black / Red,2026-10-21,11000,13500,12400,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Coconut,Medium (Grade 1),2026-10-21,2800,3600,3200,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Turmeric,Finger / Bulb,2026-10-21,13500,17500,15500,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Dry Chilli,S9 / Mundu,2026-10-21,18000,24000,21000,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Banana (Poovan),Bunch,2026-10-21,2200,3200,2700,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Banana (Grand Naine),Green G9,2026-10-21,1600,2400,2000,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Mango,Banganapalli / Malgova,2026-10-21,4500,7500,6000,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Cotton,DCH 32 / MCU 5,2026-10-21,6800,7800,7300,Agmarknet
+Tamil Nadu,Perambalur,Perambalur,Jasmine (Malli),Madurai Malli,2026-10-21,25000,45000,35000,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Tomato,Hybrid/Local,2026-10-21,1760,2550,2160,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Small Onion,Shallots,2026-10-21,4120,5680,4900,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Big Onion,Bellary,2026-10-21,2350,3140,2740,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Potato,Kufri Jyoti,2026-10-21,2160,2940,2550,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Brinjal,Green/Spiny,2026-10-21,1960,3140,2550,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Ladies Finger,Hybrid,2026-10-21,2160,3330,2740,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Green Chilli,Local,2026-10-21,3430,4900,4120,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Carrot,Ooty,2026-10-21,3140,4700,3920,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Drumstick,Oddanchatram,2026-10-21,2940,4410,3720,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Cabbage,Local,2026-10-21,1370,2160,1760,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Cauliflower,Medium,2026-10-21,1760,2740,2250,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2140,2250,2160,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Paddy (Ponni),BPT 5204,2026-10-21,2350,2740,2550,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Maize,Hybrid Yellow,2026-10-21,2050,2210,2110,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Finger Millet (Ragi),Local,2026-10-21,3720,4310,4020,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Pearl Millet (Kambu),Hybrid,2026-10-21,2450,2840,2650,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6660,7450,7060,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7250,8330,7840,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6080,6960,6470,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Sesame (Gingelly),Black / Red,2026-10-21,10780,13230,12150,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Coconut,Medium (Grade 1),2026-10-21,2740,3530,3140,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Turmeric,Finger / Bulb,2026-10-21,13230,17150,15190,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Dry Chilli,S9 / Mundu,2026-10-21,17640,23520,20580,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Banana (Poovan),Bunch,2026-10-21,2160,3140,2650,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Banana (Grand Naine),Green G9,2026-10-21,1570,2350,1960,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Mango,Banganapalli / Malgova,2026-10-21,4410,7350,5880,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Cotton,DCH 32 / MCU 5,2026-10-21,6660,7640,7150,Agmarknet
+Tamil Nadu,Pudukkottai,Alangudi,Jasmine (Malli),Madurai Malli,2026-10-21,24500,44100,34300,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Tomato,Hybrid/Local,2026-10-21,1800,2600,2200,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Small Onion,Shallots,2026-10-21,4200,5800,5000,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Big Onion,Bellary,2026-10-21,2400,3200,2800,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Potato,Kufri Jyoti,2026-10-21,2200,3000,2600,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Brinjal,Green/Spiny,2026-10-21,2000,3200,2600,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Ladies Finger,Hybrid,2026-10-21,2200,3400,2800,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Green Chilli,Local,2026-10-21,3500,5000,4200,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Carrot,Ooty,2026-10-21,3200,4800,4000,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Drumstick,Oddanchatram,2026-10-21,3000,4500,3800,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Cabbage,Local,2026-10-21,1400,2200,1800,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Cauliflower,Medium,2026-10-21,1800,2800,2300,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2180,2300,2200,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Paddy (Ponni),BPT 5204,2026-10-21,2400,2800,2600,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Maize,Hybrid Yellow,2026-10-21,2090,2250,2150,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Finger Millet (Ragi),Local,2026-10-21,3800,4400,4100,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Pearl Millet (Kambu),Hybrid,2026-10-21,2500,2900,2700,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6800,7600,7200,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7400,8500,8000,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6200,7100,6600,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Sesame (Gingelly),Black / Red,2026-10-21,11000,13500,12400,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Coconut,Medium (Grade 1),2026-10-21,2800,3600,3200,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Turmeric,Finger / Bulb,2026-10-21,13500,17500,15500,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Dry Chilli,S9 / Mundu,2026-10-21,18000,24000,21000,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Banana (Poovan),Bunch,2026-10-21,2200,3200,2700,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Banana (Grand Naine),Green G9,2026-10-21,1600,2400,2000,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Mango,Banganapalli / Malgova,2026-10-21,4500,7500,6000,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Cotton,DCH 32 / MCU 5,2026-10-21,6800,7800,7300,Agmarknet
+Tamil Nadu,Ramanathapuram,Paramakudi,Jasmine (Malli),Madurai Malli,2026-10-21,25000,45000,35000,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Tomato,Hybrid/Local,2026-10-21,1750,2520,2130,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Small Onion,Shallots,2026-10-21,4070,5630,4850,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Big Onion,Bellary,2026-10-21,2330,3100,2720,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Potato,Kufri Jyoti,2026-10-21,2130,2910,2520,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Brinjal,Green/Spiny,2026-10-21,1940,3100,2520,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Ladies Finger,Hybrid,2026-10-21,2130,3300,2720,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Green Chilli,Local,2026-10-21,3400,4850,4070,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Carrot,Ooty,2026-10-21,3100,4660,3880,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Drumstick,Oddanchatram,2026-10-21,2910,4370,3690,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Cabbage,Local,2026-10-21,1360,2130,1750,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Cauliflower,Medium,2026-10-21,1750,2720,2230,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2120,2230,2130,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Paddy (Ponni),BPT 5204,2026-10-21,2330,2720,2520,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Maize,Hybrid Yellow,2026-10-21,2030,2180,2090,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Finger Millet (Ragi),Local,2026-10-21,3690,4270,3980,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Pearl Millet (Kambu),Hybrid,2026-10-21,2430,2810,2620,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6600,7370,6980,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7180,8250,7760,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6010,6890,6400,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Sesame (Gingelly),Black / Red,2026-10-21,10670,13100,12030,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Coconut,Medium (Grade 1),2026-10-21,2720,3490,3100,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Turmeric,Finger / Bulb,2026-10-21,13100,16980,15040,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Dry Chilli,S9 / Mundu,2026-10-21,17460,23280,20370,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Banana (Poovan),Bunch,2026-10-21,2130,3100,2620,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Banana (Grand Naine),Green G9,2026-10-21,1550,2330,1940,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Mango,Banganapalli / Malgova,2026-10-21,4370,7280,5820,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Cotton,DCH 32 / MCU 5,2026-10-21,6600,7570,7080,Agmarknet
+Tamil Nadu,Ranipet,Arakkonam,Jasmine (Malli),Madurai Malli,2026-10-21,24250,43650,33950,Agmarknet
+Tamil Nadu,Salem,Attur,Tomato,Hybrid/Local,2026-10-21,1750,2520,2130,Agmarknet
+Tamil Nadu,Salem,Attur,Small Onion,Shallots,2026-10-21,4070,5630,4850,Agmarknet
+Tamil Nadu,Salem,Attur,Big Onion,Bellary,2026-10-21,2330,3100,2720,Agmarknet
+Tamil Nadu,Salem,Attur,Potato,Kufri Jyoti,2026-10-21,2130,2910,2520,Agmarknet
+Tamil Nadu,Salem,Attur,Brinjal,Green/Spiny,2026-10-21,1940,3100,2520,Agmarknet
+Tamil Nadu,Salem,Attur,Ladies Finger,Hybrid,2026-10-21,2130,3300,2720,Agmarknet
+Tamil Nadu,Salem,Attur,Green Chilli,Local,2026-10-21,3400,4850,4070,Agmarknet
+Tamil Nadu,Salem,Attur,Carrot,Ooty,2026-10-21,3100,4660,3880,Agmarknet
+Tamil Nadu,Salem,Attur,Drumstick,Oddanchatram,2026-10-21,2910,4370,3690,Agmarknet
+Tamil Nadu,Salem,Attur,Cabbage,Local,2026-10-21,1360,2130,1750,Agmarknet
+Tamil Nadu,Salem,Attur,Cauliflower,Medium,2026-10-21,1750,2720,2230,Agmarknet
+Tamil Nadu,Salem,Attur,Paddy (Common),ADT 37 / IR 20,2026-10-21,2120,2230,2130,Agmarknet
+Tamil Nadu,Salem,Attur,Paddy (Ponni),BPT 5204,2026-10-21,2330,2720,2520,Agmarknet
+Tamil Nadu,Salem,Attur,Maize,Hybrid Yellow,2026-10-21,2030,2180,2090,Agmarknet
+Tamil Nadu,Salem,Attur,Finger Millet (Ragi),Local,2026-10-21,3690,4270,3980,Agmarknet
+Tamil Nadu,Salem,Attur,Pearl Millet (Kambu),Hybrid,2026-10-21,2430,2810,2620,Agmarknet
+Tamil Nadu,Salem,Attur,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6600,7370,6980,Agmarknet
+Tamil Nadu,Salem,Attur,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7180,8250,7760,Agmarknet
+Tamil Nadu,Salem,Attur,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6010,6890,6400,Agmarknet
+Tamil Nadu,Salem,Attur,Sesame (Gingelly),Black / Red,2026-10-21,10670,13100,12030,Agmarknet
+Tamil Nadu,Salem,Attur,Coconut,Medium (Grade 1),2026-10-21,2720,3490,3100,Agmarknet
+Tamil Nadu,Salem,Attur,Turmeric,Finger / Bulb,2026-10-21,13100,16980,15040,Agmarknet
+Tamil Nadu,Salem,Attur,Dry Chilli,S9 / Mundu,2026-10-21,17460,23280,20370,Agmarknet
+Tamil Nadu,Salem,Attur,Banana (Poovan),Bunch,2026-10-21,2130,3100,2620,Agmarknet
+Tamil Nadu,Salem,Attur,Banana (Grand Naine),Green G9,2026-10-21,1550,2330,1940,Agmarknet
+Tamil Nadu,Salem,Attur,Mango,Banganapalli / Malgova,2026-10-21,4370,7280,5820,Agmarknet
+Tamil Nadu,Salem,Attur,Cotton,DCH 32 / MCU 5,2026-10-21,6600,7570,7080,Agmarknet
+Tamil Nadu,Salem,Attur,Jasmine (Malli),Madurai Malli,2026-10-21,24250,43650,33950,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Tomato,Hybrid/Local,2026-10-21,1840,2650,2240,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Small Onion,Shallots,2026-10-21,4280,5920,5100,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Big Onion,Bellary,2026-10-21,2450,3260,2860,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Potato,Kufri Jyoti,2026-10-21,2240,3060,2650,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Brinjal,Green/Spiny,2026-10-21,2040,3260,2650,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Ladies Finger,Hybrid,2026-10-21,2240,3470,2860,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Green Chilli,Local,2026-10-21,3570,5100,4280,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Carrot,Ooty,2026-10-21,3260,4900,4080,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Drumstick,Oddanchatram,2026-10-21,3060,4590,3880,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Cabbage,Local,2026-10-21,1430,2240,1840,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Cauliflower,Medium,2026-10-21,1840,2860,2350,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2230,2350,2240,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Paddy (Ponni),BPT 5204,2026-10-21,2450,2860,2650,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Maize,Hybrid Yellow,2026-10-21,2130,2300,2190,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Finger Millet (Ragi),Local,2026-10-21,3880,4490,4180,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Pearl Millet (Kambu),Hybrid,2026-10-21,2550,2960,2750,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6940,7750,7340,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7550,8670,8160,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6320,7240,6730,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Sesame (Gingelly),Black / Red,2026-10-21,11220,13770,12650,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Coconut,Medium (Grade 1),2026-10-21,2860,3670,3260,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Turmeric,Finger / Bulb,2026-10-21,13770,17850,15810,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Dry Chilli,S9 / Mundu,2026-10-21,18360,24480,21420,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Banana (Poovan),Bunch,2026-10-21,2240,3260,2750,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Banana (Grand Naine),Green G9,2026-10-21,1630,2450,2040,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Mango,Banganapalli / Malgova,2026-10-21,4590,7650,6120,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Cotton,DCH 32 / MCU 5,2026-10-21,6940,7960,7450,Agmarknet
+Tamil Nadu,Sivaganga,Karaikudi,Jasmine (Malli),Madurai Malli,2026-10-21,25500,45900,35700,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Tomato,Hybrid/Local,2026-10-21,1890,2730,2310,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Small Onion,Shallots,2026-10-21,4410,6090,5250,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Big Onion,Bellary,2026-10-21,2520,3360,2940,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Potato,Kufri Jyoti,2026-10-21,2310,3150,2730,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Brinjal,Green/Spiny,2026-10-21,2100,3360,2730,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Ladies Finger,Hybrid,2026-10-21,2310,3570,2940,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Green Chilli,Local,2026-10-21,3680,5250,4410,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Carrot,Ooty,2026-10-21,3360,5040,4200,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Drumstick,Oddanchatram,2026-10-21,3150,4730,3990,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Cabbage,Local,2026-10-21,1470,2310,1890,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Cauliflower,Medium,2026-10-21,1890,2940,2420,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Paddy (Common),ADT 37 / IR 20,2026-10-21,2290,2420,2310,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Paddy (Ponni),BPT 5204,2026-10-21,2520,2940,2730,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Maize,Hybrid Yellow,2026-10-21,2190,2360,2260,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Finger Millet (Ragi),Local,2026-10-21,3990,4620,4310,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Pearl Millet (Kambu),Hybrid,2026-10-21,2630,3050,2840,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7140,7980,7560,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7770,8930,8400,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6510,7460,6930,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Sesame (Gingelly),Black / Red,2026-10-21,11550,14180,13020,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Coconut,Medium (Grade 1),2026-10-21,2940,3780,3360,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Turmeric,Finger / Bulb,2026-10-21,14180,18380,16280,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Dry Chilli,S9 / Mundu,2026-10-21,18900,25200,22050,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Banana (Poovan),Bunch,2026-10-21,2310,3360,2840,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Banana (Grand Naine),Green G9,2026-10-21,1680,2520,2100,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Mango,Banganapalli / Malgova,2026-10-21,4730,7880,6300,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Cotton,DCH 32 / MCU 5,2026-10-21,7140,8190,7670,Agmarknet
+Tamil Nadu,Tenkasi,Sankarankovil,Jasmine (Malli),Madurai Malli,2026-10-21,26250,47250,36750,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Tomato,Hybrid/Local,2026-10-21,1850,2680,2270,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Small Onion,Shallots,2026-10-21,4330,5970,5150,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Big Onion,Bellary,2026-10-21,2470,3300,2880,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Potato,Kufri Jyoti,2026-10-21,2270,3090,2680,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Brinjal,Green/Spiny,2026-10-21,2060,3300,2680,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Ladies Finger,Hybrid,2026-10-21,2270,3500,2880,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Green Chilli,Local,2026-10-21,3610,5150,4330,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Carrot,Ooty,2026-10-21,3300,4940,4120,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Drumstick,Oddanchatram,2026-10-21,3090,4640,3910,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Cabbage,Local,2026-10-21,1440,2270,1850,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Cauliflower,Medium,2026-10-21,1850,2880,2370,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2250,2370,2270,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Paddy (Ponni),BPT 5204,2026-10-21,2470,2880,2680,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Maize,Hybrid Yellow,2026-10-21,2150,2320,2210,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Finger Millet (Ragi),Local,2026-10-21,3910,4530,4220,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Pearl Millet (Kambu),Hybrid,2026-10-21,2580,2990,2780,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7000,7830,7420,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7620,8760,8240,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6390,7310,6800,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Sesame (Gingelly),Black / Red,2026-10-21,11330,13910,12770,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Coconut,Medium (Grade 1),2026-10-21,2880,3710,3300,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Turmeric,Finger / Bulb,2026-10-21,13910,18030,15970,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Dry Chilli,S9 / Mundu,2026-10-21,18540,24720,21630,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Banana (Poovan),Bunch,2026-10-21,2270,3300,2780,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Banana (Grand Naine),Green G9,2026-10-21,1650,2470,2060,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Mango,Banganapalli / Malgova,2026-10-21,4640,7730,6180,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Cotton,DCH 32 / MCU 5,2026-10-21,7000,8030,7520,Agmarknet
+Tamil Nadu,Thanjavur,Kumbakonam,Jasmine (Malli),Madurai Malli,2026-10-21,25750,46350,36050,Agmarknet
+Tamil Nadu,Theni,Cumbum,Tomato,Hybrid/Local,2026-10-21,1870,2700,2290,Agmarknet
+Tamil Nadu,Theni,Cumbum,Small Onion,Shallots,2026-10-21,4370,6030,5200,Agmarknet
+Tamil Nadu,Theni,Cumbum,Big Onion,Bellary,2026-10-21,2500,3330,2910,Agmarknet
+Tamil Nadu,Theni,Cumbum,Potato,Kufri Jyoti,2026-10-21,2290,3120,2700,Agmarknet
+Tamil Nadu,Theni,Cumbum,Brinjal,Green/Spiny,2026-10-21,2080,3330,2700,Agmarknet
+Tamil Nadu,Theni,Cumbum,Ladies Finger,Hybrid,2026-10-21,2290,3540,2910,Agmarknet
+Tamil Nadu,Theni,Cumbum,Green Chilli,Local,2026-10-21,3640,5200,4370,Agmarknet
+Tamil Nadu,Theni,Cumbum,Carrot,Ooty,2026-10-21,3330,4990,4160,Agmarknet
+Tamil Nadu,Theni,Cumbum,Drumstick,Oddanchatram,2026-10-21,3120,4680,3950,Agmarknet
+Tamil Nadu,Theni,Cumbum,Cabbage,Local,2026-10-21,1460,2290,1870,Agmarknet
+Tamil Nadu,Theni,Cumbum,Cauliflower,Medium,2026-10-21,1870,2910,2390,Agmarknet
+Tamil Nadu,Theni,Cumbum,Paddy (Common),ADT 37 / IR 20,2026-10-21,2270,2390,2290,Agmarknet
+Tamil Nadu,Theni,Cumbum,Paddy (Ponni),BPT 5204,2026-10-21,2500,2910,2700,Agmarknet
+Tamil Nadu,Theni,Cumbum,Maize,Hybrid Yellow,2026-10-21,2170,2340,2240,Agmarknet
+Tamil Nadu,Theni,Cumbum,Finger Millet (Ragi),Local,2026-10-21,3950,4580,4260,Agmarknet
+Tamil Nadu,Theni,Cumbum,Pearl Millet (Kambu),Hybrid,2026-10-21,2600,3020,2810,Agmarknet
+Tamil Nadu,Theni,Cumbum,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7070,7900,7490,Agmarknet
+Tamil Nadu,Theni,Cumbum,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7700,8840,8320,Agmarknet
+Tamil Nadu,Theni,Cumbum,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6450,7380,6860,Agmarknet
+Tamil Nadu,Theni,Cumbum,Sesame (Gingelly),Black / Red,2026-10-21,11440,14040,12900,Agmarknet
+Tamil Nadu,Theni,Cumbum,Coconut,Medium (Grade 1),2026-10-21,2910,3740,3330,Agmarknet
+Tamil Nadu,Theni,Cumbum,Turmeric,Finger / Bulb,2026-10-21,14040,18200,16120,Agmarknet
+Tamil Nadu,Theni,Cumbum,Dry Chilli,S9 / Mundu,2026-10-21,18720,24960,21840,Agmarknet
+Tamil Nadu,Theni,Cumbum,Banana (Poovan),Bunch,2026-10-21,2290,3330,2810,Agmarknet
+Tamil Nadu,Theni,Cumbum,Banana (Grand Naine),Green G9,2026-10-21,1660,2500,2080,Agmarknet
+Tamil Nadu,Theni,Cumbum,Mango,Banganapalli / Malgova,2026-10-21,4680,7800,6240,Agmarknet
+Tamil Nadu,Theni,Cumbum,Cotton,DCH 32 / MCU 5,2026-10-21,7070,8110,7590,Agmarknet
+Tamil Nadu,Theni,Cumbum,Jasmine (Malli),Madurai Malli,2026-10-21,26000,46800,36400,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Tomato,Hybrid/Local,2026-10-21,1760,2550,2160,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Small Onion,Shallots,2026-10-21,4120,5680,4900,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Big Onion,Bellary,2026-10-21,2350,3140,2740,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Potato,Kufri Jyoti,2026-10-21,2160,2940,2550,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Brinjal,Green/Spiny,2026-10-21,1960,3140,2550,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Ladies Finger,Hybrid,2026-10-21,2160,3330,2740,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Green Chilli,Local,2026-10-21,3430,4900,4120,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Carrot,Ooty,2026-10-21,3140,4700,3920,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Drumstick,Oddanchatram,2026-10-21,2940,4410,3720,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Cabbage,Local,2026-10-21,1370,2160,1760,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Cauliflower,Medium,2026-10-21,1760,2740,2250,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Paddy (Common),ADT 37 / IR 20,2026-10-21,2140,2250,2160,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Paddy (Ponni),BPT 5204,2026-10-21,2350,2740,2550,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Maize,Hybrid Yellow,2026-10-21,2050,2210,2110,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Finger Millet (Ragi),Local,2026-10-21,3720,4310,4020,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Pearl Millet (Kambu),Hybrid,2026-10-21,2450,2840,2650,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6660,7450,7060,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7250,8330,7840,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6080,6960,6470,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Sesame (Gingelly),Black / Red,2026-10-21,10780,13230,12150,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Coconut,Medium (Grade 1),2026-10-21,2740,3530,3140,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Turmeric,Finger / Bulb,2026-10-21,13230,17150,15190,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Dry Chilli,S9 / Mundu,2026-10-21,17640,23520,20580,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Banana (Poovan),Bunch,2026-10-21,2160,3140,2650,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Banana (Grand Naine),Green G9,2026-10-21,1570,2350,1960,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Mango,Banganapalli / Malgova,2026-10-21,4410,7350,5880,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Cotton,DCH 32 / MCU 5,2026-10-21,6660,7640,7150,Agmarknet
+Tamil Nadu,Thoothukudi,Kovilpatti,Jasmine (Malli),Madurai Malli,2026-10-21,24500,44100,34300,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Tomato,Hybrid/Local,2026-10-21,1850,2680,2270,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Small Onion,Shallots,2026-10-21,4330,5970,5150,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Big Onion,Bellary,2026-10-21,2470,3300,2880,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Potato,Kufri Jyoti,2026-10-21,2270,3090,2680,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Brinjal,Green/Spiny,2026-10-21,2060,3300,2680,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Ladies Finger,Hybrid,2026-10-21,2270,3500,2880,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Green Chilli,Local,2026-10-21,3610,5150,4330,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Carrot,Ooty,2026-10-21,3300,4940,4120,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Drumstick,Oddanchatram,2026-10-21,3090,4640,3910,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Cabbage,Local,2026-10-21,1440,2270,1850,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Cauliflower,Medium,2026-10-21,1850,2880,2370,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Paddy (Common),ADT 37 / IR 20,2026-10-21,2250,2370,2270,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Paddy (Ponni),BPT 5204,2026-10-21,2470,2880,2680,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Maize,Hybrid Yellow,2026-10-21,2150,2320,2210,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Finger Millet (Ragi),Local,2026-10-21,3910,4530,4220,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Pearl Millet (Kambu),Hybrid,2026-10-21,2580,2990,2780,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7000,7830,7420,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7620,8760,8240,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6390,7310,6800,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Sesame (Gingelly),Black / Red,2026-10-21,11330,13910,12770,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Coconut,Medium (Grade 1),2026-10-21,2880,3710,3300,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Turmeric,Finger / Bulb,2026-10-21,13910,18030,15970,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Dry Chilli,S9 / Mundu,2026-10-21,18540,24720,21630,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Banana (Poovan),Bunch,2026-10-21,2270,3300,2780,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Banana (Grand Naine),Green G9,2026-10-21,1650,2470,2060,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Mango,Banganapalli / Malgova,2026-10-21,4640,7730,6180,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Cotton,DCH 32 / MCU 5,2026-10-21,7000,8030,7520,Agmarknet
+Tamil Nadu,Tiruchirappalli,Manachanallur,Jasmine (Malli),Madurai Malli,2026-10-21,25750,46350,36050,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Tomato,Hybrid/Local,2026-10-21,1870,2700,2290,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Small Onion,Shallots,2026-10-21,4370,6030,5200,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Big Onion,Bellary,2026-10-21,2500,3330,2910,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Potato,Kufri Jyoti,2026-10-21,2290,3120,2700,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Brinjal,Green/Spiny,2026-10-21,2080,3330,2700,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Ladies Finger,Hybrid,2026-10-21,2290,3540,2910,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Green Chilli,Local,2026-10-21,3640,5200,4370,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Carrot,Ooty,2026-10-21,3330,4990,4160,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Drumstick,Oddanchatram,2026-10-21,3120,4680,3950,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Cabbage,Local,2026-10-21,1460,2290,1870,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Cauliflower,Medium,2026-10-21,1870,2910,2390,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Paddy (Common),ADT 37 / IR 20,2026-10-21,2270,2390,2290,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Paddy (Ponni),BPT 5204,2026-10-21,2500,2910,2700,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Maize,Hybrid Yellow,2026-10-21,2170,2340,2240,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Finger Millet (Ragi),Local,2026-10-21,3950,4580,4260,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Pearl Millet (Kambu),Hybrid,2026-10-21,2600,3020,2810,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7070,7900,7490,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7700,8840,8320,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6450,7380,6860,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Sesame (Gingelly),Black / Red,2026-10-21,11440,14040,12900,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Coconut,Medium (Grade 1),2026-10-21,2910,3740,3330,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Turmeric,Finger / Bulb,2026-10-21,14040,18200,16120,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Dry Chilli,S9 / Mundu,2026-10-21,18720,24960,21840,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Banana (Poovan),Bunch,2026-10-21,2290,3330,2810,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Banana (Grand Naine),Green G9,2026-10-21,1660,2500,2080,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Mango,Banganapalli / Malgova,2026-10-21,4680,7800,6240,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Cotton,DCH 32 / MCU 5,2026-10-21,7070,8110,7590,Agmarknet
+Tamil Nadu,Tirunelveli,Tirunelveli,Jasmine (Malli),Madurai Malli,2026-10-21,26000,46800,36400,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Tomato,Hybrid/Local,2026-10-21,1760,2550,2160,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Small Onion,Shallots,2026-10-21,4120,5680,4900,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Big Onion,Bellary,2026-10-21,2350,3140,2740,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Potato,Kufri Jyoti,2026-10-21,2160,2940,2550,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Brinjal,Green/Spiny,2026-10-21,1960,3140,2550,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Ladies Finger,Hybrid,2026-10-21,2160,3330,2740,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Green Chilli,Local,2026-10-21,3430,4900,4120,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Carrot,Ooty,2026-10-21,3140,4700,3920,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Drumstick,Oddanchatram,2026-10-21,2940,4410,3720,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Cabbage,Local,2026-10-21,1370,2160,1760,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Cauliflower,Medium,2026-10-21,1760,2740,2250,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Paddy (Common),ADT 37 / IR 20,2026-10-21,2140,2250,2160,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Paddy (Ponni),BPT 5204,2026-10-21,2350,2740,2550,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Maize,Hybrid Yellow,2026-10-21,2050,2210,2110,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Finger Millet (Ragi),Local,2026-10-21,3720,4310,4020,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Pearl Millet (Kambu),Hybrid,2026-10-21,2450,2840,2650,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6660,7450,7060,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7250,8330,7840,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6080,6960,6470,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Sesame (Gingelly),Black / Red,2026-10-21,10780,13230,12150,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Coconut,Medium (Grade 1),2026-10-21,2740,3530,3140,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Turmeric,Finger / Bulb,2026-10-21,13230,17150,15190,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Dry Chilli,S9 / Mundu,2026-10-21,17640,23520,20580,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Banana (Poovan),Bunch,2026-10-21,2160,3140,2650,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Banana (Grand Naine),Green G9,2026-10-21,1570,2350,1960,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Mango,Banganapalli / Malgova,2026-10-21,4410,7350,5880,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Cotton,DCH 32 / MCU 5,2026-10-21,6660,7640,7150,Agmarknet
+Tamil Nadu,Tirupathur,Tirupathur,Jasmine (Malli),Madurai Malli,2026-10-21,24500,44100,34300,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Tomato,Hybrid/Local,2026-10-21,1750,2520,2130,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Small Onion,Shallots,2026-10-21,4070,5630,4850,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Big Onion,Bellary,2026-10-21,2330,3100,2720,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Potato,Kufri Jyoti,2026-10-21,2130,2910,2520,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Brinjal,Green/Spiny,2026-10-21,1940,3100,2520,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Ladies Finger,Hybrid,2026-10-21,2130,3300,2720,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Green Chilli,Local,2026-10-21,3400,4850,4070,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Carrot,Ooty,2026-10-21,3100,4660,3880,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Drumstick,Oddanchatram,2026-10-21,2910,4370,3690,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Cabbage,Local,2026-10-21,1360,2130,1750,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Cauliflower,Medium,2026-10-21,1750,2720,2230,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2120,2230,2130,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Paddy (Ponni),BPT 5204,2026-10-21,2330,2720,2520,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Maize,Hybrid Yellow,2026-10-21,2030,2180,2090,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Finger Millet (Ragi),Local,2026-10-21,3690,4270,3980,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Pearl Millet (Kambu),Hybrid,2026-10-21,2430,2810,2620,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6600,7370,6980,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7180,8250,7760,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6010,6890,6400,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Sesame (Gingelly),Black / Red,2026-10-21,10670,13100,12030,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Coconut,Medium (Grade 1),2026-10-21,2720,3490,3100,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Turmeric,Finger / Bulb,2026-10-21,13100,16980,15040,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Dry Chilli,S9 / Mundu,2026-10-21,17460,23280,20370,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Banana (Poovan),Bunch,2026-10-21,2130,3100,2620,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Banana (Grand Naine),Green G9,2026-10-21,1550,2330,1940,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Mango,Banganapalli / Malgova,2026-10-21,4370,7280,5820,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Cotton,DCH 32 / MCU 5,2026-10-21,6600,7570,7080,Agmarknet
+Tamil Nadu,Tiruppur,Kangayam,Jasmine (Malli),Madurai Malli,2026-10-21,24250,43650,33950,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Tomato,Hybrid/Local,2026-10-21,1760,2550,2160,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Small Onion,Shallots,2026-10-21,4120,5680,4900,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Big Onion,Bellary,2026-10-21,2350,3140,2740,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Potato,Kufri Jyoti,2026-10-21,2160,2940,2550,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Brinjal,Green/Spiny,2026-10-21,1960,3140,2550,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Ladies Finger,Hybrid,2026-10-21,2160,3330,2740,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Green Chilli,Local,2026-10-21,3430,4900,4120,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Carrot,Ooty,2026-10-21,3140,4700,3920,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Drumstick,Oddanchatram,2026-10-21,2940,4410,3720,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Cabbage,Local,2026-10-21,1370,2160,1760,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Cauliflower,Medium,2026-10-21,1760,2740,2250,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Paddy (Common),ADT 37 / IR 20,2026-10-21,2140,2250,2160,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Paddy (Ponni),BPT 5204,2026-10-21,2350,2740,2550,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Maize,Hybrid Yellow,2026-10-21,2050,2210,2110,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Finger Millet (Ragi),Local,2026-10-21,3720,4310,4020,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Pearl Millet (Kambu),Hybrid,2026-10-21,2450,2840,2650,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6660,7450,7060,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7250,8330,7840,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6080,6960,6470,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Sesame (Gingelly),Black / Red,2026-10-21,10780,13230,12150,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Coconut,Medium (Grade 1),2026-10-21,2740,3530,3140,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Turmeric,Finger / Bulb,2026-10-21,13230,17150,15190,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Dry Chilli,S9 / Mundu,2026-10-21,17640,23520,20580,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Banana (Poovan),Bunch,2026-10-21,2160,3140,2650,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Banana (Grand Naine),Green G9,2026-10-21,1570,2350,1960,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Mango,Banganapalli / Malgova,2026-10-21,4410,7350,5880,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Cotton,DCH 32 / MCU 5,2026-10-21,6660,7640,7150,Agmarknet
+Tamil Nadu,Tiruvallur,Tiruttani,Jasmine (Malli),Madurai Malli,2026-10-21,24500,44100,34300,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Tomato,Hybrid/Local,2026-10-21,1850,2680,2270,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Small Onion,Shallots,2026-10-21,4330,5970,5150,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Big Onion,Bellary,2026-10-21,2470,3300,2880,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Potato,Kufri Jyoti,2026-10-21,2270,3090,2680,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Brinjal,Green/Spiny,2026-10-21,2060,3300,2680,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Ladies Finger,Hybrid,2026-10-21,2270,3500,2880,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Green Chilli,Local,2026-10-21,3610,5150,4330,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Carrot,Ooty,2026-10-21,3300,4940,4120,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Drumstick,Oddanchatram,2026-10-21,3090,4640,3910,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Cabbage,Local,2026-10-21,1440,2270,1850,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Cauliflower,Medium,2026-10-21,1850,2880,2370,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Paddy (Common),ADT 37 / IR 20,2026-10-21,2250,2370,2270,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Paddy (Ponni),BPT 5204,2026-10-21,2470,2880,2680,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Maize,Hybrid Yellow,2026-10-21,2150,2320,2210,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Finger Millet (Ragi),Local,2026-10-21,3910,4530,4220,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Pearl Millet (Kambu),Hybrid,2026-10-21,2580,2990,2780,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,7000,7830,7420,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7620,8760,8240,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6390,7310,6800,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Sesame (Gingelly),Black / Red,2026-10-21,11330,13910,12770,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Coconut,Medium (Grade 1),2026-10-21,2880,3710,3300,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Turmeric,Finger / Bulb,2026-10-21,13910,18030,15970,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Dry Chilli,S9 / Mundu,2026-10-21,18540,24720,21630,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Banana (Poovan),Bunch,2026-10-21,2270,3300,2780,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Banana (Grand Naine),Green G9,2026-10-21,1650,2470,2060,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Mango,Banganapalli / Malgova,2026-10-21,4640,7730,6180,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Cotton,DCH 32 / MCU 5,2026-10-21,7000,8030,7520,Agmarknet
+Tamil Nadu,Tiruvannamalai,Tiruvannamalai,Jasmine (Malli),Madurai Malli,2026-10-21,25750,46350,36050,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Tomato,Hybrid/Local,2026-10-21,1710,2470,2090,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Small Onion,Shallots,2026-10-21,3990,5510,4750,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Big Onion,Bellary,2026-10-21,2280,3040,2660,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Potato,Kufri Jyoti,2026-10-21,2090,2850,2470,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Brinjal,Green/Spiny,2026-10-21,1900,3040,2470,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Ladies Finger,Hybrid,2026-10-21,2090,3230,2660,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Green Chilli,Local,2026-10-21,3330,4750,3990,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Carrot,Ooty,2026-10-21,3040,4560,3800,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Drumstick,Oddanchatram,2026-10-21,2850,4280,3610,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Cabbage,Local,2026-10-21,1330,2090,1710,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Cauliflower,Medium,2026-10-21,1710,2660,2190,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2070,2190,2090,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Paddy (Ponni),BPT 5204,2026-10-21,2280,2660,2470,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Maize,Hybrid Yellow,2026-10-21,1990,2140,2040,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Finger Millet (Ragi),Local,2026-10-21,3610,4180,3900,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Pearl Millet (Kambu),Hybrid,2026-10-21,2380,2760,2570,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6460,7220,6840,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7030,8080,7600,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5890,6750,6270,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Sesame (Gingelly),Black / Red,2026-10-21,10450,12830,11780,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Coconut,Medium (Grade 1),2026-10-21,2660,3420,3040,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Turmeric,Finger / Bulb,2026-10-21,12830,16630,14730,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Dry Chilli,S9 / Mundu,2026-10-21,17100,22800,19950,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Banana (Poovan),Bunch,2026-10-21,2090,3040,2570,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Banana (Grand Naine),Green G9,2026-10-21,1520,2280,1900,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Mango,Banganapalli / Malgova,2026-10-21,4280,7130,5700,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Cotton,DCH 32 / MCU 5,2026-10-21,6460,7410,6940,Agmarknet
+Tamil Nadu,Tiruvarur,Mannargudi,Jasmine (Malli),Madurai Malli,2026-10-21,23750,42750,33250,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Tomato,Hybrid/Local,2026-10-21,1730,2500,2110,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Small Onion,Shallots,2026-10-21,4030,5570,4800,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Big Onion,Bellary,2026-10-21,2300,3070,2690,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Potato,Kufri Jyoti,2026-10-21,2110,2880,2500,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Brinjal,Green/Spiny,2026-10-21,1920,3070,2500,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Ladies Finger,Hybrid,2026-10-21,2110,3260,2690,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Green Chilli,Local,2026-10-21,3360,4800,4030,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Carrot,Ooty,2026-10-21,3070,4610,3840,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Drumstick,Oddanchatram,2026-10-21,2880,4320,3650,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Cabbage,Local,2026-10-21,1340,2110,1730,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Cauliflower,Medium,2026-10-21,1730,2690,2210,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Paddy (Common),ADT 37 / IR 20,2026-10-21,2100,2210,2110,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Paddy (Ponni),BPT 5204,2026-10-21,2300,2690,2500,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Maize,Hybrid Yellow,2026-10-21,2010,2160,2060,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Finger Millet (Ragi),Local,2026-10-21,3650,4220,3940,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Pearl Millet (Kambu),Hybrid,2026-10-21,2400,2780,2590,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6530,7300,6910,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7100,8160,7680,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Groundnut (Pod),TMV 7 / Pod,2026-10-21,5950,6820,6340,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Sesame (Gingelly),Black / Red,2026-10-21,10560,12960,11900,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Coconut,Medium (Grade 1),2026-10-21,2690,3460,3070,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Turmeric,Finger / Bulb,2026-10-21,12960,16800,14880,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Dry Chilli,S9 / Mundu,2026-10-21,17280,23040,20160,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Banana (Poovan),Bunch,2026-10-21,2110,3070,2590,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Banana (Grand Naine),Green G9,2026-10-21,1540,2300,1920,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Mango,Banganapalli / Malgova,2026-10-21,4320,7200,5760,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Cotton,DCH 32 / MCU 5,2026-10-21,6530,7490,7010,Agmarknet
+Tamil Nadu,Vellore,Katpadi,Jasmine (Malli),Madurai Malli,2026-10-21,24000,43200,33600,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Tomato,Hybrid/Local,2026-10-21,1820,2630,2220,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Small Onion,Shallots,2026-10-21,4240,5860,5050,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Big Onion,Bellary,2026-10-21,2420,3230,2830,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Potato,Kufri Jyoti,2026-10-21,2220,3030,2630,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Brinjal,Green/Spiny,2026-10-21,2020,3230,2630,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Ladies Finger,Hybrid,2026-10-21,2220,3430,2830,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Green Chilli,Local,2026-10-21,3540,5050,4240,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Carrot,Ooty,2026-10-21,3230,4850,4040,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Drumstick,Oddanchatram,2026-10-21,3030,4550,3840,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Cabbage,Local,2026-10-21,1410,2220,1820,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Cauliflower,Medium,2026-10-21,1820,2830,2320,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2200,2320,2220,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Paddy (Ponni),BPT 5204,2026-10-21,2420,2830,2630,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Maize,Hybrid Yellow,2026-10-21,2110,2270,2170,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Finger Millet (Ragi),Local,2026-10-21,3840,4440,4140,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Pearl Millet (Kambu),Hybrid,2026-10-21,2530,2930,2730,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6870,7680,7270,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7470,8590,8080,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6260,7170,6670,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Sesame (Gingelly),Black / Red,2026-10-21,11110,13640,12520,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Coconut,Medium (Grade 1),2026-10-21,2830,3640,3230,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Turmeric,Finger / Bulb,2026-10-21,13640,17680,15660,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Dry Chilli,S9 / Mundu,2026-10-21,18180,24240,21210,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Banana (Poovan),Bunch,2026-10-21,2220,3230,2730,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Banana (Grand Naine),Green G9,2026-10-21,1620,2420,2020,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Mango,Banganapalli / Malgova,2026-10-21,4550,7580,6060,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Cotton,DCH 32 / MCU 5,2026-10-21,6870,7880,7370,Agmarknet
+Tamil Nadu,Villupuram,Tindivanam,Jasmine (Malli),Madurai Malli,2026-10-21,25250,45450,35350,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Tomato,Hybrid/Local,2026-10-21,1750,2520,2130,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Small Onion,Shallots,2026-10-21,4070,5630,4850,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Big Onion,Bellary,2026-10-21,2330,3100,2720,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Potato,Kufri Jyoti,2026-10-21,2130,2910,2520,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Brinjal,Green/Spiny,2026-10-21,1940,3100,2520,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Ladies Finger,Hybrid,2026-10-21,2130,3300,2720,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Green Chilli,Local,2026-10-21,3400,4850,4070,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Carrot,Ooty,2026-10-21,3100,4660,3880,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Drumstick,Oddanchatram,2026-10-21,2910,4370,3690,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Cabbage,Local,2026-10-21,1360,2130,1750,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Cauliflower,Medium,2026-10-21,1750,2720,2230,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Paddy (Common),ADT 37 / IR 20,2026-10-21,2120,2230,2130,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Paddy (Ponni),BPT 5204,2026-10-21,2330,2720,2520,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Maize,Hybrid Yellow,2026-10-21,2030,2180,2090,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Finger Millet (Ragi),Local,2026-10-21,3690,4270,3980,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Pearl Millet (Kambu),Hybrid,2026-10-21,2430,2810,2620,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Blackgram (Urad),VBN 8 / FAQ,2026-10-21,6600,7370,6980,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Greengram (Moong),VBN 4 / FAQ,2026-10-21,7180,8250,7760,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Groundnut (Pod),TMV 7 / Pod,2026-10-21,6010,6890,6400,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Sesame (Gingelly),Black / Red,2026-10-21,10670,13100,12030,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Coconut,Medium (Grade 1),2026-10-21,2720,3490,3100,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Turmeric,Finger / Bulb,2026-10-21,13100,16980,15040,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Dry Chilli,S9 / Mundu,2026-10-21,17460,23280,20370,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Banana (Poovan),Bunch,2026-10-21,2130,3100,2620,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Banana (Grand Naine),Green G9,2026-10-21,1550,2330,1940,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Mango,Banganapalli / Malgova,2026-10-21,4370,7280,5820,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Cotton,DCH 32 / MCU 5,2026-10-21,6600,7570,7080,Agmarknet
+Tamil Nadu,Virudhunagar,Rajapalayam,Jasmine (Malli),Madurai Malli,2026-10-21,24250,43650,33950,Agmarknet

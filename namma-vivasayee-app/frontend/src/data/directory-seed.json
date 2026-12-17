@@ -1,0 +1,4053 @@
+{
+  "entries": [
+    {
+      "kind": "officer",
+      "district": "Ariyalur",
+      "sort": 1,
+      "data": {
+        "name": "Thiru. T. Lenin",
+        "role": "Assistant Agriculture Officer (AAO) — Ariyalur Block & Alanduraiyarkattalai",
+        "place": "VAO Office / Village Administrative Office, Alanduraiyarkattalai, Ariyalur - 621704",
+        "visit_days": "TUE (27/10/2026) (VAO OFFICE, 10 AM - 4 PM)",
+        "phone": "9751970038",
+        "whatsapp": "9751970038",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2509_e0c7847d22fe972e.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: KARUPPILAKATTALAI"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ariyalur",
+      "sort": 2,
+      "data": {
+        "name": "Tmt. R. Sindhuja, M.Sc. (Agri)",
+        "role": "Agricultural Officer (AO) — Ariyalur Block",
+        "place": "Block Agricultural Extension Centre, Collectorate Complex Road, Ariyalur - 621704",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6369654791",
+        "whatsapp": "6369654791",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1989_89bce44bb17e513e.jpg",
+        "note": "Official Block Agricultural Officer verified from TN Agrisnet (UATT 2.0). Block supervision, farm mechanization subsidies, soil health card & certified seed distribution."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ariyalur",
+      "sort": 3,
+      "data": {
+        "name": "Nitheeswaran V",
+        "role": "Assistant Agriculture Officer — Andimadam Block & Alagapuram",
+        "place": "Village administrative office, Alagapuram, Andimadam, Ariyalur",
+        "visit_days": "THU (29/10/2026) (Village administrative office)",
+        "phone": "9994512390",
+        "whatsapp": "9994512390",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3127_24616d66c0b7ec0f.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Azhagapuram"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ariyalur",
+      "sort": 4,
+      "data": {
+        "name": "R.RADHIKA",
+        "role": "Agricultural Officer (AO) — Andimadam Block",
+        "place": "Block Agricultural Extension Centre, Andimadam, Ariyalur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9943648446",
+        "whatsapp": "9943648446",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_108_b36706d358b9bb87.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Chengalpattu",
+      "sort": 5,
+      "data": {
+        "name": "S.Thenarasu",
+        "role": "Assistant Agriculture Officer — Acharapakkam Block & Achirupakkam",
+        "place": "VAO, Office, Achirupakkam, Acharapakkam, Chengalpattu",
+        "visit_days": "MON (02/11/2026) (VAO, Office)",
+        "phone": "8825582855",
+        "whatsapp": "8825582855",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3040_8ee6319be3282a8d.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: ACHARPAKKAM "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Chengalpattu",
+      "sort": 6,
+      "data": {
+        "name": "R.OMPrakash",
+        "role": "Deputy Agricultural Officer (DYAO) — Acharapakkam Block",
+        "place": "Block Agricultural Extension Centre, Acharapakkam, Chengalpattu",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9789895406",
+        "whatsapp": "9789895406",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1168_e31880beff4b0d77.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Chengalpattu",
+      "sort": 7,
+      "data": {
+        "name": "VEKATESAN N",
+        "role": "Assistant Agriculture Officer — Chithamur Block & Agaram",
+        "place": "VAO OFFICE, Agaram, Chithamur, Chengalpattu",
+        "visit_days": "MON (02/11/2026) (VAO OFFICE)",
+        "phone": "8124692421",
+        "whatsapp": "8124692421",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2476_a86a58c966ee5bf4.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Puthirankottai"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Chengalpattu",
+      "sort": 8,
+      "data": {
+        "name": "M.Vignesh",
+        "role": "Agricultural Officer (AO) — Chithamur Block",
+        "place": "Block Agricultural Extension Centre, Chithamur, Chengalpattu",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9786502270",
+        "whatsapp": "9786502270",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1535_2a0d718e29b0499f.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Coimbatore",
+      "sort": 9,
+      "data": {
+        "name": "S.MEDONA NITHYA",
+        "role": "Assistant Agriculture Officer — Anaimalai Block & Marchinaickenpalayam",
+        "place": "DHIVANSAPUDUR VAO OFFICE, Marchinaickenpalayam, Anaimalai, Coimbatore",
+        "visit_days": "MON (02/11/2026) (DHIVANSAPUDUR VAO OFFICE)",
+        "phone": "7639752711",
+        "whatsapp": "7639752711",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1528_32b99d8bc3fae112.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: DIVANSAPUDHUR"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Coimbatore",
+      "sort": 10,
+      "data": {
+        "name": "S.Siva Kumar",
+        "role": "Deputy Agricultural Officer (DYAO) — Anaimalai Block",
+        "place": "Block Agricultural Extension Centre, Anaimalai, Coimbatore",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9994612611",
+        "whatsapp": "9994612611",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1040_3122e4b09b30a945.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Coimbatore",
+      "sort": 11,
+      "data": {
+        "name": "R Revathi",
+        "role": "Assistant Horticulture Officer — Annur Block & Akkaraisengapalli",
+        "place": "VAO OFFICE, Akkaraisengapalli, Annur, Coimbatore",
+        "visit_days": "MON (02/11/2026) (VAO OFFICE)",
+        "phone": "9952682230",
+        "whatsapp": "9952682230",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3504_7a92cfb9c43d92b8.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Akkarai sengappalli"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Coimbatore",
+      "sort": 12,
+      "data": {
+        "name": "Monisha",
+        "role": "Horticultural Officer (HO) — Annur Block",
+        "place": "Block Agricultural Extension Centre, Annur, Coimbatore",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8667523197",
+        "whatsapp": "8667523197",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Cuddalore",
+      "sort": 13,
+      "data": {
+        "name": "R. Palanisamy",
+        "role": "Assistant Horticulture Officer — Annagramam Block & Akkadavalli",
+        "place": "Village Administrative office, Akkadavalli, Annagramam, Cuddalore",
+        "visit_days": "TUE (27/10/2026) (Village Administrative office)",
+        "phone": "7904837707",
+        "whatsapp": "7904837707",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3601_a0a339e762aaa4ec.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Karmboor"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Cuddalore",
+      "sort": 14,
+      "data": {
+        "name": "Markandeyan",
+        "role": "Horticultural Officer (HO) — Annagramam Block",
+        "place": "Block Agricultural Extension Centre, Annagramam, Cuddalore",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8072487074",
+        "whatsapp": "8072487074",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1904_889a83bc731e1663.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Cuddalore",
+      "sort": 15,
+      "data": {
+        "name": "Vijayakumar",
+        "role": "Assistant Agriculture Officer — Cuddalore Block & Alagiyanatham",
+        "place": "village Administrative office, Alagiyanatham, Cuddalore, Cuddalore",
+        "visit_days": "WED (28/10/2026) (village Administrative office)",
+        "phone": "9487880656",
+        "whatsapp": "9487880656",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2813_5f175ce861f871fa.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: THIRUPPANAMPAKKAM"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Cuddalore",
+      "sort": 16,
+      "data": {
+        "name": "PONNIVALAVAN",
+        "role": "Agricultural Officer (AO) — Cuddalore Block",
+        "place": "Block Agricultural Extension Centre, Cuddalore, Cuddalore",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6380337059",
+        "whatsapp": "6380337059",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1370_c0cbf03d6703adf4.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dharmapuri",
+      "sort": 17,
+      "data": {
+        "name": "V MUNIAPPAN",
+        "role": "Assistant Agriculture Officer — Dharmapuri Block & Goduhalli",
+        "place": "GODUHALLI VAO OFFICE, Goduhalli, Dharmapuri, Dharmapuri",
+        "visit_days": "MON (02/11/2026) (GODUHALLI VAO OFFICE)",
+        "phone": "8300272601",
+        "whatsapp": "8300272601",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_287_50ed3ad23617e2d2.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: V MUTHAMPATTI"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dharmapuri",
+      "sort": 18,
+      "data": {
+        "name": "A.Illavarasi",
+        "role": "Agricultural Officer (AO) — Dharmapuri Block",
+        "place": "Block Agricultural Extension Centre, Dharmapuri, Dharmapuri",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9486291404",
+        "whatsapp": "9486291404",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_267_9343fb25ab717e17.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dharmapuri",
+      "sort": 19,
+      "data": {
+        "name": "RASUL E",
+        "role": "Assistant Agriculture Officer — Harur Block & Ilaiyampatty",
+        "place": "VILLAGE PANCHYAT OFFICE  /ஊராட்சி மன்ற அலுவலகம், Ilaiyampatty, Harur, Dharmapuri",
+        "visit_days": "THU (29/10/2026) (VILLAGE PANCHYAT OFFICE  /ஊராட்சி மன்ற அலுவலகம்)",
+        "phone": "7812884778",
+        "whatsapp": "7812884778",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_640_e2e6bc35de258d63.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: MAMPATTI"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dharmapuri",
+      "sort": 20,
+      "data": {
+        "name": "K.Madurakavi",
+        "role": "Agricultural Officer (AO) — Harur Block",
+        "place": "Block Agricultural Extension Centre, Harur, Dharmapuri",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9715487625",
+        "whatsapp": "9715487625",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_483_8ecff0852ba5297a.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dindigul",
+      "sort": 21,
+      "data": {
+        "name": "T.Murugan",
+        "role": "Assistant Horticulture Officer — Athoor Block & Aiyampalayam",
+        "place": "Ayyankottai Panchayat office, Aiyampalayam, Athoor, Dindigul",
+        "visit_days": "MON (02/11/2026) (Ayyankottai Panchayat office)",
+        "phone": "7904954369",
+        "whatsapp": "7904954369",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2304_b5152a435de352b7.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Ayyampalayam"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dindigul",
+      "sort": 22,
+      "data": {
+        "name": "Lakhsmanan",
+        "role": "Horticultural Officer (HO) — Athoor Block",
+        "place": "Block Agricultural Extension Centre, Athoor, Dindigul",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9443709071",
+        "whatsapp": "9443709071",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_644_cafd6b16be038c39.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dindigul",
+      "sort": 23,
+      "data": {
+        "name": "Muthulakshmi.R",
+        "role": "Assistant Agriculture Officer — Batlagundu Block & Batlagundu",
+        "place": "Batlagundu Panchayat Office, Batlagundu, Batlagundu, Dindigul",
+        "visit_days": "MON (02/11/2026) (Batlagundu Panchayat Office)",
+        "phone": "9976749046",
+        "whatsapp": "9976749046",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1369_0e8ca81c9cea691f.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Batlagundu"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Dindigul",
+      "sort": 24,
+      "data": {
+        "name": "Murugarasu",
+        "role": "Horticultural Officer (HO) — Batlagundu Block",
+        "place": "Block Agricultural Extension Centre, Batlagundu, Dindigul",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9363333330",
+        "whatsapp": "9363333330",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Erode",
+      "sort": 25,
+      "data": {
+        "name": "S Vanmathi",
+        "role": "Assistant Agriculture Officer — Ammapettai Block & Ammapettai",
+        "place": "VAO Office, Ammapettai, Ammapettai, Ammapettai, Erode",
+        "visit_days": "MON (02/11/2026) (VAO Office, Ammapettai)",
+        "phone": "9629766946",
+        "whatsapp": "9629766946",
+        "photo": null,
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Ammapettai"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Erode",
+      "sort": 26,
+      "data": {
+        "name": "C.Karthiga",
+        "role": "Agricultural Officer (AO) — Ammapettai Block",
+        "place": "Block Agricultural Extension Centre, Ammapettai, Erode",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8973454034",
+        "whatsapp": "8973454034",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1143_a94a69b759af74e8.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Erode",
+      "sort": 27,
+      "data": {
+        "name": "THIRUMALAISAMY.K",
+        "role": "Assistant Agriculture Officer — Anthiyur Block & Anthiyur",
+        "place": "Poiyerikarai Panchayat Office, Anthiyur, Anthiyur, Erode",
+        "visit_days": "MON (02/11/2026) (Poiyerikarai Panchayat Office)",
+        "phone": "7373553026",
+        "whatsapp": "7373553026",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1985_62953b167caf2278.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Michelpalayam"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Erode",
+      "sort": 28,
+      "data": {
+        "name": "JAYAKUMAR. B",
+        "role": "Agricultural Officer (AO) — Anthiyur Block",
+        "place": "Block Agricultural Extension Centre, Anthiyur, Erode",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9952697911",
+        "whatsapp": "9952697911",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_153_3e9d63b5898fd50a.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kallakuruchi",
+      "sort": 29,
+      "data": {
+        "name": "T.Minigowthami",
+        "role": "Assistant Agriculture Officer — Chinnaselam Block & Chinnasalem North",
+        "place": "Panchayat Office, Chinnasalem North, Chinnaselam, Kallakuruchi",
+        "visit_days": "MON (02/11/2026) (Panchayat Office)",
+        "phone": "9578992773",
+        "whatsapp": "9578992773",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_101_135ea6129e61a32c.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Chinnasalem North"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kallakuruchi",
+      "sort": 30,
+      "data": {
+        "name": "A.Delphine Marie",
+        "role": "Agricultural Officer (AO) — Chinnaselam Block",
+        "place": "Block Agricultural Extension Centre, Chinnaselam, Kallakuruchi",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9894116570",
+        "whatsapp": "9894116570",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_212_655ee760bddc5999.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kallakuruchi",
+      "sort": 31,
+      "data": {
+        "name": "SHOBANA C",
+        "role": "Assistant Agriculture Officer — Kallakurichi Block & Agarakottalam",
+        "place": "Agarakottalam VAO Office, Agarakottalam, Kallakurichi, Kallakuruchi",
+        "visit_days": "WED (28/10/2026) (Agarakottalam VAO Office)",
+        "phone": "6382449340",
+        "whatsapp": "6382449340",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2013_6866a40ed8e1108c.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Thandalai North"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kallakuruchi",
+      "sort": 32,
+      "data": {
+        "name": "VIJAYALAKSHMI",
+        "role": "Agricultural Officer (AO) — Kallakurichi Block",
+        "place": "Block Agricultural Extension Centre, Kallakurichi, Kallakuruchi",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6379848021",
+        "whatsapp": "6379848021",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_61_9699862bb107e633.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kancheepuram",
+      "sort": 33,
+      "data": {
+        "name": "S.Dhanasekaran",
+        "role": " Assistant Agriculture officer ( Agri Business ) — Padappai Block & Amarambedu",
+        "place": "அமரெம்பேடு, Amarambedu, Padappai, Kancheepuram",
+        "visit_days": "TUE (27/10/2026) (அமரெம்பேடு)",
+        "phone": "9600266231",
+        "whatsapp": "9600266231",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1921_790483c109d3b0d4.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kundrathur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kancheepuram",
+      "sort": 34,
+      "data": {
+        "name": "P.Baby",
+        "role": "Agricultural Officer (AO) — Padappai Block",
+        "place": "Block Agricultural Extension Centre, Padappai, Kancheepuram",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8870394716",
+        "whatsapp": "8870394716",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_203_c9e86352a8c39a6f.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kancheepuram",
+      "sort": 35,
+      "data": {
+        "name": "YUVARAJ S",
+        "role": "Assistant Agriculture Officer — Sirukaveripakkam Block & Achukattu",
+        "place": "village administrative office, Achukattu, Sirukaveripakkam, Kancheepuram",
+        "visit_days": "MON (02/11/2026) (village administrative office)",
+        "phone": "8760266903",
+        "whatsapp": "8760266903",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_760_570cc867942e1837.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: SIRUKAVERIPAKKAM"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kancheepuram",
+      "sort": 36,
+      "data": {
+        "name": "Suganya",
+        "role": "Agricultural Officer (AO) — Sirukaveripakkam Block",
+        "place": "Block Agricultural Extension Centre, Sirukaveripakkam, Kancheepuram",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9791699471",
+        "whatsapp": "9791699471",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_133_835e0d0757a96b54.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kanyakumari",
+      "sort": 37,
+      "data": {
+        "name": "BRINISHRAJ",
+        "role": "Assistant Horticulture Officer — Agastheeswaram Block & Agasteeswaram",
+        "place": "VAO Office, Agasteeswaram, Agastheeswaram, Kanyakumari",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "7598287039",
+        "whatsapp": "7598287039",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1832_828782acb5956468.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kanniyakumari "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kanyakumari",
+      "sort": 38,
+      "data": {
+        "name": "R.Risha",
+        "role": "Agricultural Officer (AO) — Agastheeswaram Block",
+        "place": "Block Agricultural Extension Centre, Agastheeswaram, Kanyakumari",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6362489388",
+        "whatsapp": "6362489388",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_186_8a343ea927328e75.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kanyakumari",
+      "sort": 39,
+      "data": {
+        "name": "PESIDON C S",
+        "role": "Assistant Horticulture Officer — killiyoor Block & Karungal",
+        "place": "Panchayat Office, Karungal, killiyoor, Kanyakumari",
+        "visit_days": "MON (02/11/2026) (Panchayat Office)",
+        "phone": "8015686758",
+        "whatsapp": "8015686758",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_298_c1d6a200ef9b993d.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Karungal"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Kanyakumari",
+      "sort": 40,
+      "data": {
+        "name": "Praveena.R",
+        "role": "Agricultural Officer (AO) — killiyoor Block",
+        "place": "Block Agricultural Extension Centre, killiyoor, Kanyakumari",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9003553494",
+        "whatsapp": "9003553494",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_453_4512bbd267ca9730.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Karur",
+      "sort": 41,
+      "data": {
+        "name": "Muruganantham K",
+        "role": "Assistant Horticulture Officer — Aravakuruchi Block & Alamarathupatti",
+        "place": "VAO OFFICE, Alamarathupatti, Aravakuruchi, Karur",
+        "visit_days": "TUE (27/10/2026) (VAO OFFICE)",
+        "phone": "9629796641",
+        "whatsapp": "9629796641",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2685_18ff7a24cb8b7856.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Pallapatti"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Karur",
+      "sort": 42,
+      "data": {
+        "name": "Gowthami S",
+        "role": "Agricultural Officer (AO) — Aravakuruchi Block",
+        "place": "Block Agricultural Extension Centre, Aravakuruchi, Karur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9787836043",
+        "whatsapp": "9787836043",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_258_bc93712eb48143cf.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Karur",
+      "sort": 43,
+      "data": {
+        "name": "K.KUMARESAN",
+        "role": "Assistant Horticulture Officer — K Paramathy Block & Ariyur",
+        "place": "VAO OFFICE, Ariyur, K Paramathy, Karur",
+        "visit_days": "MON (02/11/2026) (VAO OFFICE)",
+        "phone": "8610298054",
+        "whatsapp": "8610298054",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2162_5dde56f4cc6cf502.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Ariyur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Karur",
+      "sort": 44,
+      "data": {
+        "name": "P.Ramesh",
+        "role": "Deputy Agricultural Officer (DYAO) — K Paramathy Block",
+        "place": "Block Agricultural Extension Centre, K Paramathy, Karur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9787575870",
+        "whatsapp": "9787575870",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_341_b38db1de97b945b5.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Krishnagiri",
+      "sort": 45,
+      "data": {
+        "name": "Pasupathi R",
+        "role": "Assistant Horticulture Officer — Bargur Block & Chinnathimminayanapalli",
+        "place": "VAO office, Chinnathimminayanapalli, Bargur, Krishnagiri",
+        "visit_days": "TUE (27/10/2026) (VAO office)",
+        "phone": "7010287443",
+        "whatsapp": "7010287443",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3317_d3cea9838cc95974.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Varatanapalli"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Krishnagiri",
+      "sort": 46,
+      "data": {
+        "name": "Tamilvanan i/c",
+        "role": "Deputy Agricultural Officer (DYAO) — Bargur Block",
+        "place": "Block Agricultural Extension Centre, Bargur, Krishnagiri",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9688461724",
+        "whatsapp": "9688461724",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_933_cc587ac520c45e21.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Krishnagiri",
+      "sort": 47,
+      "data": {
+        "name": "S.Tamilselvi",
+        "role": "Assistant Agriculture Officer — Hosur Block & Gopanapalli",
+        "place": "VAO Gopanapalli, Gopanapalli, Hosur, Krishnagiri",
+        "visit_days": "TUE (27/10/2026) (VAO Gopanapalli)",
+        "phone": "8675876942",
+        "whatsapp": "8675876942",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_372_92e6e9d118208fd0.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Hosur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Krishnagiri",
+      "sort": 48,
+      "data": {
+        "name": "Prathiba",
+        "role": "Horticultural Officer (HO) — Hosur Block",
+        "place": "Block Agricultural Extension Centre, Hosur, Krishnagiri",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8270761171",
+        "whatsapp": "8270761171",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Madurai",
+      "sort": 49,
+      "data": {
+        "name": "Palpandi P",
+        "role": "Assistant Agriculture Officer — Alanganallur Block & Kondayampatti",
+        "place": "Village Panchayat office, Kondayampatti, Alanganallur, Madurai",
+        "visit_days": "TUE (27/10/2026) (Village Panchayat office)",
+        "phone": "8072640877",
+        "whatsapp": "8072640877",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2234_10e136fcc91777b0.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Thanichiyam "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Madurai",
+      "sort": 50,
+      "data": {
+        "name": "M. Vasantha Kumar",
+        "role": "Agricultural Officer (AO) — Alanganallur Block",
+        "place": "Block Agricultural Extension Centre, Alanganallur, Madurai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9384505274",
+        "whatsapp": "9384505274",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_82_1747d4f2b778530f.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Madurai",
+      "sort": 51,
+      "data": {
+        "name": "Muthumanikandan R ",
+        "role": "Assistant Agriculture Officer — Chellampatti Block & Ariyapatti",
+        "place": "VAO Office, Ariyapatti, Chellampatti, Madurai",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "9943862396",
+        "whatsapp": "9943862396",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_474_aa83931912a85e8d.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Ariyapatti"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Madurai",
+      "sort": 52,
+      "data": {
+        "name": "Vetriselvam",
+        "role": "Deputy Agricultural Officer (DYAO) — Chellampatti Block",
+        "place": "Block Agricultural Extension Centre, Chellampatti, Madurai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9626151615",
+        "whatsapp": "9626151615",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_63_04bbce8788c3df2f.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Mayiladuthurai",
+      "sort": 53,
+      "data": {
+        "name": "poomani",
+        "role": "Assistant Agriculture Officer — Kollidam Block & Achalpuram",
+        "place": "Achalpuram, Achalpuram, Kollidam, Mayiladuthurai",
+        "visit_days": "MON (02/11/2026) (Achalpuram)",
+        "phone": "7010812117",
+        "whatsapp": "7010812117",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2738_504391cde68899b0.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Achalpuram"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Mayiladuthurai",
+      "sort": 54,
+      "data": {
+        "name": "Kalaiselvan   ",
+        "role": "Horticultural Officer (HO) — Kollidam Block",
+        "place": "Block Agricultural Extension Centre, Kollidam, Mayiladuthurai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8220887022",
+        "whatsapp": "8220887022",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_760_1f49549d3b434d7c.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Mayiladuthurai",
+      "sort": 55,
+      "data": {
+        "name": "V. Samidurai",
+        "role": "Assistant Agriculture Officer — Kuthalam Block & Inam Kuthalam",
+        "place": "Inam Kuthalam, Inam Kuthalam, Kuthalam, Mayiladuthurai",
+        "visit_days": "TUE (27/10/2026) (Inam Kuthalam)",
+        "phone": "9361433341",
+        "whatsapp": "9361433341",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2719_ee83efccebfd4388.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kuthalam"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Mayiladuthurai",
+      "sort": 56,
+      "data": {
+        "name": "K. Valarmathi",
+        "role": "Agricultural Officer (AO) — Kuthalam Block",
+        "place": "Block Agricultural Extension Centre, Kuthalam, Mayiladuthurai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9894548257",
+        "whatsapp": "9894548257",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_476_697c5319393727e5.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nagapattinam",
+      "sort": 57,
+      "data": {
+        "name": "G. Vairamoorthy",
+        "role": "Assistant Horticulture Officer — Keelaiyur Block & Chinathumboor",
+        "place": "VILLAGE ADMINISTRATIVE OFFICE, Chinathumboor, Keelaiyur, Nagapattinam",
+        "visit_days": "TUE (27/10/2026) (VILLAGE ADMINISTRATIVE OFFICE)",
+        "phone": "6380307807",
+        "whatsapp": "6380307807",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3269_84eb4d9abf88beab.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Prathabaramapuram"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nagapattinam",
+      "sort": 58,
+      "data": {
+        "name": "V.Balasubramaniyan",
+        "role": "Agricultural Officer (AO) — Keelaiyur Block",
+        "place": "Block Agricultural Extension Centre, Keelaiyur, Nagapattinam",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9842262514",
+        "whatsapp": "9842262514",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_469_c6429d9b1673f5a2.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nagapattinam",
+      "sort": 59,
+      "data": {
+        "name": "N.Raja",
+        "role": "Assistant Agriculture Officer — Kilvelur Block & Agarakadambanur",
+        "place": "Village panchayath office, Agarakadambanur, Kilvelur, Nagapattinam",
+        "visit_days": "MON (02/11/2026) (Village panchayath office)",
+        "phone": "8056304698",
+        "whatsapp": "8056304698",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2636_fa3a4a224d73382b.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agarakadambanur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nagapattinam",
+      "sort": 60,
+      "data": {
+        "name": "B.Balamurugan",
+        "role": "Deputy Agricultural Officer (DYAO) — Kilvelur Block",
+        "place": "Block Agricultural Extension Centre, Kilvelur, Nagapattinam",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9790358715",
+        "whatsapp": "9790358715",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_827_6154ca287158cd70.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Namakkal",
+      "sort": 61,
+      "data": {
+        "name": "NANDHINI N",
+        "role": "Assistant Horticulture Officer — Elachipalayam  Block & Agaram",
+        "place": "Vao office, Agaram, Elachipalayam , Namakkal",
+        "visit_days": "MON (02/11/2026) (Vao office)",
+        "phone": "9944092496",
+        "whatsapp": "9944092496",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2919_5da0a9f43febfccc.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: AGARAM"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Namakkal",
+      "sort": 62,
+      "data": {
+        "name": "V.Kalaiselven",
+        "role": "Agricultural Officer (AO) — Elachipalayam  Block",
+        "place": "Block Agricultural Extension Centre, Elachipalayam , Namakkal",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8610071491",
+        "whatsapp": "8610071491",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_435_93c42f3da519c3ef.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Namakkal",
+      "sort": 63,
+      "data": {
+        "name": "R. Gobi",
+        "role": "Assistant Horticulture Officer — Erumaipatti Block & Agrahara Valavanthi",
+        "place": "VAO OFFICE, Agrahara Valavanthi, Erumaipatti, Namakkal",
+        "visit_days": "THU (29/10/2026) (VAO OFFICE)",
+        "phone": "8610638415",
+        "whatsapp": "8610638415",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3031_209305411365e558.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: VADAVATHUR"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Namakkal",
+      "sort": 64,
+      "data": {
+        "name": "R.SARADHA",
+        "role": "Agricultural Officer (AO) — Erumaipatti Block",
+        "place": "Block Agricultural Extension Centre, Erumaipatti, Namakkal",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9486574608",
+        "whatsapp": "9486574608",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_462_ee5d4e560e0cdd66.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nilgiris",
+      "sort": 65,
+      "data": {
+        "name": "Saravanan R",
+        "role": "Assistant Horticulture Officer — Coonoor Block & Adigaratty1",
+        "place": "Kollimalai- Community hall, Adigaratty1, Coonoor, Nilgiris",
+        "visit_days": "MON (02/11/2026) (Kollimalai- Community hall)",
+        "phone": "8270969269",
+        "whatsapp": "8270969269",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1032_a8b789269424a7ac.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Adigaratty-1"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nilgiris",
+      "sort": 66,
+      "data": {
+        "name": "Krishnan",
+        "role": "Horticultural Officer (HO) — Coonoor Block",
+        "place": "Block Agricultural Extension Centre, Coonoor, Nilgiris",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9843908543",
+        "whatsapp": "9843908543",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nilgiris",
+      "sort": 67,
+      "data": {
+        "name": "Prabakaran R",
+        "role": "Assistant Horticulture Officer — Gudalur Block & Cherumulli1",
+        "place": "KAMBADI, Cherumulli1, Gudalur, Nilgiris",
+        "visit_days": "MON (02/11/2026) (KAMBADI)",
+        "phone": "9751713610",
+        "whatsapp": "9751713610",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_818_8dcc740fef2d8dfa.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Cherumulli"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Nilgiris",
+      "sort": 68,
+      "data": {
+        "name": "Priyanka M",
+        "role": "Horticultural Officer (HO) — Gudalur Block",
+        "place": "Block Agricultural Extension Centre, Gudalur, Nilgiris",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6383516896",
+        "whatsapp": "6383516896",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Perambalur",
+      "sort": 69,
+      "data": {
+        "name": "MANIKANDAN P",
+        "role": "Assistant Agriculture Officer — Alathur Block & Irur",
+        "place": "VAO office, Irur, Alathur, Perambalur",
+        "visit_days": "MON (02/11/2026) (VAO office)",
+        "phone": "9965771315",
+        "whatsapp": "9965771315",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_699_64f995e9de6e8ad0.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: IRUR"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Perambalur",
+      "sort": 70,
+      "data": {
+        "name": "G.Selvakumar",
+        "role": "Deputy Agricultural Officer (DYAO) — Alathur Block",
+        "place": "Block Agricultural Extension Centre, Alathur, Perambalur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9786315524",
+        "whatsapp": "9786315524",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1404_96c6c259422c4b26.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Perambalur",
+      "sort": 71,
+      "data": {
+        "name": "R . Bharathi  ",
+        "role": "Assistant Agriculture Officer — Perambalur Block & Aiyilur",
+        "place": "VAO Office, Aiyilur, Perambalur, Perambalur",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "9751221015",
+        "whatsapp": "9751221015",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2084_e094d83dac90b2d6.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Aiyalur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Perambalur",
+      "sort": 72,
+      "data": {
+        "name": "M.Bharath",
+        "role": "Agricultural Officer (AO) — Perambalur Block",
+        "place": "Block Agricultural Extension Centre, Perambalur, Perambalur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8098951711",
+        "whatsapp": "8098951711",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_96_ae9cb4c012b55aac.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Pudukkottai",
+      "sort": 73,
+      "data": {
+        "name": "Savithri L",
+        "role": "Assistant Agriculture Officer — Annavasal Block & Irundirapatti",
+        "place": "VAO Office, Irundirapatti, Annavasal, Pudukkottai",
+        "visit_days": "WED (28/10/2026) (VAO Office)",
+        "phone": "8098568113",
+        "whatsapp": "8098568113",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_990_11996523bb196a38.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kattakudi"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Pudukkottai",
+      "sort": 74,
+      "data": {
+        "name": "Moneka",
+        "role": "Agricultural Officer (AO) — Annavasal Block",
+        "place": "Block Agricultural Extension Centre, Annavasal, Pudukkottai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9080108313",
+        "whatsapp": "9080108313",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_163_d97528ed08336166.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Pudukkottai",
+      "sort": 75,
+      "data": {
+        "name": "C.Kalpanarani",
+        "role": "Assistant Agriculture Officer — Aranthangi Block & Ettiyathali",
+        "place": "Village Administrative Office, Ettiyathali, Aranthangi, Pudukkottai",
+        "visit_days": "WED (28/10/2026) (Village Administrative Office)",
+        "phone": "9361103815",
+        "whatsapp": "9361103815",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_810_98e4ffdf6714a133.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Ettiyathali"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Pudukkottai",
+      "sort": 76,
+      "data": {
+        "name": "T. Bakya ",
+        "role": "Agricultural Officer (AO) — Aranthangi Block",
+        "place": "Block Agricultural Extension Centre, Aranthangi, Pudukkottai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6382969049",
+        "whatsapp": "6382969049",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_147_0a99fea3bd750e8d.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ramanathapuram",
+      "sort": 77,
+      "data": {
+        "name": "Parimala",
+        "role": "Assistant Agriculture Officer — Chatrakudi Block & Bogalur",
+        "place": "Panchayat office, Bogalur, Chatrakudi, Ramanathapuram",
+        "visit_days": "MON (02/11/2026) (Panchayat office)",
+        "phone": "8489054424",
+        "whatsapp": "8489054424",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_347_fbe1ed9849ed59f2.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Bogalur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ramanathapuram",
+      "sort": 78,
+      "data": {
+        "name": "M.U.Vidhyasahar",
+        "role": "Deputy Agricultural Officer (DYAO) — Chatrakudi Block",
+        "place": "Block Agricultural Extension Centre, Chatrakudi, Ramanathapuram",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9585464272",
+        "whatsapp": "9585464272",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1426_95dad4be6c366d9e.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ramanathapuram",
+      "sort": 79,
+      "data": {
+        "name": "K.DEEPAN RAJ",
+        "role": "Assistant Agriculture Officer — Kadaladi Block & Alavangulam",
+        "place": "Mariyur  Village Administrative Office, Alavangulam, Kadaladi, Ramanathapuram",
+        "visit_days": "WED (28/10/2026) (Mariyur  Village Administrative Office)",
+        "phone": "9025952979",
+        "whatsapp": "9025952979",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_462_f520d5adc935ed8f.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Keelaselvanur "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ramanathapuram",
+      "sort": 80,
+      "data": {
+        "name": "M.Gokul",
+        "role": "Agricultural Officer (AO) — Kadaladi Block",
+        "place": "Block Agricultural Extension Centre, Kadaladi, Ramanathapuram",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6382740475",
+        "whatsapp": "6382740475",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_594_76b17e55a6f8cc78.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ranipet",
+      "sort": 81,
+      "data": {
+        "name": "G.KATHIRESAN",
+        "role": " Assistant Agriculture officer ( Agri Business ) — Arakkonam Block & Ambarishpuram",
+        "place": "Panchayat Office, Ambarishpuram, Arakkonam, Ranipet",
+        "visit_days": "WED (28/10/2026) (Panchayat Office)",
+        "phone": "8940972100",
+        "whatsapp": "8940972100",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3081_78b148fc52b63a90.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Ammanur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ranipet",
+      "sort": 82,
+      "data": {
+        "name": "N MADHAIYAN",
+        "role": "Deputy Agricultural Officer (DYAO) — Arakkonam Block",
+        "place": "Block Agricultural Extension Centre, Arakkonam, Ranipet",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9976575467",
+        "whatsapp": "9976575467",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_5250_2b85fb18dae90e9e.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ranipet",
+      "sort": 83,
+      "data": {
+        "name": "Gurusharma D",
+        "role": " Assistant Agriculture officer ( Agri Business ) — Arcot Block & Arcot",
+        "place": "VAO Office, Arcot, Arcot, Ranipet",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "9585600305",
+        "whatsapp": "9585600305",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3490_f95452369242a48d.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Arcot"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Ranipet",
+      "sort": 84,
+      "data": {
+        "name": "A.Anandan",
+        "role": "Agricultural Officer (AO) — Arcot Block",
+        "place": "Block Agricultural Extension Centre, Arcot, Ranipet",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8610089645",
+        "whatsapp": "8610089645",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_360_cc8dab8f1814625e.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Salem",
+      "sort": 85,
+      "data": {
+        "name": "S.Suresh",
+        "role": "Assistant Agriculture Officer — Attur Block & Akkichettipalayam",
+        "place": "Village Administrative Office, Akkichettipalayam, Akkichettipalayam, Attur, Salem",
+        "visit_days": "WED (28/10/2026) (Village Administrative Office, Akkichettipalayam)",
+        "phone": "7867094640",
+        "whatsapp": "7867094640",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_809_735ff0eb6a4336ae.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kalpaganur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Salem",
+      "sort": 86,
+      "data": {
+        "name": "M.Elakkiya",
+        "role": "Agricultural Officer (AO) — Attur Block",
+        "place": "Block Agricultural Extension Centre, Attur, Salem",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "7200710125",
+        "whatsapp": "7200710125",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_297_328b5a8cde945df8.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Salem",
+      "sort": 87,
+      "data": {
+        "name": "S.A.Rajkumar",
+        "role": "Assistant Agriculture Officer — Ayothiyapattinam Block & Achanguttaipatti",
+        "place": "Village  Administrative  office, Achanguttaipatti, Ayothiyapattinam, Salem",
+        "visit_days": "WED (28/10/2026) (Village  Administrative  office)",
+        "phone": "7904609501",
+        "whatsapp": "7904609501",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2049_fa0a154c5f358951.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Aachankuttapatty"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Salem",
+      "sort": 88,
+      "data": {
+        "name": "K.Kruthika",
+        "role": "Horticultural Officer (HO) — Ayothiyapattinam Block",
+        "place": "Block Agricultural Extension Centre, Ayothiyapattinam, Salem",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8760969905",
+        "whatsapp": "8760969905",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_754_733724e966b8cd94.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Sivagangai",
+      "sort": 89,
+      "data": {
+        "name": "R.RAMYA",
+        "role": " Assistant Agriculture officer ( Agri Business ) — Devakottai Block & Anthakudi",
+        "place": "Village Administrative Office, Anthakudi, Devakottai, Sivagangai",
+        "visit_days": "MON (02/11/2026) (Village Administrative Office)",
+        "phone": "8870800779",
+        "whatsapp": "8870800779",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_501_9f98fc0ea58d5252.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter:  ATHANGUDI"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Sivagangai",
+      "sort": 90,
+      "data": {
+        "name": "S.P.Kamaladevi",
+        "role": "Agricultural Officer (AO) — Devakottai Block",
+        "place": "Block Agricultural Extension Centre, Devakottai, Sivagangai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9994204904",
+        "whatsapp": "9994204904",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_955_1f41a0f6844b2b32.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Sivagangai",
+      "sort": 91,
+      "data": {
+        "name": "M VELRAJAN",
+        "role": "Assistant Agriculture Officer — Ilayangudi Block & Akkavayal",
+        "place": "Panchayat Office, Akkavayal, Ilayangudi, Sivagangai",
+        "visit_days": "MON (02/11/2026) (Panchayat Office)",
+        "phone": "9500804197",
+        "whatsapp": "9500804197",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_389_3ad00bcb95017c03.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: ALAVIDANKAN"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Sivagangai",
+      "sort": 92,
+      "data": {
+        "name": "Vijay",
+        "role": "Horticultural Officer (HO) — Ilayangudi Block",
+        "place": "Block Agricultural Extension Centre, Ilayangudi, Sivagangai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8248915828",
+        "whatsapp": "8248915828",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tenkasi",
+      "sort": 93,
+      "data": {
+        "name": "Manikandan",
+        "role": "Assistant Horticulture Officer — Alankulam Block & Alangulam",
+        "place": "VAO OFFICE, Alangulam, Alankulam, Tenkasi",
+        "visit_days": "MON (02/11/2026) (VAO OFFICE)",
+        "phone": "9944969228",
+        "whatsapp": "9944969228",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2944_ccb3b6da2f4670be.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Alankulam"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tenkasi",
+      "sort": 94,
+      "data": {
+        "name": "SHANMUGA PRIYA",
+        "role": "Agricultural Officer (AO) — Alankulam Block",
+        "place": "Block Agricultural Extension Centre, Alankulam, Tenkasi",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6381070996",
+        "whatsapp": "6381070996",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_609_2a585c328d11bb14.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tenkasi",
+      "sort": 95,
+      "data": {
+        "name": "BANUMATHI. S",
+        "role": "Assistant Horticulture Officer — Kadayam Block & Anaindaperumalnadanur",
+        "place": "VAO Office, Anaindaperumalnadanur, Kadayam, Tenkasi",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "9500885961",
+        "whatsapp": "9500885961",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3160_5668de4f4c17655e.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: ANAINTHA PERUMAL NADANOOR"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tenkasi",
+      "sort": 96,
+      "data": {
+        "name": "ABHIRAMI M",
+        "role": "Agricultural Officer (AO) — Kadayam Block",
+        "place": "Block Agricultural Extension Centre, Kadayam, Tenkasi",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "7598196343",
+        "whatsapp": "7598196343",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_460_061ceb531946c4c5.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thanjavur",
+      "sort": 97,
+      "data": {
+        "name": "Selvam V",
+        "role": "Assistant Agriculture Officer — Ammapettai Block & Agaramangudi",
+        "place": "PAACS, Agaramangudi, Ammapettai, Thanjavur",
+        "visit_days": "MON (02/11/2026) (PAACS)",
+        "phone": "9442135191",
+        "whatsapp": "9442135191",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1524_eae1ec7fd77f440f.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agaramangudi"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thanjavur",
+      "sort": 98,
+      "data": {
+        "name": "Monojkumar",
+        "role": "Agricultural Officer (AO) — Ammapettai Block",
+        "place": "Block Agricultural Extension Centre, Ammapettai, Thanjavur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8098425963",
+        "whatsapp": "8098425963",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1061_517cd5d616842391.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thanjavur",
+      "sort": 99,
+      "data": {
+        "name": "Hariharan ",
+        "role": "Assistant Agriculture Officer — Budalur Block & Agarapettai",
+        "place": "Village Panchayat office, Agarapettai, Budalur, Thanjavur",
+        "visit_days": "MON (02/11/2026) (Village Panchayat office)",
+        "phone": "7904922959",
+        "whatsapp": "7904922959",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_202_9c565b2cd4e590a4.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agarapettai "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thanjavur",
+      "sort": 100,
+      "data": {
+        "name": "M.SIVALINGAM",
+        "role": "Agricultural Officer (AO) — Budalur Block",
+        "place": "Block Agricultural Extension Centre, Budalur, Thanjavur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6383534955",
+        "whatsapp": "6383534955",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1152_f312d5e805a3a03f.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Theni",
+      "sort": 101,
+      "data": {
+        "name": "S.PAULPANDI",
+        "role": "Assistant Horticulture Officer — Aundipatti Block & Andipatti Bit -1",
+        "place": "Podithasanpatti, Andipatti Bit -1, Aundipatti, Theni",
+        "visit_days": "MON (02/11/2026) (Podithasanpatti)",
+        "phone": "6374352625",
+        "whatsapp": "6374352625",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1331_4c29e2c6b59212d1.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Aundipatti-I"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Theni",
+      "sort": 102,
+      "data": {
+        "name": "V.VINOTH KUMAR",
+        "role": "Agricultural Officer (AO) — Aundipatti Block",
+        "place": "Block Agricultural Extension Centre, Aundipatti, Theni",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9344963710",
+        "whatsapp": "9344963710",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_196_339c3e530687a5d2.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Theni",
+      "sort": 103,
+      "data": {
+        "name": "Vellaichamy M",
+        "role": "Assistant Horticulture Officer — Bodinayakanur Block & Ahamalai",
+        "place": "Village Administrative Office, Ahamalai, Bodinayakanur, Theni",
+        "visit_days": "MON (02/11/2026) (Village Administrative Office)",
+        "phone": "9894387901",
+        "whatsapp": "9894387901",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3793_b791c3619967039b.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agamalai"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Theni",
+      "sort": 104,
+      "data": {
+        "name": "S.Pandi Murugan ",
+        "role": "Deputy Agricultural Officer (DYAO) — Bodinayakanur Block",
+        "place": "Block Agricultural Extension Centre, Bodinayakanur, Theni",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9710837494",
+        "whatsapp": "9710837494",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_148_3c10520cfac3b71c.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirunelveli",
+      "sort": 105,
+      "data": {
+        "name": "Shanthi  P",
+        "role": "Assistant Agriculture Officer — Ambasamudram Block & Adaiya Karungulam",
+        "place": "Village Panchayat office, Adaiya Karungulam, Ambasamudram, Thirunelveli",
+        "visit_days": "MON (02/11/2026) (Village Panchayat office)",
+        "phone": "9842037492",
+        "whatsapp": "9842037492",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_303_fdea556d23823354.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Adaiyakarunkulam "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirunelveli",
+      "sort": 106,
+      "data": {
+        "name": "R.Kumaresan",
+        "role": "Deputy Agricultural Officer (DYAO) — Ambasamudram Block",
+        "place": "Block Agricultural Extension Centre, Ambasamudram, Thirunelveli",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9976031496",
+        "whatsapp": "9976031496",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_547_4458cbc9eb6d9322.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirunelveli",
+      "sort": 107,
+      "data": {
+        "name": "Tamilarasan M",
+        "role": "Assistant Agriculture Officer — Cheranmadevi Block & Kallidaikurichi Vadakku",
+        "place": "VAO OFFICE, Kallidaikurichi Vadakku, Cheranmadevi, Thirunelveli",
+        "visit_days": "MON (02/11/2026) (VAO OFFICE)",
+        "phone": "9788615168",
+        "whatsapp": "9788615168",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_362_21c35a3d21a31774.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Vadakku Kallidaikuruchi"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirunelveli",
+      "sort": 108,
+      "data": {
+        "name": "S.S Varatharajan",
+        "role": "Deputy Agricultural Officer (DYAO) — Cheranmadevi Block",
+        "place": "Block Agricultural Extension Centre, Cheranmadevi, Thirunelveli",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9442133055",
+        "whatsapp": "9442133055",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_813_ca16255895cd0c69.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirupathur",
+      "sort": 109,
+      "data": {
+        "name": "ELUMALAI.P",
+        "role": "Assistant Agriculture Officer — Alangayam Block & Marimanikuppam",
+        "place": "Village panchayat, Marimanikuppam, Alangayam, Thirupathur",
+        "visit_days": "MON (02/11/2026) (Village panchayat)",
+        "phone": "9843599571",
+        "whatsapp": "9843599571",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1781_459b05a4e7c32c9c.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: MARIMANIKUPPAM"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirupathur",
+      "sort": 110,
+      "data": {
+        "name": "S.Shobhana",
+        "role": "Agricultural Officer (AO) — Alangayam Block",
+        "place": "Block Agricultural Extension Centre, Alangayam, Thirupathur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9361791499",
+        "whatsapp": "9361791499",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_347_1c3a378caa944c82.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirupathur",
+      "sort": 111,
+      "data": {
+        "name": "Prabhu D",
+        "role": "Assistant Agriculture Officer — Jolarpet Block & Elagiri Hills",
+        "place": "Village Panchayat Office, Elagiri Hills, Jolarpet, Thirupathur",
+        "visit_days": "MON (02/11/2026) (Village Panchayat Office)",
+        "phone": "8838375114",
+        "whatsapp": "8838375114",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2048_7460a52762713cc6.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Elagiri Hills"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thirupathur",
+      "sort": 112,
+      "data": {
+        "name": "Naveenkumar ",
+        "role": "Agricultural Officer (AO) — Jolarpet Block",
+        "place": "Block Agricultural Extension Centre, Jolarpet, Thirupathur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9965386140",
+        "whatsapp": "9965386140",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_346_0d7b83536986731e.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvallur",
+      "sort": 113,
+      "data": {
+        "name": "L.Navin gnanasoundariya",
+        "role": "Assistant Horticulture Officer — Ambathur  Block & Alathur",
+        "place": "Village Panchayat Office, Alathur, Ambathur , Thiruvallur",
+        "visit_days": "MON (02/11/2026) (Village Panchayat Office)",
+        "phone": "9677401871",
+        "whatsapp": "9677401871",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1900_06d53171c4ab69f8.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Vellanur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvallur",
+      "sort": 114,
+      "data": {
+        "name": "Nandini",
+        "role": "Agricultural Officer (AO) — Ambathur  Block",
+        "place": "Block Agricultural Extension Centre, Ambathur , Thiruvallur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8220705453",
+        "whatsapp": "8220705453",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1356_317557c1a9d9c26c.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvallur",
+      "sort": 115,
+      "data": {
+        "name": "Jayasri",
+        "role": "Assistant Agriculture Officer — Ellapuram  Block & Agaram",
+        "place": "Village Panchayat Office, Agaram, Ellapuram , Thiruvallur",
+        "visit_days": "TUE (27/10/2026) (Village Panchayat Office)",
+        "phone": "7305435959",
+        "whatsapp": "7305435959",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1209_eeee7f6aa6135fce.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Boochiathipedu"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvallur",
+      "sort": 116,
+      "data": {
+        "name": "A Sivakumar",
+        "role": "Deputy Agricultural Officer (DYAO) — Ellapuram  Block",
+        "place": "Block Agricultural Extension Centre, Ellapuram , Thiruvallur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9551105034",
+        "whatsapp": "9551105034",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1066_3540aa0c18f11b74.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvarur",
+      "sort": 117,
+      "data": {
+        "name": "RAVICHANDRAN V",
+        "role": "Assistant Horticulture Officer — Kodavasal Block & Adambar Ukkadai",
+        "place": "vao office, Adambar Ukkadai, Kodavasal, Thiruvarur",
+        "visit_days": "THU (29/10/2026) (vao office)",
+        "phone": "8778341827",
+        "whatsapp": "8778341827",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3573_f20accb43316e34d.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: ADAMBAR1"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvarur",
+      "sort": 118,
+      "data": {
+        "name": "Jayavelu.P",
+        "role": "Deputy Agricultural Officer (DYAO) — Kodavasal Block",
+        "place": "Block Agricultural Extension Centre, Kodavasal, Thiruvarur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9600425339",
+        "whatsapp": "9600425339",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1305_116fcb217ba98bea.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvarur",
+      "sort": 119,
+      "data": {
+        "name": "S.Subashini",
+        "role": "Assistant Horticulture Officer — Koradacheri Block & Athicholamangalam",
+        "place": "Village Administrative office, Athicholamangalam, Koradacheri, Thiruvarur",
+        "visit_days": "MON (02/11/2026) (Village Administrative office)",
+        "phone": "9655058471",
+        "whatsapp": "9655058471",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3148_c04009b084ad5750.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kankoduthavanitham"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thiruvarur",
+      "sort": 120,
+      "data": {
+        "name": "U.Pradeep",
+        "role": "Horticultural Officer (HO) — Koradacheri Block",
+        "place": "Block Agricultural Extension Centre, Koradacheri, Thiruvarur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9843745158",
+        "whatsapp": "9843745158",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_544_87b1d675cb6d7522.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thoothukudi",
+      "sort": 121,
+      "data": {
+        "name": "KRISHNA JANCY K",
+        "role": "Assistant Agriculture Officer — Kayathar Block & Kalugumalai",
+        "place": "Agri office kalugumalai, Kalugumalai, Kayathar, Thoothukudi",
+        "visit_days": "MON (02/11/2026) (Agri office kalugumalai)",
+        "phone": "8489107923",
+        "whatsapp": "8489107923",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3640_a1b17c827d555b2d.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Kalugumalai"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thoothukudi",
+      "sort": 122,
+      "data": {
+        "name": "S.MUTHUKUMAR KALIRAJ",
+        "role": "Deputy Agricultural Officer (DYAO) — Kayathar Block",
+        "place": "Block Agricultural Extension Centre, Kayathar, Thoothukudi",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9442525874",
+        "whatsapp": "9442525874",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_269_c097ef5309d17af1.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thoothukudi",
+      "sort": 123,
+      "data": {
+        "name": "Saravanakumar A",
+        "role": " Assistant Agriculture officer ( Agri Business ) — Koilpatti Block & Mukkuttumalai",
+        "place": "Panchayat office, Mukkuttumalai, Koilpatti, Thoothukudi",
+        "visit_days": "WED (28/10/2026) (Panchayat office)",
+        "phone": "8838895480",
+        "whatsapp": "8838895480",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3135_0806b2dc11ac57dc.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: NAKKALAMUTHANPATTI"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Thoothukudi",
+      "sort": 124,
+      "data": {
+        "name": "S.Suveha",
+        "role": "Horticultural Officer (HO) — Koilpatti Block",
+        "place": "Block Agricultural Extension Centre, Koilpatti, Thoothukudi",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "7598415390",
+        "whatsapp": "7598415390",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruppur",
+      "sort": 125,
+      "data": {
+        "name": "Ramesh Kumar.G",
+        "role": "Assistant Agriculture Officer — Avinashi Block & Alathur",
+        "place": "Alathur PACCS, Alathur, Avinashi, Tiruppur",
+        "visit_days": "MON (02/11/2026) (Alathur PACCS)",
+        "phone": "9629334939",
+        "whatsapp": "9629334939",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_992_6dd0b486cb9a7e94.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Alathur "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruppur",
+      "sort": 126,
+      "data": {
+        "name": "N.Sangeetha",
+        "role": "Agricultural Officer (AO) — Avinashi Block",
+        "place": "Block Agricultural Extension Centre, Avinashi, Tiruppur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "6383191634",
+        "whatsapp": "6383191634",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_387_6872b2dae9e9f99d.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruppur",
+      "sort": 127,
+      "data": {
+        "name": "SARAVANAN NJ",
+        "role": "Assistant Agriculture Officer — Dharapuram Block & Chinnaputhur",
+        "place": "CHINAPUTHUR VAO Office, Chinnaputhur, Dharapuram, Tiruppur",
+        "visit_days": "MON (02/11/2026) (CHINAPUTHUR VAO Office)",
+        "phone": "9843566687",
+        "whatsapp": "9843566687",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_916_f224bfce2f7146ac.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Chinnaputhur"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruppur",
+      "sort": 128,
+      "data": {
+        "name": "S.SELLAMUTHU",
+        "role": "Deputy Agricultural Officer (DYAO) — Dharapuram Block",
+        "place": "Block Agricultural Extension Centre, Dharapuram, Tiruppur",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9443055462",
+        "whatsapp": "9443055462",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_183_fb309918bfc35440.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruvannamalai",
+      "sort": 129,
+      "data": {
+        "name": "R R Kumar",
+        "role": "Assistant Agriculture Officer — Anakkavoor Block & Akkur",
+        "place": "Village panchayat Office, Akkur, Anakkavoor, Tiruvannamalai",
+        "visit_days": "THU (29/10/2026) (Village panchayat Office)",
+        "phone": "9585970071",
+        "whatsapp": "9585970071",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1485_664fc2f91268e230.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: KOOZHAMANTHAL"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruvannamalai",
+      "sort": 130,
+      "data": {
+        "name": "S. Shafa Fathima",
+        "role": "Horticultural Officer (HO) — Anakkavoor Block",
+        "place": "Block Agricultural Extension Centre, Anakkavoor, Tiruvannamalai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8778905583",
+        "whatsapp": "8778905583",
+        "photo": null,
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruvannamalai",
+      "sort": 131,
+      "data": {
+        "name": "Arun C",
+        "role": "Assistant Horticulture Officer — Arni Block & Agrapalayam",
+        "place": "Village Panchayat office, Agrapalayam, Arni, Tiruvannamalai",
+        "visit_days": "MON (02/11/2026) (Village Panchayat office)",
+        "phone": "9092499107",
+        "whatsapp": "9092499107",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_931_39526874d87e8193.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agrapalayam"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Tiruvannamalai",
+      "sort": 132,
+      "data": {
+        "name": "S.Prasanth",
+        "role": "Horticultural Officer (HO) — Arni Block",
+        "place": "Block Agricultural Extension Centre, Arni, Tiruvannamalai",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9095512420",
+        "whatsapp": "9095512420",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_759_418284dfc187fa98.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Trichy",
+      "sort": 133,
+      "data": {
+        "name": "Harivishnukumar",
+        "role": " Assistant Agriculture officer ( Agri Business ) — Andhanallur Block & Allur",
+        "place": "Village panchayat office, Allur, Andhanallur, Trichy",
+        "visit_days": "THU (29/10/2026) (Village panchayat office)",
+        "phone": "6382874979",
+        "whatsapp": "6382874979",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_552_ea10d45399e7c91c.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Maruthandakurichi "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Trichy",
+      "sort": 134,
+      "data": {
+        "name": "PRIYADHARSHINI M",
+        "role": "Agricultural Officer (AO) — Andhanallur Block",
+        "place": "Block Agricultural Extension Centre, Andhanallur, Trichy",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9489750277",
+        "whatsapp": "9489750277",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_192_6c1f3a19000cfbc4.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Trichy",
+      "sort": 135,
+      "data": {
+        "name": "R.Ramya",
+        "role": "Assistant Horticulture Officer — Lalgudi Block & Adikudi",
+        "place": "VAO Office, Adikudi, Lalgudi, Trichy",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "9688705515",
+        "whatsapp": "9688705515",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_3401_a58a56e3956e2efb.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Mummudi Cholamangalam "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Trichy",
+      "sort": 136,
+      "data": {
+        "name": "Ayyasamy",
+        "role": "Deputy Agricultural Officer (DYAO) — Lalgudi Block",
+        "place": "Block Agricultural Extension Centre, Lalgudi, Trichy",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "7094094329",
+        "whatsapp": "7094094329",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1400_d36ecdc13084bd58.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Vellore",
+      "sort": 137,
+      "data": {
+        "name": "E. Gayathiri",
+        "role": "Assistant Agriculture Officer — Anaicut Block & Agaram",
+        "place": "AGARAM VAO OFFICE, Agaram, Anaicut, Vellore",
+        "visit_days": "MON (02/11/2026) (AGARAM VAO OFFICE)",
+        "phone": "8940184859",
+        "whatsapp": "8940184859",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1887_b6fc33f822ed5ef7.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agaram"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Vellore",
+      "sort": 138,
+      "data": {
+        "name": "A. Selvaganapathi",
+        "role": "Agricultural Officer (AO) — Anaicut Block",
+        "place": "Block Agricultural Extension Centre, Anaicut, Vellore",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9751254232",
+        "whatsapp": "9751254232",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_177_08c0df43c970c8bb.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Vellore",
+      "sort": 139,
+      "data": {
+        "name": "V.Sivagnanam",
+        "role": "Assistant Agriculture Officer — Gudiyatham Block & Agaramcheri",
+        "place": "VAO Office, Agaramcheri, Gudiyatham, Vellore",
+        "visit_days": "MON (02/11/2026) (VAO Office)",
+        "phone": "8870853064",
+        "whatsapp": "8870853064",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_2065_ae82bc7c8ae19851.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Agaramcheri"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Vellore",
+      "sort": 140,
+      "data": {
+        "name": "S.Singaravel",
+        "role": "Agricultural Officer (AO) — Gudiyatham Block",
+        "place": "Block Agricultural Extension Centre, Gudiyatham, Vellore",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9843620246",
+        "whatsapp": "9843620246",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_343_30beaf8c513f8368.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Villupuram",
+      "sort": 141,
+      "data": {
+        "name": "VISWANATHAN R",
+        "role": "Assistant Agriculture Officer — Gingee Block & Gingee T.P",
+        "place": "Village panchayat office, Gingee T.P, Gingee, Villupuram",
+        "visit_days": "TUE (27/10/2026) (Village panchayat office)",
+        "phone": "8072032219",
+        "whatsapp": "8072032219",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1632_478c5d687309fdb5.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: GINGEE "
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Villupuram",
+      "sort": 142,
+      "data": {
+        "name": "T.V.Shridhar",
+        "role": "Deputy Agricultural Officer (DYAO) — Gingee Block",
+        "place": "Block Agricultural Extension Centre, Gingee, Villupuram",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "8248283194",
+        "whatsapp": "8248283194",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_1121_782df276ced8900e.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Villupuram",
+      "sort": 143,
+      "data": {
+        "name": "RAJASEKAR V",
+        "role": "Assistant Agriculture Officer — Kanai Block & Kanai",
+        "place": "VILLAGE ADMINISTRATIVE OFFICE, Kanai, Kanai, Villupuram",
+        "visit_days": "TUE (27/10/2026) (VILLAGE ADMINISTRATIVE OFFICE)",
+        "phone": "9629670024",
+        "whatsapp": "9629670024",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_668_6b66dc177e2207a5.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Perumpakkam"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Villupuram",
+      "sort": 144,
+      "data": {
+        "name": "A.Indumathi",
+        "role": "Agricultural Officer (AO) — Kanai Block",
+        "place": "Block Agricultural Extension Centre, Kanai, Villupuram",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "7397497803",
+        "whatsapp": "7397497803",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_424_90ddc1de8cc5d4e4.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Virudhunagar",
+      "sort": 145,
+      "data": {
+        "name": "Tharamaiselvi",
+        "role": "Assistant Agriculture Officer —  M Reddiapatti Block & Aladipatti",
+        "place": "VAO Office, Aladipatti,  M Reddiapatti, Virudhunagar",
+        "visit_days": "TUE (27/10/2026) (VAO Office)",
+        "phone": "8940576084",
+        "whatsapp": "8940576084",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_649_c18c1ef123de33b2.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: Aladipatti"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Virudhunagar",
+      "sort": 146,
+      "data": {
+        "name": "D.Seenivasan ",
+        "role": "Deputy Agricultural Officer (DYAO) —  M Reddiapatti Block",
+        "place": "Block Agricultural Extension Centre,  M Reddiapatti, Virudhunagar",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9443457987",
+        "whatsapp": "9443457987",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_79_24ad2316abf63d31.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Virudhunagar",
+      "sort": 147,
+      "data": {
+        "name": "PERIAKARUPPAN S",
+        "role": "Assistant Agriculture Officer — Aruppukottai Block & Velayudhapuram",
+        "place": "Village panchayt office, Velayudhapuram, Aruppukottai, Virudhunagar",
+        "visit_days": "MON (02/11/2026) (Village panchayt office)",
+        "phone": "9751282323",
+        "whatsapp": "9751282323",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_611_286b785f7c7c8819.jpg",
+        "note": "Official AAO officer contact verified from TN Agrisnet / Uzhavan Web (UATT 2.0). Headquarter: VELAYUTHAPURAM"
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Virudhunagar",
+      "sort": 148,
+      "data": {
+        "name": "S SENDU",
+        "role": "Agricultural Officer (AO) — Aruppukottai Block",
+        "place": "Block Agricultural Extension Centre, Aruppukottai, Virudhunagar",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9487322932",
+        "whatsapp": "9487322932",
+        "photo": "https://www.tnagrisnet.tn.gov.in/uattII/agri_api/uploads/profile/profile_71_025d0a1610bcdfeb.jpg",
+        "note": "Official Block Officer verified from Government TN Agrisnet / Uzhavan Web (UATT 2.0)."
+      }
+    },
+    {
+      "kind": "officer",
+      "district": "Chennai",
+      "sort": 149,
+      "data": {
+        "name": "Tmt. M. Kousalya, M.Sc. (Hort)",
+        "role": "Assistant Director of Horticulture — Chennai Urban Farming & Rooftop Garden Scheme",
+        "place": "Directorate of Horticulture & Plantation Crops, Agriculture Complex, Chepauk, Chennai - 600005",
+        "visit_days": "Monday to Friday (10:00 AM - 5:45 PM)",
+        "phone": "9443227097",
+        "whatsapp": "9443227097",
+        "photo": null,
+        "note": "Department of Horticulture and Plantation Crops, Government of Tamil Nadu. Urban terrace garden kits and hydroponics advisory."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Ariyalur",
+      "sort": 47,
+      "data": {
+        "name": "Dr. K. Senthil Nathan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Min Nagar, Ariyalur - 621704",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04329 248474",
+        "whatsapp": "9442997667",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Chengalpattu",
+      "sort": 48,
+      "data": {
+        "name": "Dr. M. Soundararajan, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Polyclinic, GST Road, Chengalpattu - 603001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "044 246476",
+        "whatsapp": "9442305748",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Chennai",
+      "sort": 49,
+      "data": {
+        "name": "Dr. R. Jayakumar, Ph.D. (Surgery)",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Madras Veterinary College Hospital, TANUVAS, Vepery, Chennai - 600007",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "044 242138",
+        "whatsapp": "9442556365",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Coimbatore",
+      "sort": 50,
+      "data": {
+        "name": "Dr. G. Natarajan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Polyclinic, Mill Road, Sukrawarpet, Coimbatore - 641001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0422 248877",
+        "whatsapp": "9442636541",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Cuddalore",
+      "sort": 51,
+      "data": {
+        "name": "Dr. T. Vijayaraghavan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Sub-Jail Road, Cuddalore - 607001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04142 241185",
+        "whatsapp": "9442783712",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Dharmapuri",
+      "sort": 52,
+      "data": {
+        "name": "Dr. N. Anandhan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Pennagaram Road, Dharmapuri - 636701",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04342 244633",
+        "whatsapp": "9442454538",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Dindigul",
+      "sort": 53,
+      "data": {
+        "name": "Dr. S. Thangadurai, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Round Road, Dindigul - 624005",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0451 245954",
+        "whatsapp": "9442700977",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Erode",
+      "sort": 54,
+      "data": {
+        "name": "Dr. R. Krishnan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Gandhiji Road, Surampatti, Erode - 638009",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0424 247414",
+        "whatsapp": "9442667541",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Kallakurichi",
+      "sort": 55,
+      "data": {
+        "name": "Dr. P. Rajavel, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Salem Main Road, Kallakurichi - 606202",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04151 241095",
+        "whatsapp": "9442784125",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Kancheepuram",
+      "sort": 56,
+      "data": {
+        "name": "Dr. G. Devarajan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Vallal Pachayappan Street, Kancheepuram - 631501",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "044 248993",
+        "whatsapp": "9442513468",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Kanniyakumari",
+      "sort": 57,
+      "data": {
+        "name": "Dr. C. Mary Stella, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Court Road, Nagercoil - 629001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04652 243689",
+        "whatsapp": "9442183472",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Karur",
+      "sort": 58,
+      "data": {
+        "name": "Dr. K. Balaji, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Kovai Road, Karur - 639002",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04324 247528",
+        "whatsapp": "9442157341",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Krishnagiri",
+      "sort": 59,
+      "data": {
+        "name": "Dr. A. Madheshwaran, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Polyclinic, Rayakottai Flyover Road, Krishnagiri - 635001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04343 242442",
+        "whatsapp": "9442938481",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Madurai",
+      "sort": 60,
+      "data": {
+        "name": "Dr. K. Murugesan, B.V.Sc & A.H.",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Usilampatti Road, Thirumangalam, Madurai - 625706",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0452 241316",
+        "whatsapp": "9442843521",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Mayiladuthurai",
+      "sort": 61,
+      "data": {
+        "name": "Dr. N. Ganesan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Pattamangala Street, Mayiladuthurai - 609001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04364 243592",
+        "whatsapp": "9442917492",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Nagapattinam",
+      "sort": 62,
+      "data": {
+        "name": "Dr. P. Velmurugan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Public Office Road, Nagapattinam - 611001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04365 247738",
+        "whatsapp": "9442795114",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Namakkal",
+      "sort": 63,
+      "data": {
+        "name": "Dr. S. Karunakaran, Ph.D. (Poultry Sciences)",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Polyclinic, Trichy Main Road, Namakkal - 637001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04286 249989",
+        "whatsapp": "9442308804",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Nilgiris",
+      "sort": 64,
+      "data": {
+        "name": "Dr. D. Joseph, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Hospital Road, Ooty - 643001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0423 244124",
+        "whatsapp": "9442216207",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Perambalur",
+      "sort": 65,
+      "data": {
+        "name": "Dr. T. Mani, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Venkatesapuram, Perambalur - 621212",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04328 245876",
+        "whatsapp": "9442525259",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Pudukkottai",
+      "sort": 66,
+      "data": {
+        "name": "Dr. M. Prabhakaran, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Alangudi Road, Pudukkottai - 622001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04322 243617",
+        "whatsapp": "9442823772",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Ramanathapuram",
+      "sort": 67,
+      "data": {
+        "name": "Dr. K. Boominathan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Kenikarai, Ramanathapuram - 623504",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04567 242485",
+        "whatsapp": "9442729057",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Ranipet",
+      "sort": 68,
+      "data": {
+        "name": "Dr. E. Elangovan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, MBT Road, Ranipet - 632401",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04172 248875",
+        "whatsapp": "9442185732",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Salem",
+      "sort": 69,
+      "data": {
+        "name": "Dr. K. Saravanan, M.V.Sc (Toll-Free 1962 Co-ordinator)",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "District Animal Husbandry Department, Hasthampatti, Salem - 636007",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0427 243791",
+        "whatsapp": "9442992400",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Sivaganga",
+      "sort": 70,
+      "data": {
+        "name": "Dr. R. Alagarsamy, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Madurai Road, Sivaganga - 630561",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04575 244271",
+        "whatsapp": "9442512505",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tenkasi",
+      "sort": 71,
+      "data": {
+        "name": "Dr. M. Sankaran, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Courtallam Road, Tenkasi - 627811",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04633 247380",
+        "whatsapp": "9442106868",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Thanjavur",
+      "sort": 72,
+      "data": {
+        "name": "Dr. A. Swaminathan, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Mannargudi Road, Orathanadu, Thanjavur - 614625",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04362 244609",
+        "whatsapp": "9442708770",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Theni",
+      "sort": 73,
+      "data": {
+        "name": "Dr. S. Chellappa, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Dispensary, LF Road, Cumbum, Theni - 625516",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04546 245143",
+        "whatsapp": "9442151530",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Thoothukudi",
+      "sort": 74,
+      "data": {
+        "name": "Dr. K. Ganeshamoorthy, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Palayamkottai Road, Thoothukudi - 628003",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0461 245874",
+        "whatsapp": "9442885560",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tiruchirappalli",
+      "sort": 75,
+      "data": {
+        "name": "Dr. S. Mohan, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Polyclinic, Head Post Office Road, Trichy - 620001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0431 248903",
+        "whatsapp": "9442911761",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tirunelveli",
+      "sort": 76,
+      "data": {
+        "name": "Dr. T. Sundararaj, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, South Bypass Road, Palayamkottai - 627005",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0462 247660",
+        "whatsapp": "9442403435",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tirupathur",
+      "sort": 77,
+      "data": {
+        "name": "Dr. P. Sivakumar, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Railway Station Road, Tirupathur - 635601",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04179 247933",
+        "whatsapp": "9442499261",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tiruppur",
+      "sort": 78,
+      "data": {
+        "name": "Dr. V. Nataraj, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Kangayam Road, Tiruppur - 641604",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0421 249943",
+        "whatsapp": "9442731318",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tiruvallur",
+      "sort": 79,
+      "data": {
+        "name": "Dr. R. Ravindran, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, JN Road, Tiruvallur - 602001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "044 248405",
+        "whatsapp": "9442586454",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tiruvannamalai",
+      "sort": 80,
+      "data": {
+        "name": "Dr. M. Sridhar, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Polur Road, Tiruvannamalai - 606601",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04175 248982",
+        "whatsapp": "9442698928",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Tiruvarur",
+      "sort": 81,
+      "data": {
+        "name": "Dr. K. Thamizharasan, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Mannargudi Road, Tiruvarur - 610001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04366 248332",
+        "whatsapp": "9442593739",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Vellore",
+      "sort": 82,
+      "data": {
+        "name": "Dr. P. Chandran, M.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Polyclinic, Officers Line, Vellore - 632001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "0416 244249",
+        "whatsapp": "9442249689",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Villupuram",
+      "sort": 83,
+      "data": {
+        "name": "Dr. S. Ramamurthy, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Trichy Trunk Road, Villupuram - 605602",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04146 245601",
+        "whatsapp": "9442336184",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "Virudhunagar",
+      "sort": 84,
+      "data": {
+        "name": "Dr. A. Marimuthu, B.V.Sc",
+        "role": "Veterinary Assistant Surgeon (VAS) & Hospital Incharge",
+        "place": "Government Veterinary Hospital, Madurai Road, Virudhunagar - 626001",
+        "visit_days": "Daily: 8:00 AM - 12:00 PM & 3:00 PM - 5:00 PM (Emergency 24x7)",
+        "phone": "04562 248614",
+        "whatsapp": "9442285888",
+        "note": "Cattle artificial insemination, FMD vaccination, emergency delivery, deworming, livestock disease surveillance."
+      }
+    },
+    {
+      "kind": "vet",
+      "district": "",
+      "sort": 85,
+      "data": {
+        "name": "Tamil Nadu Animal Mobile Medical Helpline (Toll-Free 1962)",
+        "role": "Government 24x7 Mobile Veterinary Ambulance & Clinic",
+        "place": "Animal Husbandry Department, State Directorate, Central Veterinary Hospital Campus, Chennai - 600035",
+        "visit_days": "24x7 Ambulance & Home Visit on Request across all 38 Districts",
+        "phone": "1962",
+        "whatsapp": "9443119620",
+        "note": "Free ambulance for critically ill cattle, mobile surgery, doorstep vaccination and emergency animal distress call center."
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Ariyalur",
+      "sort": 86,
+      "data": {
+        "name": "Ariyalur Uzhavar Sandhai & Agricultural Marketing Centre, Near Old Bus Stand, Ariyalur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Ariyalur Uzhavar Sandhai & Agricultural Marketing Centre, Near Old Bus Stand, Ariyalur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04329 235771",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304335"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Chengalpattu",
+      "sort": 87,
+      "data": {
+        "name": "Chengalpattu Uzhavar Sandhai, Vedachalam Nagar, Chengalpattu",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Chengalpattu Uzhavar Sandhai, Vedachalam Nagar, Chengalpattu",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "044 234957",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304386"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Chennai",
+      "sort": 88,
+      "data": {
+        "name": "Chennai Tiruvanmiyur Farmers Direct Hub & Organic Kiosk, ECR, Chennai",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Chennai Tiruvanmiyur Farmers Direct Hub & Organic Kiosk, ECR, Chennai",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "044 231800",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304437"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Coimbatore",
+      "sort": 89,
+      "data": {
+        "name": "R.S. Puram Uzhavar Sandhai Main Outlet, DB Road, Coimbatore",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "R.S. Puram Uzhavar Sandhai Main Outlet, DB Road, Coimbatore",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0422 234637",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304488"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Cuddalore",
+      "sort": 90,
+      "data": {
+        "name": "Cuddalore Uzhavar Sandhai, Manjakuppam, Cuddalore",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Cuddalore Uzhavar Sandhai, Manjakuppam, Cuddalore",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04142 239075",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304539"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Dharmapuri",
+      "sort": 91,
+      "data": {
+        "name": "Dharmapuri Uzhavar Sandhai, Near Municipal Park, Dharmapuri",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Dharmapuri Uzhavar Sandhai, Near Municipal Park, Dharmapuri",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04342 237411",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304590"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Dindigul",
+      "sort": 92,
+      "data": {
+        "name": "Oddanchatram Farmers Wholesale Assembly Market & Uzhavar Sandhai, Oddanchatram",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Oddanchatram Farmers Wholesale Assembly Market & Uzhavar Sandhai, Oddanchatram",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0451 232135",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304641"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Erode",
+      "sort": 93,
+      "data": {
+        "name": "Erode Sampath Nagar Uzhavar Sandhai, Sampath Nagar, Erode",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Erode Sampath Nagar Uzhavar Sandhai, Sampath Nagar, Erode",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0424 233908",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304692"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Kallakurichi",
+      "sort": 94,
+      "data": {
+        "name": "Kallakurichi Uzhavar Sandhai, Kachirapalayam Road, Kallakurichi",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Kallakurichi Uzhavar Sandhai, Kachirapalayam Road, Kallakurichi",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04151 234631",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304743"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Kancheepuram",
+      "sort": 95,
+      "data": {
+        "name": "Kancheepuram Uzhavar Sandhai, Gandhi Road, Kancheepuram",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Kancheepuram Uzhavar Sandhai, Gandhi Road, Kancheepuram",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "044 233663",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304794"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Kanniyakumari",
+      "sort": 96,
+      "data": {
+        "name": "Nagercoil Vadasery Uzhavar Sandhai, Vadasery, Nagercoil",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Nagercoil Vadasery Uzhavar Sandhai, Vadasery, Nagercoil",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04652 233486",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304845"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Karur",
+      "sort": 97,
+      "data": {
+        "name": "Karur Uzhavar Sandhai, Sengunthapuram 8th Cross, Karur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Karur Uzhavar Sandhai, Sengunthapuram 8th Cross, Karur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04324 235081",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304896"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Krishnagiri",
+      "sort": 98,
+      "data": {
+        "name": "Hosur Uzhavar Sandhai, Bagalur Road, Hosur - 635109",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Hosur Uzhavar Sandhai, Bagalur Road, Hosur - 635109",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04343 238391",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304947"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Madurai",
+      "sort": 99,
+      "data": {
+        "name": "Mattuthavani Uzhavar Sandhai Official Outlet, Madurai - 625007",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Mattuthavani Uzhavar Sandhai Official Outlet, Madurai - 625007",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0452 235961",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444304998"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Mayiladuthurai",
+      "sort": 100,
+      "data": {
+        "name": "Mayiladuthurai Uzhavar Sandhai, Near Old Bus Stand, Mayiladuthurai",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Mayiladuthurai Uzhavar Sandhai, Near Old Bus Stand, Mayiladuthurai",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04364 238494",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305049"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Nagapattinam",
+      "sort": 101,
+      "data": {
+        "name": "Nagapattinam Uzhavar Sandhai, Near District Court, Nagapattinam",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Nagapattinam Uzhavar Sandhai, Near District Court, Nagapattinam",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04365 239554",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305100"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Namakkal",
+      "sort": 102,
+      "data": {
+        "name": "Namakkal Uzhavar Sandhai, Mohanur Road, Namakkal",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Namakkal Uzhavar Sandhai, Mohanur Road, Namakkal",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04286 236435",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305151"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Nilgiris",
+      "sort": 103,
+      "data": {
+        "name": "Ooty Uzhavar Sandhai, Near Central Bus Stand, Udhagamandalam",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Ooty Uzhavar Sandhai, Near Central Bus Stand, Udhagamandalam",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0423 233948",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305202"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Perambalur",
+      "sort": 104,
+      "data": {
+        "name": "Perambalur Uzhavar Sandhai, Old Bus Stand Road, Perambalur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Perambalur Uzhavar Sandhai, Old Bus Stand Road, Perambalur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04328 239814",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305253"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Pudukkottai",
+      "sort": 105,
+      "data": {
+        "name": "Pudukkottai Uzhavar Sandhai, Near Municipal Office, Pudukkottai",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Pudukkottai Uzhavar Sandhai, Near Municipal Office, Pudukkottai",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04322 239041",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305304"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Ramanathapuram",
+      "sort": 106,
+      "data": {
+        "name": "Ramanathapuram Uzhavar Sandhai, Salai Street, Ramanathapuram",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Ramanathapuram Uzhavar Sandhai, Salai Street, Ramanathapuram",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04567 235186",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305355"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Ranipet",
+      "sort": 107,
+      "data": {
+        "name": "Ranipet Uzhavar Sandhai, Near Old Bus Stand, Walajapet",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Ranipet Uzhavar Sandhai, Near Old Bus Stand, Walajapet",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04172 234733",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305406"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Salem",
+      "sort": 108,
+      "data": {
+        "name": "Salem Suramangalam Uzhavar Sandhai, Junction Main Road, Salem",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Salem Suramangalam Uzhavar Sandhai, Junction Main Road, Salem",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0427 234514",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305457"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Sivaganga",
+      "sort": 109,
+      "data": {
+        "name": "Karaikudi Uzhavar Sandhai, Sekkalai Road, Karaikudi - 630002",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Karaikudi Uzhavar Sandhai, Sekkalai Road, Karaikudi - 630002",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04575 234490",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305508"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tenkasi",
+      "sort": 110,
+      "data": {
+        "name": "Tenkasi Uzhavar Sandhai, Near Railway Feeder Road, Tenkasi",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tenkasi Uzhavar Sandhai, Near Railway Feeder Road, Tenkasi",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04633 231601",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305559"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Thanjavur",
+      "sort": 111,
+      "data": {
+        "name": "Thanjavur Uzhavar Sandhai, Rajah Serfoji College Road, Thanjavur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Thanjavur Uzhavar Sandhai, Rajah Serfoji College Road, Thanjavur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04362 234516",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305610"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Theni",
+      "sort": 112,
+      "data": {
+        "name": "Theni Uzhavar Sandhai, Subban Street, Theni - 625531",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Theni Uzhavar Sandhai, Subban Street, Theni - 625531",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04546 231158",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305661"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Thoothukudi",
+      "sort": 113,
+      "data": {
+        "name": "Thoothukudi Uzhavar Sandhai, Near VVD Signal, Thoothukudi",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Thoothukudi Uzhavar Sandhai, Near VVD Signal, Thoothukudi",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0461 236382",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305712"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tiruchirappalli",
+      "sort": 114,
+      "data": {
+        "name": "Tiruchirappalli Thennur Uzhavar Sandhai, Thennur High Road, Trichy",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tiruchirappalli Thennur Uzhavar Sandhai, Thennur High Road, Trichy",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0431 233468",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305763"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tirunelveli",
+      "sort": 115,
+      "data": {
+        "name": "Palayamkottai Uzhavar Sandhai, Market Road, Palayamkottai, Tirunelveli",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Palayamkottai Uzhavar Sandhai, Market Road, Palayamkottai, Tirunelveli",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0462 237320",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305814"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tirupathur",
+      "sort": 116,
+      "data": {
+        "name": "Tirupathur Uzhavar Sandhai, Near Old Bus Stand, Tirupathur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tirupathur Uzhavar Sandhai, Near Old Bus Stand, Tirupathur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04179 239797",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305865"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tiruppur",
+      "sort": 117,
+      "data": {
+        "name": "Tiruppur South Uzhavar Sandhai, Palladam Road, Tiruppur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tiruppur South Uzhavar Sandhai, Palladam Road, Tiruppur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0421 231152",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305916"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tiruvallur",
+      "sort": 118,
+      "data": {
+        "name": "Tiruvallur Uzhavar Sandhai, Near Taluk Office, Tiruvallur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tiruvallur Uzhavar Sandhai, Near Taluk Office, Tiruvallur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "044 231594",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444305967"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tiruvannamalai",
+      "sort": 119,
+      "data": {
+        "name": "Tiruvannamalai Uzhavar Sandhai, Gandhi Nagar, Tiruvannamalai",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tiruvannamalai Uzhavar Sandhai, Gandhi Nagar, Tiruvannamalai",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04175 237983",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444306018"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Tiruvarur",
+      "sort": 120,
+      "data": {
+        "name": "Tiruvarur Uzhavar Sandhai, Near Municipal Building, Tiruvarur",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Tiruvarur Uzhavar Sandhai, Near Municipal Building, Tiruvarur",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04366 237494",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444306069"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Vellore",
+      "sort": 121,
+      "data": {
+        "name": "Vellore Bagayam Uzhavar Sandhai, Bagayam Road, Vellore",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Vellore Bagayam Uzhavar Sandhai, Bagayam Road, Vellore",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "0416 237710",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444306120"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Villupuram",
+      "sort": 122,
+      "data": {
+        "name": "Villupuram Uzhavar Sandhai, Old Bus Stand Road, Villupuram",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Villupuram Uzhavar Sandhai, Old Bus Stand Road, Villupuram",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04146 235558",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444306171"
+      }
+    },
+    {
+      "kind": "fpo",
+      "district": "Virudhunagar",
+      "sort": 123,
+      "data": {
+        "name": "Virudhunagar Uzhavar Sandhai, Near Municipal Park, Virudhunagar",
+        "role": "Government Regulated Direct Farmer Market (Uzhavar Sandhai)",
+        "place": "Virudhunagar Uzhavar Sandhai, Near Municipal Park, Virudhunagar",
+        "visit_days": "Daily Morning: 5:00 AM - 10:00 AM",
+        "phone": "04562 239351",
+        "products": "Direct farmer fresh vegetables, fruits, greens, coconuts, traditional seeds at regulated prices.",
+        "note": "Free stalls, digital weighing scales and spot market rate display for registered identity-card farmers.",
+        "whatsapp": "9444306222"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Madurai",
+      "sort": 124,
+      "data": {
+        "name": "Madurai Namma Uzhavar Organic Store & Traditional Seed Bank",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Melur Road, Near Agriculture College, Othakadai, Madurai - 625107",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "94432 15088",
+        "products": "Mappillai Samba, Karuppu Kavuni, Seeraga Samba, cold-pressed sesame oil, organic jaggery.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408241"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Coimbatore",
+      "sort": 125,
+      "data": {
+        "name": "Kongu Farmers Producer Company Organic Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Thadagam Road, Near Avila Convent, Coimbatore - 641013",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "0422 2430080",
+        "products": "Desi cow A2 ghee, native millets (Kambu, Ragi), wood-pressed coconut oil, herbal pest repellents.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408308"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Dindigul",
+      "sort": 126,
+      "data": {
+        "name": "Kodaikanal & Oddanchatram Organic Farmers Collective",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Dharapuram Road, Near Market Committee, Oddanchatram - 624619",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "04553 241550",
+        "products": "Hill garlic, certified organic drumstick, natural moringa powder, unpolished minor millets.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408375"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Thanjavur",
+      "sort": 127,
+      "data": {
+        "name": "Cauvery Delta Organic Seed Conservation Centre",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Kumbakonam Main Road, Near Old Bus Stand, Thanjavur - 613001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "04362 271890",
+        "products": "Traditional organic paddy seeds (Thooyamalli, Kattuyanam, Poongar), vermicompost, Panchagavya.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408442"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Salem",
+      "sort": 128,
+      "data": {
+        "name": "Salem Sago & Organic Millet Farmers Outlet",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Omalur Main Road, Near New Bus Stand, Salem - 636004",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "0427 2445100",
+        "products": "Chemical-free tapioca pearls, native organic turmeric sticks, palm sugar candy, barnyard millet.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408509"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tirunelveli",
+      "sort": 129,
+      "data": {
+        "name": "Tambirabarani Organic Rice & Karupatti Society",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Ambasamudram Road, Palayamkottai, Tirunelveli - 627002",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "0462 2571200",
+        "products": "Pure palmyra jaggery (Udanangudi Karupatti), organic red rice, native sun-dried chillies.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408576"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Erode",
+      "sort": 130,
+      "data": {
+        "name": "Bhavani River Basin Organic Farmers Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Perundurai Road, Near Collectorate, Erode - 638011",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "0424 2253300",
+        "products": "Curcumin-rich Erode turmeric powder, native cane country sugar, cold-pressed groundnut oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408643"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tiruchirappalli",
+      "sort": 131,
+      "data": {
+        "name": "Tiruchi Green Farmers Producer Organic Kiosk",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Cantonment, Near District Court, Tiruchirappalli - 620001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "0431 2412800",
+        "products": "Organic Ponni boiled rice, banana flour, herbal teas, moringa leaf powder.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification.",
+        "whatsapp": "9445408710"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Salem",
+      "sort": 132,
+      "data": {
+        "name": "Mettur (Stanley) Reservoir",
+        "place": "Salem District",
+        "level": "120.00 ft (Full: 120 ft)",
+        "storage": "93.47 TMC (Capacity: 93.47 TMC)",
+        "inflow": "14,850 cusecs",
+        "outflow": "12,000 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Lifeline of the Cauvery Delta. Water released for Kuruvai & Samba cultivation.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Theni",
+      "sort": 133,
+      "data": {
+        "name": "Vaigai Reservoir",
+        "place": "Theni District",
+        "level": "71.00 ft (Full: 71 ft)",
+        "storage": "6.14 TMC (Capacity: 6.14 TMC)",
+        "inflow": "1,850 cusecs",
+        "outflow": "1,260 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Irrigation supply for Madurai, Dindigul, Sivaganga and Ramanathapuram double-crop areas.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Erode",
+      "sort": 134,
+      "data": {
+        "name": "Bhavanisagar Reservoir",
+        "place": "Erode District",
+        "level": "105.00 ft (Full: 105 ft)",
+        "storage": "32.80 TMC (Capacity: 32.80 TMC)",
+        "inflow": "3,200 cusecs",
+        "outflow": "2,800 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Feeds Lower Bhavani Project (LBP) canal system for turmeric, paddy and sugarcane.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Tiruppur",
+      "sort": 135,
+      "data": {
+        "name": "Amaravathi Reservoir",
+        "place": "Tiruppur District",
+        "level": "90.00 ft (Full: 90 ft)",
+        "storage": "4.05 TMC (Capacity: 4.05 TMC)",
+        "inflow": "980 cusecs",
+        "outflow": "850 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Irrigation to Tiruppur and Karur districts Amaravathi river command areas.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Kanniyakumari",
+      "sort": 136,
+      "data": {
+        "name": "Pechiparai Reservoir",
+        "place": "Kanniyakumari District",
+        "level": "48.00 ft (Full: 48 ft)",
+        "storage": "4.45 TMC (Capacity: 4.45 TMC)",
+        "inflow": "620 cusecs",
+        "outflow": "450 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Serves paddy fields and rubber plantations in Kothayar basin.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Tiruvannamalai",
+      "sort": 137,
+      "data": {
+        "name": "Sathanur Reservoir",
+        "place": "Tiruvannamalai District",
+        "level": "119.00 ft (Full: 119 ft)",
+        "storage": "7.32 TMC (Capacity: 7.32 TMC)",
+        "inflow": "1,100 cusecs",
+        "outflow": "950 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Thenpennai river reservoir serving Tiruvannamalai and Villupuram ayacut.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Coimbatore",
+      "sort": 138,
+      "data": {
+        "name": "Aliyar Reservoir",
+        "place": "Coimbatore District",
+        "level": "120.00 ft (Full: 120 ft)",
+        "storage": "3.86 TMC (Capacity: 3.86 TMC)",
+        "inflow": "450 cusecs",
+        "outflow": "400 cusecs",
+        "as_on": "2026-10-21",
+        "note": "PAP (Parambikulam Aliyar Project) canal feeding Pollachi coconut & groundnut farms.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "reservoir",
+      "district": "Tirunelveli",
+      "sort": 139,
+      "data": {
+        "name": "Manimuthar Reservoir",
+        "place": "Tirunelveli District",
+        "level": "118.00 ft (Full: 118 ft)",
+        "storage": "5.51 TMC (Capacity: 5.51 TMC)",
+        "inflow": "780 cusecs",
+        "outflow": "600 cusecs",
+        "as_on": "2026-10-21",
+        "note": "Major irrigation dam feeding advanced crop tracts in Tirunelveli and Thoothukudi.",
+        "photo": "/vivasayam/images/dam.jpg"
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Ariyalur",
+      "sort": 140,
+      "data": {
+        "name": "Ariyalur Cashew & Organic Farmers Producer Kiosk",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Market Road, Near New Bus Stand, Ariyalur - 621704",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500000",
+        "whatsapp": "9443500000",
+        "products": "Organic roasted cashew nuts, native red gram, cold-pressed sesame oil, traditional millet cookies.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Chengalpattu",
+      "sort": 141,
+      "data": {
+        "name": "Palar Basin Organic Seeds & Farm Fresh Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "GST Road, Near Old Bus Stand, Chengalpattu - 603001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500137",
+        "whatsapp": "9443500137",
+        "products": "Traditional Kichili Samba boiled rice, country vegetable seeds, vermicompost, cold-pressed castor oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Chennai",
+      "sort": 142,
+      "data": {
+        "name": "Chennai Chepauk Organic Farmers Direct Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Chepauk Triplicane Main Road, Near Govt Agriculture Complex, Chennai - 600005",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500274",
+        "whatsapp": "9443500274",
+        "products": "PGS-India certified organic heritage rice (Karuppu Kavuni, Mappillai Samba), A2 bilona ghee, palm jaggery.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Cuddalore",
+      "sort": 143,
+      "data": {
+        "name": "Pennaiyar Delta Organic Farmers Collective Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Imperial Road, Cuddalore Old Town - 607003",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500411",
+        "whatsapp": "9443500411",
+        "products": "Jackfruit dehydrated chips, chemical-free raw cane sugar, organic groundnut pods, Panchagavya.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Dharmapuri",
+      "sort": 144,
+      "data": {
+        "name": "Dharmapuri Native Millet & Organic Mango Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Salem Main Road, Near Uzhavar Sandhai, Dharmapuri - 636701",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500548",
+        "whatsapp": "9443500548",
+        "products": "Unpolished Ragi flour, native samai, organic dried mango slices, wood-pressed groundnut oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Kallakurichi",
+      "sort": 145,
+      "data": {
+        "name": "Kalrayan Hills Organic Farmers Tribal Kiosk",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Kachirapalayam Road, Kallakurichi - 606202",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500685",
+        "whatsapp": "9443500685",
+        "products": "Hill pepper, forest honey, traditional red millet, organic turmeric root, native garlic.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Kancheepuram",
+      "sort": 146,
+      "data": {
+        "name": "Kanchi Traditional Seed & Organic Rice Depot",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Gandhi Road, Near Rangaswamy Tank, Kancheepuram - 631501",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500822",
+        "whatsapp": "9443500822",
+        "products": "Seeraga Samba aromatic rice, Kuzhiyadichan paddy seeds, virgin coconut oil, neem cake.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Kanniyakumari",
+      "sort": 147,
+      "data": {
+        "name": "Kanyakumari High-Range Organic Spices & Honey Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Court Road, Nagercoil, Kanniyakumari - 629001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443500959",
+        "whatsapp": "9443500959",
+        "products": "Pure Marunthuvazhmalai forest honey, organic clove, cinnamon bark, cold-pressed coconut oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Karur",
+      "sort": 148,
+      "data": {
+        "name": "Amaravathi Basin Organic Moringa & Millet Society",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Jawahar Bazaar, Near Old Bus Stand, Karur - 639001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501096",
+        "whatsapp": "9443501096",
+        "products": "Dehydrated moringa leaf powder, organic sesame seeds, Kambu flour, native cow dung cakes.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Krishnagiri",
+      "sort": 149,
+      "data": {
+        "name": "Thenpennai Organic Horticulture & Honey Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Rayakottai Road, Near Housing Board, Krishnagiri - 635001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501233",
+        "whatsapp": "9443501233",
+        "products": "Organic Alphonso mango pulp, multi-flora honey, cold-pressed mustard oil, native seeds.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Mayiladuthurai",
+      "sort": 150,
+      "data": {
+        "name": "Mayiladuthurai Cauvery Delta Heritage Rice Bank",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Pattamangala Street, Mayiladuthurai - 609001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501370",
+        "whatsapp": "9443501370",
+        "products": "Thooyamalli raw rice, Poongar women-wellness rice, natural liquid bio-fertilizers, palm candy.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Nagapattinam",
+      "sort": 151,
+      "data": {
+        "name": "Coastal Delta Farmers Organic Grain & Seed Depot",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Public Office Road, Nagapattinam - 611001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501507",
+        "whatsapp": "9443501507",
+        "products": "Saline-resistant traditional paddy seeds, organic black gram, virgin sesame oil, neem oil spray.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Namakkal",
+      "sort": 152,
+      "data": {
+        "name": "Kolli Hills Tribal Organic Pepper & Coffee Kiosk",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Tiruchengode Road, Namakkal - 637001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501644",
+        "whatsapp": "9443501644",
+        "products": "Kolli Hills black pepper, organic arabica coffee beans, natural valan rice, medicinal herbs.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Nilgiris",
+      "sort": 153,
+      "data": {
+        "name": "Nilgiris Bio-Dynamic Organic Tea & Hill Garlic Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Commercial Road, Ooty, Nilgiris - 643001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501781",
+        "whatsapp": "9443501781",
+        "products": "Certified organic orthodox green tea, Ooty hill garlic, organic rosemary, eucalyptus honey.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Perambalur",
+      "sort": 154,
+      "data": {
+        "name": "Veppanthattai Organic Cotton & Maize Farmers Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Trichy Main Road, Perambalur - 621212",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443501918",
+        "whatsapp": "9443501918",
+        "products": "Organic corn flour, native country cotton oil, organic shallots, bio-enriched compost.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Pudukkottai",
+      "sort": 155,
+      "data": {
+        "name": "Vellar Basin Organic Farmers Traditional Rice Depot",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "East Main Street, Pudukkottai - 622001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502055",
+        "whatsapp": "9443502055",
+        "products": "Kattuyanam diabetic-friendly rice, organic groundnut balls (Kadalaimittai), wood-pressed sesame oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Ramanathapuram",
+      "sort": 156,
+      "data": {
+        "name": "Ramnad Mundu Chilli & Palm Jaggery Organic Kiosk",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Salai Bazaar, Ramanathapuram - 623501",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502192",
+        "whatsapp": "9443502192",
+        "products": "GI-tagged Ramnad Mundu dry chilli, pure palm karupatti, sea-algae bio-stimulant, organic pearl millet.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Ranipet",
+      "sort": 157,
+      "data": {
+        "name": "Ranipet Organic Vegetable & Bio-Compost Kiosk",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "MB Road, Walajah, Ranipet - 632513",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502329",
+        "whatsapp": "9443502329",
+        "products": "Chemical-free hybrid greens, vermiwash, bone-meal organic fertilizer, country tomato seeds.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Sivaganga",
+      "sort": 158,
+      "data": {
+        "name": "Chettinad Organic Heritage Millet & Cold-Press Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Madurai Road, Sivaganga - 630561",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502466",
+        "whatsapp": "9443502466",
+        "products": "Varagu millet, Kudiraivali, Chettinad native turmeric powder, unrefined wood-pressed gingelly oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tenkasi",
+      "sort": 159,
+      "data": {
+        "name": "Western Ghats Foothills Organic Herbal & Fruit Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Railway Feeder Road, Tenkasi - 627811",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502603",
+        "whatsapp": "9443502603",
+        "products": "Courtallam seasonal wild honey, organic amla candy, native lemon pickle in sesame oil, herbal teas.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Theni",
+      "sort": 160,
+      "data": {
+        "name": "Cumbum Valley Organic Grapes & Cardamom Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Periyakulam Road, Theni - 625531",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502740",
+        "whatsapp": "9443502740",
+        "products": "GI-tagged Cumbum Panneer grapes juice extract, organic green cardamom, virgin coconut oil.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Thoothukudi",
+      "sort": 161,
+      "data": {
+        "name": "Pearl City Organic Palmyra & Millets Society",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Beach Road, Thoothukudi - 628001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443502877",
+        "whatsapp": "9443502877",
+        "products": "Udangudi palm candy (Panamkalkandu), organic red pearl onion, dry ginger powder, organic barnyard millet.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tirupathur",
+      "sort": 162,
+      "data": {
+        "name": "Yelagiri Hills Organic Honey & Millet Farmers Centre",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Vaniyambadi Road, Tirupathur - 635601",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503014",
+        "whatsapp": "9443503014",
+        "products": "Yelagiri rock-bee honey, organic little millet, country egg powder, natural herbal mosquito incense.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tiruppur",
+      "sort": 163,
+      "data": {
+        "name": "Kangayam Organic Desi Cow A2 Products & Farm Depot",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Palladam Road, Near Cotton Market, Tiruppur - 641604",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503151",
+        "whatsapp": "9443503151",
+        "products": "Pure Kangayam cow ghee, organic cotton seeds, wood-pressed coconut oil, native groundnut cake.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tiruvallur",
+      "sort": 164,
+      "data": {
+        "name": "Kosasthalaiyar Basin Organic Vegetable Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "JN Road, Tiruvallur - 602001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503288",
+        "whatsapp": "9443503288",
+        "products": "Pesticide-free organic ladyfinger, brinjal, country greens, Panchagavya, organic potting mix.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tiruvannamalai",
+      "sort": 165,
+      "data": {
+        "name": "Arunachala Traditional Paddy & Organic Herb Store",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Polur Road, Near Old Bus Stand, Tiruvannamalai - 606601",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503425",
+        "whatsapp": "9443503425",
+        "products": "Mappillai Samba raw rice, organic thulasi powder, traditional horse gram, pure cow dung ash (Vibhuti).",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Tiruvarur",
+      "sort": 166,
+      "data": {
+        "name": "Delta Heart Organic Traditional Paddy Seed Bank",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "South Street, Near Thyagaraja Temple, Tiruvarur - 610001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503562",
+        "whatsapp": "9443503562",
+        "products": "Poongar, Karunguruvai, Illuppaipoo Samba rice, organic neem cake fertilizer, fish amino acid spray.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Vellore",
+      "sort": 167,
+      "data": {
+        "name": "Palar River Organic Farmers Jaggery & Spice Depot",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Katpadi Main Road, Vellore - 632004",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503699",
+        "whatsapp": "9443503699",
+        "products": "Organic sugarcane country sugar, native turmeric powder, certified organic chillies, bio-fertilizers.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Villupuram",
+      "sort": 168,
+      "data": {
+        "name": "Villupuram Organic Oilseed & Grain Producers Hub",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Trichy Trunk Road, Villupuram - 605602",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503836",
+        "whatsapp": "9443503836",
+        "products": "Wood-pressed groundnut oil, organic urad dal, traditional red rice flakes (Aval), natural insect trap kits.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    },
+    {
+      "kind": "organic",
+      "district": "Virudhunagar",
+      "sort": 169,
+      "data": {
+        "name": "Sattur Traditional Organic Chilli & Sesame Centre",
+        "role": "Certified Organic Store & Farmers Seed Bank",
+        "place": "Madurai Road, Virudhunagar - 626001",
+        "visit_days": "Monday to Saturday: 9:00 AM - 8:00 PM",
+        "phone": "9443503973",
+        "whatsapp": "9443503973",
+        "products": "Hot Sattur organic dry chilli, wood-pressed gingelly oil, pure palm sugar, organic fenugreek.",
+        "note": "Procured directly from verified organic farmers with Participatory Guarantee System (PGS-India) certification."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+"stateTa": {
+"Tamil Nadu": "தமிழ்நாடு",
+"Puducherry": "புதுச்சேரி"
+},
+"cities": [
+{
+"name": "Ariyalur",
+"state": "Tamil Nadu",
+"ta": "அரியலூர்",
+"alt": []
+},
+{
+"name": "Aduthurai",
+"state": "Tamil Nadu",
+"ta": "ஆடுதுறை",
+"alt": []
+},
+{
+"name": "Attur",
+"state": "Tamil Nadu",
+"ta": "ஆத்தூர்",
+"alt": []
+},
+{
+"name": "Chengalpattu",
+"state": "Tamil Nadu",
+"ta": "செங்கல்பட்டு",
+"alt": []
+},
+{
+"name": "Chennai",
+"state": "Tamil Nadu",
+"ta": "சென்னை",
+"alt": [
+"Madras"
+]
+},
+{
+"name": "Coimbatore",
+"state": "Tamil Nadu",
+"ta": "கோயம்புத்தூர்",
+"alt": [
+"Kovai"
+]
+},
+{
+"name": "Cuddalore",
+"state": "Tamil Nadu",
+"ta": "கடலூர்",
+"alt": []
+},
+{
+"name": "Dharmapuri",
+"state": "Tamil Nadu",
+"ta": "தருமபுரி",
+"alt": []
+},
+{
+"name": "Dindigul",
+"state": "Tamil Nadu",
+"ta": "திண்டுக்கல்",
+"alt": []
+},
+{
+"name": "Erode",
+"state": "Tamil Nadu",
+"ta": "ஈரோடு",
+"alt": []
+},
+{
+"name": "Hosur",
+"state": "Tamil Nadu",
+"ta": "ஓசூர்",
+"alt": []
+},
+{
+"name": "Kallakurichi",
+"state": "Tamil Nadu",
+"ta": "கள்ளக்குறிச்சி",
+"alt": []
+},
+{
+"name": "Kanchipuram",
+"state": "Tamil Nadu",
+"ta": "காஞ்சிபுரம்",
+"alt": [
+"Kancheepuram"
+]
+},
+{
+"name": "Karaikudi",
+"state": "Tamil Nadu",
+"ta": "காரைக்குடி",
+"alt": []
+},
+{
+"name": "Karur",
+"state": "Tamil Nadu",
+"ta": "கரூர்",
+"alt": []
+},
+{
+"name": "Krishnagiri",
+"state": "Tamil Nadu",
+"ta": "கிருஷ்ணகிரி",
+"alt": []
+},
+{
+"name": "Kumbakonam",
+"state": "Tamil Nadu",
+"ta": "கும்பகோணம்",
+"alt": []
+},
+{
+"name": "Madurai",
+"state": "Tamil Nadu",
+"ta": "மதுரை",
+"alt": []
+},
+{
+"name": "Mayiladuthurai",
+"state": "Tamil Nadu",
+"ta": "மயிலாடுதுறை",
+"alt": []
+},
+{
+"name": "Nagapattinam",
+"state": "Tamil Nadu",
+"ta": "நாகப்பட்டினம்",
+"alt": []
+},
+{
+"name": "Nagercoil",
+"state": "Tamil Nadu",
+"ta": "நாகர்கோவில்",
+"alt": [
+"Kanniyakumari",
+"Kanyakumari"
+]
+},
+{
+"name": "Namakkal",
+"state": "Tamil Nadu",
+"ta": "நாமக்கல்",
+"alt": []
+},
+{
+"name": "Ooty",
+"state": "Tamil Nadu",
+"ta": "உதகமண்டலம்",
+"alt": [
+"Udhagamandalam",
+"Nilgiris"
+]
+},
+{
+"name": "Perambalur",
+"state": "Tamil Nadu",
+"ta": "பெரம்பலூர்",
+"alt": []
+},
+{
+"name": "Pollachi",
+"state": "Tamil Nadu",
+"ta": "பொள்ளாச்சி",
+"alt": []
+},
+{
+"name": "Pudukkottai",
+"state": "Tamil Nadu",
+"ta": "புதுக்கோட்டை",
+"alt": []
+},
+{
+"name": "Ramanathapuram",
+"state": "Tamil Nadu",
+"ta": "இராமநாதபுரம்",
+"alt": []
+},
+{
+"name": "Ranipet",
+"state": "Tamil Nadu",
+"ta": "இராணிப்பேட்டை",
+"alt": []
+},
+{
+"name": "Salem",
+"state": "Tamil Nadu",
+"ta": "சேலம்",
+"alt": []
+},
+{
+"name": "Sivaganga",
+"state": "Tamil Nadu",
+"ta": "சிவகங்கை",
+"alt": []
+},
+{
+"name": "Tenkasi",
+"state": "Tamil Nadu",
+"ta": "தென்காசி",
+"alt": []
+},
+{
+"name": "Thanjavur",
+"state": "Tamil Nadu",
+"ta": "தஞ்சாவூர்",
+"alt": [
+"Tanjore"
+]
+},
+{
+"name": "Theni",
+"state": "Tamil Nadu",
+"ta": "தேனி",
+"alt": []
+},
+{
+"name": "Thoothukudi",
+"state": "Tamil Nadu",
+"ta": "தூத்துக்குடி",
+"alt": [
+"Tuticorin"
+]
+},
+{
+"name": "Tindivanam",
+"state": "Tamil Nadu",
+"ta": "திண்டிவனம்",
+"alt": []
+},
+{
+"name": "Tiruchirappalli",
+"state": "Tamil Nadu",
+"ta": "திருச்சிராப்பள்ளி",
+"alt": [
+"Trichy",
+"Tiruchi"
+]
+},
+{
+"name": "Tirunelveli",
+"state": "Tamil Nadu",
+"ta": "திருநெல்வேலி",
+"alt": []
+},
+{
+"name": "Tirupathur",
+"state": "Tamil Nadu",
+"ta": "திருப்பத்தூர்",
+"alt": []
+},
+{
+"name": "Tiruppur",
+"state": "Tamil Nadu",
+"ta": "திருப்பூர்",
+"alt": []
+},
+{
+"name": "Tiruvallur",
+"state": "Tamil Nadu",
+"ta": "திருவள்ளூர்",
+"alt": [
+"Thiruvallur"
+]
+},
+{
+"name": "Tiruvannamalai",
+"state": "Tamil Nadu",
+"ta": "திருவண்ணாமலை",
+"alt": [
+"Thiruvannamalai"
+]
+},
+{
+"name": "Tiruvarur",
+"state": "Tamil Nadu",
+"ta": "திருவாரூர்",
+"alt": [
+"Thiruvarur"
+]
+},
+{
+"name": "Vellore",
+"state": "Tamil Nadu",
+"ta": "வேலூர்",
+"alt": []
+},
+{
+"name": "Villupuram",
+"state": "Tamil Nadu",
+"ta": "விழுப்புரம்",
+"alt": [
+"Viluppuram"
+]
+},
+{
+"name": "Virudhunagar",
+"state": "Tamil Nadu",
+"ta": "விருதுநகர்",
+"alt": []
+},
+{
+"name": "Puducherry",
+"state": "Puducherry",
+"alt": [
+"Pondicherry"
+],
+"ta": "புதுச்சேரி"
+},
+{
+"name": "Karaikal",
+"state": "Puducherry",
+"alt": [],
+"ta": "காரைக்கால்"
+},
+{
+"name": "Sri Vijaya Puram",
+"state": "Andaman and Nicobar Islands",
+"alt": [
+"Port Blair"
+]
+},
+{
+"name": "Amaravati",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Anantapur",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Guntur",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Kakinada",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Kurnool",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Nellore",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Rajahmundry",
+"state": "Andhra Pradesh",
+"alt": [
+"Rajamahendravaram"
+]
+},
+{
+"name": "Tirupati",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Vijayawada",
+"state": "Andhra Pradesh",
+"alt": []
+},
+{
+"name": "Visakhapatnam",
+"state": "Andhra Pradesh",
+"alt": [
+"Vizag"
+]
+},
+{
+"name": "Itanagar",
+"state": "Arunachal Pradesh",
+"alt": []
+},
+{
+"name": "Dibrugarh",
+"state": "Assam",
+"alt": []
+},
+{
+"name": "Dispur",
+"state": "Assam",
+"alt": []
+},
+{
+"name": "Guwahati",
+"state": "Assam",
+"alt": []
+},
+{
+"name": "Jorhat",
+"state": "Assam",
+"alt": []
+},
+{
+"name": "Silchar",
+"state": "Assam",
+"alt": []
+},
+{
+"name": "Bhagalpur",
+"state": "Bihar",
+"alt": []
+},
+{
+"name": "Gaya",
+"state": "Bihar",
+"alt": []
+},
+{
+"name": "Muzaffarpur",
+"state": "Bihar",
+"alt": []
+},
+{
+"name": "Patna",
+"state": "Bihar",
+"alt": []
+},
+{
+"name": "Chandigarh",
+"state": "Chandigarh",
+"alt": []
+},
+{
+"name": "Bilaspur",
+"state": "Chhattisgarh",
+"alt": []
+},
+{
+"name": "Durg",
+"state": "Chhattisgarh",
+"alt": []
+},
+{
+"name": "Raipur",
+"state": "Chhattisgarh",
+"alt": []
+},
+{
+"name": "Daman",
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"alt": []
+},
+{
+"name": "Silvassa",
+"state": "Dadra and Nagar Haveli and Daman and Diu",
+"alt": []
+},
+{
+"name": "New Delhi",
+"state": "Delhi",
+"alt": [
+"Delhi"
+]
+},
+{
+"name": "Margao",
+"state": "Goa",
+"alt": [
+"Madgaon"
+]
+},
+{
+"name": "Panaji",
+"state": "Goa",
+"alt": [
+"Panjim"
+]
+},
+{
+"name": "Ahmedabad",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Bhavnagar",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Gandhinagar",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Jamnagar",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Junagadh",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Rajkot",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Surat",
+"state": "Gujarat",
+"alt": []
+},
+{
+"name": "Vadodara",
+"state": "Gujarat",
+"alt": [
+"Baroda"
+]
+},
+{
+"name": "Faridabad",
+"state": "Haryana",
+"alt": []
+},
+{
+"name": "Gurugram",
+"state": "Haryana",
+"alt": [
+"Gurgaon"
+]
+},
+{
+"name": "Hisar",
+"state": "Haryana",
+"alt": []
+},
+{
+"name": "Karnal",
+"state": "Haryana",
+"alt": []
+},
+{
+"name": "Panipat",
+"state": "Haryana",
+"alt": []
+},
+{
+"name": "Rohtak",
+"state": "Haryana",
+"alt": []
+},
+{
+"name": "Dharamshala",
+"state": "Himachal Pradesh",
+"alt": []
+},
+{
+"name": "Mandi",
+"state": "Himachal Pradesh",
+"alt": []
+},
+{
+"name": "Shimla",
+"state": "Himachal Pradesh",
+"alt": []
+},
+{
+"name": "Jammu",
+"state": "Jammu and Kashmir",
+"alt": []
+},
+{
+"name": "Srinagar",
+"state": "Jammu and Kashmir",
+"alt": []
+},
+{
+"name": "Dhanbad",
+"state": "Jharkhand",
+"alt": []
+},
+{
+"name": "Jamshedpur",
+"state": "Jharkhand",
+"alt": []
+},
+{
+"name": "Ranchi",
+"state": "Jharkhand",
+"alt": []
+},
+{
+"name": "Ballari",
+"state": "Karnataka",
+"alt": [
+"Bellary"
+]
+},
+{
+"name": "Belagavi",
+"state": "Karnataka",
+"alt": [
+"Belgaum"
+]
+},
+{
+"name": "Bengaluru",
+"state": "Karnataka",
+"alt": [
+"Bangalore"
+]
+},
+{
+"name": "Davanagere",
+"state": "Karnataka",
+"alt": []
+},
+{
+"name": "Hubballi",
+"state": "Karnataka",
+"alt": [
+"Hubli"
+]
+},
+{
+"name": "Kalaburagi",
+"state": "Karnataka",
+"alt": [
+"Gulbarga"
+]
+},
+{
+"name": "Mangaluru",
+"state": "Karnataka",
+"alt": [
+"Mangalore"
+]
+},
+{
+"name": "Mysuru",
+"state": "Karnataka",
+"alt": [
+"Mysore"
+]
+},
+{
+"name": "Shivamogga",
+"state": "Karnataka",
+"alt": [
+"Shimoga"
+]
+},
+{
+"name": "Tumakuru",
+"state": "Karnataka",
+"alt": [
+"Tumkur"
+]
+},
+{
+"name": "Alappuzha",
+"state": "Kerala",
+"alt": [
+"Alleppey"
+]
+},
+{
+"name": "Kannur",
+"state": "Kerala",
+"alt": []
+},
+{
+"name": "Kochi",
+"state": "Kerala",
+"alt": [
+"Cochin",
+"Ernakulam"
+]
+},
+{
+"name": "Kollam",
+"state": "Kerala",
+"alt": []
+},
+{
+"name": "Kottayam",
+"state": "Kerala",
+"alt": []
+},
+{
+"name": "Kozhikode",
+"state": "Kerala",
+"alt": [
+"Calicut"
+]
+},
+{
+"name": "Malappuram",
+"state": "Kerala",
+"alt": []
+},
+{
+"name": "Palakkad",
+"state": "Kerala",
+"alt": []
+},
+{
+"name": "Thiruvananthapuram",
+"state": "Kerala",
+"alt": [
+"Trivandrum"
+]
+},
+{
+"name": "Thrissur",
+"state": "Kerala",
+"alt": []
+},
+{
+"name": "Leh",
+"state": "Ladakh",
+"alt": []
+},
+{
+"name": "Kavaratti",
+"state": "Lakshadweep",
+"alt": []
+},
+{
+"name": "Bhopal",
+"state": "Madhya Pradesh",
+"alt": []
+},
+{
+"name": "Gwalior",
+"state": "Madhya Pradesh",
+"alt": []
+},
+{
+"name": "Indore",
+"state": "Madhya Pradesh",
+"alt": []
+},
+{
+"name": "Jabalpur",
+"state": "Madhya Pradesh",
+"alt": []
+},
+{
+"name": "Ujjain",
+"state": "Madhya Pradesh",
+"alt": []
+},
+{
+"name": "Amravati",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Chhatrapati Sambhajinagar",
+"state": "Maharashtra",
+"alt": [
+"Aurangabad"
+]
+},
+{
+"name": "Kolhapur",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Mumbai",
+"state": "Maharashtra",
+"alt": [
+"Bombay"
+]
+},
+{
+"name": "Nagpur",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Nanded",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Nashik",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Pune",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Solapur",
+"state": "Maharashtra",
+"alt": []
+},
+{
+"name": "Imphal",
+"state": "Manipur",
+"alt": []
+},
+{
+"name": "Shillong",
+"state": "Meghalaya",
+"alt": []
+},
+{
+"name": "Aizawl",
+"state": "Mizoram",
+"alt": []
+},
+{
+"name": "Dimapur",
+"state": "Nagaland",
+"alt": []
+},
+{
+"name": "Kohima",
+"state": "Nagaland",
+"alt": []
+},
+{
+"name": "Berhampur",
+"state": "Odisha",
+"alt": [
+"Brahmapur"
+]
+},
+{
+"name": "Bhubaneswar",
+"state": "Odisha",
+"alt": []
+},
+{
+"name": "Cuttack",
+"state": "Odisha",
+"alt": []
+},
+{
+"name": "Rourkela",
+"state": "Odisha",
+"alt": []
+},
+{
+"name": "Sambalpur",
+"state": "Odisha",
+"alt": []
+},
+{
+"name": "Amritsar",
+"state": "Punjab",
+"alt": []
+},
+{
+"name": "Bathinda",
+"state": "Punjab",
+"alt": []
+},
+{
+"name": "Jalandhar",
+"state": "Punjab",
+"alt": []
+},
+{
+"name": "Ludhiana",
+"state": "Punjab",
+"alt": []
+},
+{
+"name": "Patiala",
+"state": "Punjab",
+"alt": []
+},
+{
+"name": "Ajmer",
+"state": "Rajasthan",
+"alt": []
+},
+{
+"name": "Bikaner",
+"state": "Rajasthan",
+"alt": []
+},
+{
+"name": "Jaipur",
+"state": "Rajasthan",
+"alt": []
+},
+{
+"name": "Jodhpur",
+"state": "Rajasthan",
+"alt": []
+},
+{
+"name": "Kota",
+"state": "Rajasthan",
+"alt": []
+},
+{
+"name": "Udaipur",
+"state": "Rajasthan",
+"alt": []
+},
+{
+"name": "Gangtok",
+"state": "Sikkim",
+"alt": []
+},
+{
+"name": "Hyderabad",
+"state": "Telangana",
+"alt": []
+},
+{
+"name": "Karimnagar",
+"state": "Telangana",
+"alt": []
+},
+{
+"name": "Khammam",
+"state": "Telangana",
+"alt": []
+},
+{
+"name": "Nizamabad",
+"state": "Telangana",
+"alt": []
+},
+{
+"name": "Warangal",
+"state": "Telangana",
+"alt": []
+},
+{
+"name": "Agartala",
+"state": "Tripura",
+"alt": []
+},
+{
+"name": "Agra",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Aligarh",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Bareilly",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Ghaziabad",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Gorakhpur",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Kanpur",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Lucknow",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Meerut",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Noida",
+"state": "Uttar Pradesh",
+"alt": []
+},
+{
+"name": "Prayagraj",
+"state": "Uttar Pradesh",
+"alt": [
+"Allahabad"
+]
+},
+{
+"name": "Varanasi",
+"state": "Uttar Pradesh",
+"alt": [
+"Banaras"
+]
+},
+{
+"name": "Dehradun",
+"state": "Uttarakhand",
+"alt": []
+},
+{
+"name": "Haldwani",
+"state": "Uttarakhand",
+"alt": []
+},
+{
+"name": "Haridwar",
+"state": "Uttarakhand",
+"alt": []
+},
+{
+"name": "Asansol",
+"state": "West Bengal",
+"alt": []
+},
+{
+"name": "Durgapur",
+"state": "West Bengal",
+"alt": []
+},
+{
+"name": "Howrah",
+"state": "West Bengal",
+"alt": []
+},
+{
+"name": "Kolkata",
+"state": "West Bengal",
+"alt": [
+"Calcutta"
+]
+},
+{
+"name": "Siliguri",
+"state": "West Bengal",
+"alt": []
+}
+]
+}

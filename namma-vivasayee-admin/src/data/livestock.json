@@ -1,0 +1,623 @@
+{
+  "checked": "2026-10-12",
+  "species": [
+    {
+      "id": "cattle",
+      "animals": [
+        "cow",
+        "buffalo"
+      ],
+      "en": {
+        "name": "Cattle & buffalo",
+        "lead": "Vaccinate before the monsoon, deworm calves often, and keep the shed dry."
+      },
+      "vaccines": [
+        {
+          "id": "fmd",
+          "rule": {
+            "firstDays": 120,
+            "boosterDays": 30,
+            "repeatDays": 182
+          },
+          "source": "https://www.dahd.gov.in/schemes/programmes",
+          "en": {
+            "disease": "Foot-and-mouth disease (FMD)",
+            "first": "4 months",
+            "booster": "1 month after the first dose",
+            "repeat": "Every 6 months",
+            "season": "Free under the national campaign (NADCP)",
+            "note": "Some state schedules say once a year; follow the 6-monthly government campaign."
+          },
+          "ta": {
+            "disease": "கோமாரி நோய் (Foot & Mouth Disease - FMD)",
+            "first": "4 மாத வயதில் முதல் தடுப்பூசி",
+            "booster": "முதல் ஊசிக்கு 1 மாதம் கழித்து பூஸ்டர் டோஸ்",
+            "repeat": "ஒவ்வொரு 6 மாதத்திற்கு ஒருமுறை",
+            "season": "அரசு இலவச தேசிய தடுப்பூசி திட்டத்தின் கீழ் (NADCP)",
+            "note": "பருவமழை தொடங்குவதற்கு முன் தவறாமல் போட வேண்டும்."
+          }
+        },
+        {
+          "id": "hs",
+          "rule": {
+            "firstDays": 180,
+            "repeatDays": 365
+          },
+          "source": "https://www.dairyknowledge.in/dkp/article/vaccination-schedule",
+          "en": {
+            "disease": "Haemorrhagic septicaemia (HS)",
+            "first": "6 months",
+            "booster": "—",
+            "repeat": "Every year where the disease occurs",
+            "season": "Before the rainy season. The national chart says May–June; most of Tamil Nadu gets its main rain in October–December, so ask your veterinarian for the local date.",
+            "note": ""
+          },
+          "ta": {
+            "disease": "தொண்டை அடைப்பான் நோய் (Haemorrhagic Septicaemia - HS)",
+            "first": "6 மாத வயதில்",
+            "booster": "—",
+            "repeat": "ஆண்டுக்கு ஒரு முறை",
+            "season": "மழைக்காலத்திற்கு முன் (மே–ஜூன் அல்லது செப்டம்பர்)",
+            "note": "தாழ்வான மற்றும் நீர் தேங்கும் பகுதிகளில் கட்டாயம் தேவை."
+          }
+        },
+        {
+          "id": "bq",
+          "rule": {
+            "firstDays": 180,
+            "repeatDays": 365
+          },
+          "source": "https://www.dairyknowledge.in/dkp/article/vaccination-schedule",
+          "en": {
+            "disease": "Black quarter (BQ)",
+            "first": "6 months",
+            "booster": "—",
+            "repeat": "Every year where the disease occurs",
+            "season": "Before the rainy season. The national chart says May–June; most of Tamil Nadu gets its main rain in October–December, so ask your veterinarian for the local date.",
+            "note": ""
+          },
+          "ta": {
+            "disease": "சப்பை நோய் / அடைப்பான் (Black Quarter - BQ)",
+            "first": "6 மாத வயதில்",
+            "booster": "—",
+            "repeat": "ஆண்டுக்கு ஒரு முறை",
+            "season": "பருவமழைக்கு முன்",
+            "note": "இளம் கன்றுகளுக்கு அதிக பாதிப்பை ஏற்படுத்தும்."
+          }
+        },
+        {
+          "id": "brucellosis",
+          "rule": {
+            "firstDays": 120,
+            "lastDays": 240,
+            "sex": "female"
+          },
+          "source": "https://www.dahd.gov.in/schemes/programmes",
+          "en": {
+            "disease": "Brucellosis",
+            "first": "4–8 months, female calves only",
+            "booster": "—",
+            "repeat": "Once in a lifetime",
+            "season": "Free under the national campaign (NADCP)",
+            "note": ""
+          },
+          "ta": {
+            "disease": "புருசெல்லோசிஸ் / கருச்சிதைவு நோய் (Brucellosis)",
+            "first": "4 முதல் 8 மாத பெண் கன்றுகளுக்கு மட்டும்",
+            "booster": "வாழ்நாளில் ஒரே ஒரு முறை மட்டும்",
+            "repeat": "மீண்டும் போடத் தேவையில்லை",
+            "season": "ஆண்டு முழுவதும் அரசு கால்நடை மையங்களில்",
+            "note": "மனிதர்களுக்கும் பரவும் தன்மையுடையதால் கால்நடை மருத்துவர் மூலமே செலுத்த வேண்டும்."
+          }
+        },
+        {
+          "id": "theileriosis",
+          "rule": {
+            "firstDays": 90
+          },
+          "source": "https://www.dairyknowledge.in/dkp/article/vaccination-schedule",
+          "en": {
+            "disease": "Theileriosis",
+            "first": "3 months",
+            "booster": "—",
+            "repeat": "Once in a lifetime",
+            "season": "Crossbred and exotic cattle only",
+            "note": "Some sources repeat it every year or every 3 years — ask your veterinarian."
+          }
+        },
+        {
+          "id": "anthrax",
+          "rule": {
+            "firstDays": 120,
+            "repeatDays": 365
+          },
+          "source": "https://www.dairyknowledge.in/dkp/article/vaccination-schedule",
+          "en": {
+            "disease": "Anthrax",
+            "first": "4 months",
+            "booster": "—",
+            "repeat": "Every year, only where it occurs",
+            "season": "Only where anthrax occurs; ask your veterinarian for the local date.",
+            "note": ""
+          },
+          "ta": {
+            "disease": "அடைப்பான் நோய் (Anthrax)",
+            "first": "4 மாத வயதில்",
+            "booster": "—",
+            "repeat": "ஆண்டுக்கு ஒரு முறை (நோய் கண்ட பகுதிகளில் மட்டும்)",
+            "season": "கோடைக்கால தொடக்கத்தில்",
+            "note": "முந்தைய ஆண்டுகளில் இந்நோய் தாக்கிய பகுதிகளில் தீவிரமாக போடப்படும்."
+          }
+        },
+        {
+          "id": "lsd",
+          "rule": {},
+          "source": "https://eng.ruralvoice.in/lumpy-skin-disease-resurges-in-cattle-most-states-still-rely-on-goatpox-vaccine-despite-lsd-vaccine-availability",
+          "en": {
+            "disease": "Lumpy skin disease (LSD)",
+            "first": "As advised by the veterinarian",
+            "booster": "—",
+            "repeat": "As advised by the veterinarian",
+            "season": "Government mass vaccination",
+            "note": "Keep a 1-year gap after the last goat-pox vaccine before switching to the LSD vaccine (2026 advisory)."
+          }
+        }
+      ],
+      "deworming": [
+        {
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/animhus_index.html",
+          "en": "Calves: first dose at 3 days, then every month up to 6 months; after that 3 times a year."
+        },
+        {
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/animhus_index.html",
+          "en": "Liver fluke areas: twice a year, before and after the monsoon."
+        },
+        {
+          "source": "https://static.vikaspedia.in/media/files_en/agriculture/livestock/cattle-buffalo/vaccinationschedule.pdf",
+          "en": "Always deworm before vaccinating."
+        }
+      ],
+      "ta": {
+        "name": "மாடு & எருமை",
+        "lead": "பருவமழைக்கு முன் கோமாரி தடுப்பூசி போடுங்கள்; கன்றுகளுக்கு மாதந்தோறும் குடற்புழு நீக்கம் செய்யுங்கள்."
+      }
+    },
+    {
+      "id": "goat",
+      "animals": [
+        "goat",
+        "sheep"
+      ],
+      "en": {
+        "name": "Sheep & goats",
+        "lead": "Vaccinate kids and lambs from 3 months of age, and deworm before every vaccination."
+      },
+      "vaccines": [
+        {
+          "id": "ppr",
+          "rule": {
+            "firstDays": 90,
+            "repeatDays": 1095
+          },
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": {
+            "disease": "PPR (goat plague)",
+            "first": "3 months",
+            "booster": "Not needed",
+            "repeat": "Every 3 years",
+            "season": "Any time",
+            "note": "TNAU's goat page says every year — follow your veterinarian."
+          },
+          "ta": {
+            "disease": "ஆட்டுக் கொள்ளை நோய் (PPR - Goat Plague)",
+            "first": "3 மாத வயதில்",
+            "booster": "—",
+            "repeat": "3 ஆண்டுகளுக்கு ஒரு முறை",
+            "season": "அரசு தேசிய ஒழிப்பு திட்டத்தின் கீழ் இலவசம்",
+            "note": "செம்மறி மற்றும் வெள்ளாடுகளுக்கு 3 வருட நோய் எதிர்ப்பு சக்தி அளிக்கும்."
+          }
+        },
+        {
+          "id": "et",
+          "rule": {
+            "firstDays": 105,
+            "boosterDays": 21,
+            "repeatDays": 182
+          },
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": {
+            "disease": "Enterotoxaemia (ET)",
+            "first": "3–4 months",
+            "booster": "3–4 weeks later",
+            "repeat": "Every 6–12 months, as per the vaccine maker",
+            "season": "Before the monsoon",
+            "note": ""
+          },
+          "ta": {
+            "disease": "துள்ளு நோய் (Enterotoxaemia - ETD)",
+            "first": "3 மாத வயதில்",
+            "booster": "1 மாதம் கழித்து பூஸ்டர்",
+            "repeat": "ஆண்டுக்கு ஒரு முறை",
+            "season": "பருவமழைக்கு முன் (புதிய பசுந்தீவனம் கிடைக்கும் காலம்)",
+            "note": "ஆடுகளுக்கு ஏற்படும் மிக ஆபத்தான நோய்; உரிய காலத்தில் தடுப்பூசி அவசியம்."
+          }
+        },
+        {
+          "id": "goatpox",
+          "rule": {
+            "firstDays": 105,
+            "boosterDays": 21,
+            "repeatDays": 365
+          },
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": {
+            "disease": "Goat pox / sheep pox",
+            "first": "3–4 months",
+            "booster": "3–4 weeks later",
+            "repeat": "Every year",
+            "season": "For sheep, ask your veterinarian about the sheep-pox vaccine.",
+            "note": ""
+          },
+          "ta": {
+            "disease": "ஆட்டம்மை நோய் (Goat Pox)",
+            "first": "3–4 மாத வயதில்",
+            "booster": "—",
+            "repeat": "ஆண்டுக்கு ஒரு முறை",
+            "season": "டிசம்பர் – ஜனவரி மாதங்களில்",
+            "note": "குளிர்காலத்தில் பரவும் வாய்ப்பு அதிகம்."
+          }
+        },
+        {
+          "id": "fmd-goat",
+          "rule": {
+            "firstDays": 105,
+            "boosterDays": 21,
+            "repeatDays": 182
+          },
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": {
+            "disease": "Foot-and-mouth disease (FMD)",
+            "first": "3–4 months",
+            "booster": "3–4 weeks later",
+            "repeat": "Every 6–12 months",
+            "season": "Ask whether the free FMD campaign in your area covers sheep and goats yet.",
+            "note": ""
+          }
+        },
+        {
+          "id": "hs-goat",
+          "rule": {
+            "firstDays": 105,
+            "boosterDays": 30,
+            "repeatDays": 365
+          },
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": {
+            "disease": "Haemorrhagic septicaemia (HS)",
+            "first": "3–4 months",
+            "booster": "1 month later",
+            "repeat": "Every 6–12 months",
+            "season": "Before the rainy season",
+            "note": ""
+          }
+        },
+        {
+          "id": "bluetongue",
+          "rule": {
+            "repeatDays": 365
+          },
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/animhus_tanuvas_tech_vaccines_v11.html",
+          "en": {
+            "disease": "Bluetongue (sheep)",
+            "first": "Any age; pregnant animals can also be vaccinated",
+            "booster": "—",
+            "repeat": "As advised",
+            "season": "At least 3 months before the monsoon (TANUVAS vaccine)",
+            "note": ""
+          }
+        }
+      ],
+      "deworming": [
+        {
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": "From 3 months of age: twice a year, before and after the monsoon; more often if worm load is heavy."
+        },
+        {
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": "Deworm at least 15 days before any vaccination."
+        },
+        {
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_d%20mgt%20&%20v%20schedule.html",
+          "en": "Kids: deworm at 1 month, then every month until 6 months."
+        },
+        {
+          "source": "https://www.cirg.res.in/assets/downloads/hcalender.pdf",
+          "en": "Dip against ticks and lice before and after winter, on a sunny morning between 9 and 11 am."
+        }
+      ]
+    },
+    {
+      "id": "poultry",
+      "animals": [
+        "poultry"
+      ],
+      "en": {
+        "name": "Poultry",
+        "lead": "Follow the schedule from day one — most chick losses come from missed vaccines."
+      },
+      "vaccines": [
+        {
+          "id": "marek",
+          "rule": {
+            "firstDays": 1
+          },
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_poultry_vaccination%20schd.html",
+          "en": {
+            "disease": "Marek's disease",
+            "first": "Day 1 (at the hatchery)",
+            "booster": "—",
+            "repeat": "Once",
+            "season": "Layers and broilers",
+            "note": ""
+          }
+        },
+        {
+          "id": "nd-lasota",
+          "rule": {
+            "firstDays": 6,
+            "boosterDays": 21
+          },
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_poultry_vaccination%20schd.html",
+          "en": {
+            "disease": "Ranikhet / Newcastle (F1 or LaSota)",
+            "first": "5–7 days, eye or nose drop",
+            "booster": "LaSota at 3–4 weeks in drinking water",
+            "repeat": "—",
+            "season": "",
+            "note": ""
+          }
+        },
+        {
+          "id": "ibd",
+          "rule": {
+            "firstDays": 12,
+            "boosterDays": 14
+          },
+          "source": "https://old.celkau.in/Animalhusbandry/Chicken/diseasemanagement.aspx",
+          "en": {
+            "disease": "Gumboro (IBD)",
+            "first": "10–14 days, drinking water",
+            "booster": "24–28 days",
+            "repeat": "—",
+            "season": "",
+            "note": "Timing differs between sources (10–21 days)."
+          }
+        },
+        {
+          "id": "fowlpox",
+          "rule": {
+            "firstDays": 49
+          },
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_poultry_vaccination%20schd.html",
+          "en": {
+            "disease": "Fowl pox",
+            "first": "6–8 weeks, wing web",
+            "booster": "18–20 weeks (breeder birds)",
+            "repeat": "—",
+            "season": "",
+            "note": ""
+          },
+          "ta": {
+            "disease": "கோழி அம்மை நோய் (Fowl Pox)",
+            "first": "6 முதல் 8-வது வாரத்தில் (இறக்கை சவ்வு ஊசி)",
+            "booster": "—",
+            "repeat": "ஆண்டுக்கு ஒரு முறை",
+            "season": "கோடைக்கால தொடக்கத்தில்",
+            "note": "கொசுக்கள் மூலம் பரவுவதை தடுக்க உகந்தது."
+          }
+        },
+        {
+          "id": "nd-r2b",
+          "rule": {
+            "firstDays": 56,
+            "boosterDays": 70
+          },
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_poultry_vaccination%20schd.html",
+          "en": {
+            "disease": "Ranikhet (R2B)",
+            "first": "6–8 weeks, injection",
+            "booster": "16–18 weeks (layers)",
+            "repeat": "—",
+            "season": "Layers",
+            "note": ""
+          }
+        }
+      ],
+      "deworming": [
+        {
+          "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_poultry_vaccination%20schd.html",
+          "en": "Ask your veterinarian for a deworming plan; backyard birds that scavenge need it more often."
+        }
+      ],
+      "ta": {
+        "name": "நாட்டுக்கோழி & பண்ணைக் கோழி",
+        "lead": "முதல் வாரத்தில் லசோட்டா மற்றும் 8-ம் வாரத்தில் R2B வெள்ளைக் கழிச்சல் தடுப்பூசி போடுவது முக்கியம்."
+      }
+    },
+    {
+      "id": "pig",
+      "animals": [
+        "pig"
+      ],
+      "en": {
+        "name": "Pigs",
+        "lead": "Swine fever and FMD vaccines every 6 months; never vaccinate pregnant sows for swine fever."
+      },
+      "vaccines": [
+        {
+          "id": "csf",
+          "rule": {
+            "firstDays": 112,
+            "repeatDays": 182
+          },
+          "source": "https://epubs.icar.org.in/index.php/IndFarm/article/download/138419/53185/391559",
+          "en": {
+            "disease": "Classical swine fever",
+            "first": "8 weeks after weaning (about 16 weeks old)",
+            "booster": "—",
+            "repeat": "Every 6 months",
+            "season": "Do not vaccinate pregnant sows; vaccinate sows 5 days after farrowing",
+            "note": "Keep 15 days between this and other vaccines. Ages assume weaning at 8 weeks."
+          }
+        },
+        {
+          "id": "fmd-pig",
+          "rule": {
+            "firstDays": 77,
+            "boosterDays": 30,
+            "repeatDays": 182
+          },
+          "source": "https://epubs.icar.org.in/index.php/IndFarm/article/download/138419/53185/391559",
+          "en": {
+            "disease": "Foot-and-mouth disease (FMD)",
+            "first": "3 weeks after weaning",
+            "booster": "1 month later",
+            "repeat": "Every 6 months",
+            "season": "Keep 15 days between this and other vaccines.",
+            "note": ""
+          }
+        }
+      ],
+      "deworming": [
+        {
+          "source": "https://epubs.icar.org.in/index.php/IndFarm/article/download/138419/53185/391559",
+          "en": "Sows: 3–4 weeks after breeding and 2 weeks before farrowing. Boars: every 6 months. Fatteners: 1 week after weaning, then every 6–8 weeks."
+        }
+      ]
+    }
+  ],
+  "care": [
+    {
+      "id": "housing",
+      "source": "https://agritech.tnau.ac.in/expert_system/cattlebuffalo/General%20care%20and%20management.html",
+      "en": {
+        "title": "Housing",
+        "text": "Give shade in the hottest hours and a floor that is not slippery. Move pregnant animals to a clean calving pen 1–2 weeks before calving."
+      }
+    },
+    {
+      "id": "hygiene",
+      "source": "https://agritech.tnau.ac.in/expert_system/cattlebuffalo/General%20care%20and%20management.html",
+      "en": {
+        "title": "Shed hygiene",
+        "text": "Remove wet bedding, keep calf pens dry and keep sheds clean."
+      }
+    },
+    {
+      "id": "feeding",
+      "source": "https://agritech.tnau.ac.in/expert_system/cattlebuffalo/General%20care%20and%20management.html",
+      "en": {
+        "title": "Feeding milch animals",
+        "text": "Give 1 kg of extra concentrate for every 2–2.5 litres of milk. Feed concentrate at milking time and roughage after."
+      }
+    },
+    {
+      "id": "minerals",
+      "source": "https://www.nddb.coop/farmer/animal-nutrition/importance-of-feeding-mineral-mixture",
+      "en": {
+        "title": "Mineral mixture",
+        "text": "Calves 20–25 g a day, heifers and dry animals 50 g, milking animals 100–200 g depending on yield."
+      }
+    },
+    {
+      "id": "water",
+      "source": "https://www.dairyknowledge.in/dkp/article/managing-dairy-animals-during-summer",
+      "en": {
+        "title": "Water",
+        "text": "Clean drinking water at all times; keep the water tank shaded in summer."
+      }
+    },
+    {
+      "id": "heat",
+      "source": "https://www.dairyknowledge.in/dkp/article/managing-dairy-animals-during-summer",
+      "en": {
+        "title": "Heat stress",
+        "text": "Provide shade, a white or insulated roof and ventilation. Feed and graze in the early morning, evening and night. Sprinkle water with fans on hot days; let buffaloes wallow."
+      }
+    },
+    {
+      "id": "calving",
+      "source": "https://agritech.tnau.ac.in/expert_system/cattlebuffalo/General%20care%20and%20management.html",
+      "en": {
+        "title": "Calving and calf care",
+        "text": "Dry the cow off 6–8 weeks before calving. The calf should start suckling colostrum within one hour of birth. Tie and disinfect the navel. Call a vet if the placenta is not out within a few hours."
+      }
+    },
+    {
+      "id": "records",
+      "source": "https://www.dahd.gov.in/schemes/programmes",
+      "en": {
+        "title": "Records and ear tags",
+        "text": "Keep a record of milk, feed, breeding, calving, vaccination and deworming for every animal. Government ear tags (Pashu Aadhaar, 12 digits) link these records on the Bharat Pashudhan system."
+      }
+    },
+    {
+      "id": "biosecurity",
+      "source": "https://agritech.tnau.ac.in/animal_husbandry/ani_goat_d%20mgt%20&%20v%20schedule.html",
+      "en": {
+        "title": "Disease prevention",
+        "text": "Keep new animals apart before mixing them with the herd, isolate sick animals at once and dispose of dead animals properly."
+      }
+    }
+  ],
+  "programmes": [
+    {
+      "id": "helpline",
+      "link": "https://www.tn.gov.in/department/3",
+      "en": {
+        "title": "Veterinary helpline 1962",
+        "text": "Call 1962 for the free mobile veterinary service of the Government of Tamil Nadu."
+      },
+      "ta": {
+        "title": "கால்நடை அவசர உதவி எண் 1962",
+        "text": "தமிழ்நாடு அரசின் இலவச நடமாடும் கால்நடை மருத்துவ ஊர்தி சேவைக்கு 1962-ஐ அழைக்கவும்."
+      }
+    },
+    {
+      "id": "nadcp",
+      "link": "https://www.dahd.gov.in/schemes/programmes",
+      "en": {
+        "title": "Free FMD and brucellosis vaccination (NADCP)",
+        "text": "Cattle, buffalo, sheep, goats and pigs are covered by free FMD vaccination every 6 months, and female calves get one brucellosis dose. Animals are ear-tagged and registered."
+      },
+      "ta": {
+        "title": "இலவச கோமாரி & புருசெல்லோசிஸ் தடுப்பூசி (NADCP)",
+        "text": "அரசு இலவச தேசிய தடுப்பூசி திட்டத்தின் கீழ் மாடு, எருமை, ஆடுகளுக்கு 6 மாதத்திற்கு ஒருமுறை கோமாரி தடுப்பூசி இலவசமாக போடப்படுகிறது."
+      }
+    },
+    {
+      "id": "pashu-aadhaar",
+      "link": "https://www.dahd.gov.in/schemes/programmes",
+      "en": {
+        "title": "Pashu Aadhaar ear tags",
+        "text": "Every animal gets a 12-digit ear-tag number linked to the owner's Aadhaar and mobile. Vaccination, treatment and breeding are recorded against it."
+      },
+      "ta": {
+        "title": "பசு ஆதார் (Pashu Aadhaar) காது வில்லை",
+        "text": "ஒவ்வொரு கால்நடைக்கும் உரிமையாளரின் ஆதார் மற்றும் மொபைல் எண்ணுடன் இணைக்கப்பட்ட 12 இலக்க தனித்துவ அடையாள எண் வழங்கப்படுகிறது."
+      }
+    },
+    {
+      "id": "tn-ahd",
+      "link": "https://www.tnagrisnet.tn.gov.in/",
+      "en": {
+        "title": "Tamil Nadu Agriculture & Farmers Welfare Department",
+        "text": "Official portal of the Government of Tamil Nadu (Agrisnet) providing agricultural schemes, veterinary care, seed subsidies and farmer welfare services."
+      },
+      "ta": {
+        "title": "தமிழ்நாடு வேளாண்மை & உழவர் நலத்துறை (TN Agrisnet)",
+        "text": "தமிழ்நாடு அரசின் அதிகாரப்பூர்வ உழவர் தளம் — வேளாண் திட்டங்கள், மானியங்கள், இலவச கால்நடை சிகிச்சை மற்றும் விவசாய நலச் சேவைகள்."
+      }
+    }
+  ]
+}

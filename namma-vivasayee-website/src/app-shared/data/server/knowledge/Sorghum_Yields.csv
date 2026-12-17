@@ -1,0 +1,4 @@
+crop,variety,condition,grain_yield_kg_ha,fodder_yield_kg_ha,source_url
+Sorghum,K 12,Rainfed,3123,11900,https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf
+Sorghum,CO 30,Rainfed,2400,7000,https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf
+Sorghum,CO 30,Irrigated,3360,9200,https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf

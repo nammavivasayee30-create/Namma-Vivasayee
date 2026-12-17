@@ -1,0 +1,1652 @@
+{
+ "_about": "Verified agronomy data for Uzhavar Mitra's calculators (fertilizer, irrigation, crop calendar). Every value carries its source. Shared by backend/internal/app/agronomy.go, frontend/src/assistant/agronomy.js and the Ollama RAG (uzhavar_rag.py). Not stated on a source = null; never fill it in.",
+ "checked": "2026-10-26",
+ "constants": {
+  "ha_per_acre": 0.404686,
+  "m2_per_acre": 4046.86,
+  "products": [
+   {
+    "id": "urea",
+    "name": "Urea (46% N)",
+    "n": 0.46,
+    "bag_kg": 45
+   },
+   {
+    "id": "dap",
+    "name": "DAP (18-46-0)",
+    "n": 0.18,
+    "p": 0.46,
+    "bag_kg": 50
+   },
+   {
+    "id": "ssp",
+    "name": "Single super phosphate (16% P₂O₅)",
+    "p": 0.16,
+    "bag_kg": 50
+   },
+   {
+    "id": "mop",
+    "name": "Muriate of potash (60% K₂O)",
+    "k": 0.6,
+    "bag_kg": 50
+   }
+  ],
+  "products_note": "Nutrient contents are the standard grades of these fertilizers; bag sizes are the usual Indian bags (urea 45 kg, others 50 kg). Check the bag you buy."
+ },
+ "fertilizer": [
+  {
+   "id": "rice-short-cdz",
+   "crop": "rice",
+   "label": {
+    "en": "Rice (transplanted) — short duration, Cauvery delta & Coimbatore tract, dry season",
+    "ta": "நெல் (நடவு) — குறுகிய காலம், காவிரி டெல்டா & கோவைப் பகுதி, வறண்ட பருவம்"
+   },
+   "n": 150,
+   "p": 50,
+   "k": 50,
+   "source": {
+    "title": "TNAU Agritech — Rice (transplanted) inorganic fertilizer",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereals_rice_tranpudlow_mainfield_nutrient_mgmt_inorganic.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Tillering",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Panicle initiation",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Heading",
+     "n": 0.25,
+     "k": 0.25
+    }
+   ],
+   "note": "N and K in four equal splits; the tillering and panicle-initiation doses should not be reduced. The page does not state when to apply P₂O₅. Use this blanket dose only when a soil-test or leaf-colour-chart recommendation is not available."
+  },
+  {
+   "id": "rice-short-other",
+   "crop": "rice",
+   "label": {
+    "en": "Rice (transplanted) — short duration, other tracts, dry season",
+    "ta": "நெல் (நடவு) — குறுகிய காலம், பிற பகுதிகள், வறண்ட பருவம்"
+   },
+   "n": 120,
+   "p": 40,
+   "k": 40,
+   "source": {
+    "title": "TNAU Agritech — Rice (transplanted) inorganic fertilizer",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereals_rice_tranpudlow_mainfield_nutrient_mgmt_inorganic.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Tillering",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Panicle initiation",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Heading",
+     "n": 0.25,
+     "k": 0.25
+    }
+   ],
+   "note": "N and K in four equal splits. The page does not state when to apply P₂O₅. Blanket dose only when no soil-test recommendation is available."
+  },
+  {
+   "id": "rice-medium-long",
+   "crop": "rice",
+   "label": {
+    "en": "Rice (transplanted) — medium & long duration, wet season",
+    "ta": "நெல் (நடவு) — நடுத்தர & நீண்ட காலம், ஈரப் பருவம்"
+   },
+   "n": 150,
+   "p": 50,
+   "k": 50,
+   "source": {
+    "title": "TNAU Agritech — Rice (transplanted) inorganic fertilizer",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereals_rice_tranpudlow_mainfield_nutrient_mgmt_inorganic.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Tillering",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Panicle initiation",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Heading",
+     "n": 0.25,
+     "k": 0.25
+    }
+   ],
+   "note": "N and K in four equal splits. The page does not state when to apply P₂O₅. Blanket dose only when no soil-test recommendation is available."
+  },
+  {
+   "id": "rice-hybrid",
+   "crop": "rice",
+   "label": {
+    "en": "Rice — hybrid",
+    "ta": "நெல் — ஒட்டு ரகம்"
+   },
+   "n": 175,
+   "p": 60,
+   "k": 60,
+   "source": {
+    "title": "TNAU Agritech — Rice (transplanted) inorganic fertilizer",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereals_rice_tranpudlow_mainfield_nutrient_mgmt_inorganic.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Tillering",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Panicle initiation",
+     "n": 0.25,
+     "k": 0.25
+    },
+    {
+     "when": "Heading",
+     "n": 0.25,
+     "k": 0.25
+    }
+   ],
+   "note": "Listed on the same TNAU page; N and K in four equal splits. The page does not state when to apply P₂O₅."
+  },
+  {
+   "id": "sorghum-irrigated",
+   "crop": "sorghum",
+   "label": {
+    "en": "Sorghum — irrigated (transplanted or direct-sown)",
+    "ta": "சோளம் — பாசனம் (நடவு அல்லது நேரடி விதைப்பு)"
+   },
+   "n": 90,
+   "p": 45,
+   "k": 45,
+   "source": {
+    "title": "TNAU Agritech — Sorghum main field fertilizer",
+    "url": "https://agritech.tnau.ac.in/agriculture/millets_sorghum_mainfield_preparation_fertilizer.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "At sowing / planting (0 DAS, basal)",
+     "n": 0.5,
+     "p": 1,
+     "k": 1
+    },
+    {
+     "when": "15 days after sowing",
+     "n": 0.25
+    },
+    {
+     "when": "30 days after sowing",
+     "n": 0.25
+    }
+   ],
+   "note": "Blanket dose only when soil-test values are not available. With Azospirillum, apply only 75% of the N. The page gives no dose for rainfed sorghum."
+  },
+  {
+   "id": "maize-irrigated",
+   "crop": "maize",
+   "label": {
+    "en": "Maize — irrigated (blanket)",
+    "ta": "மக்காச்சோளம் — பாசனம் (பொது அளவு)"
+   },
+   "n": 135,
+   "p": 62.5,
+   "k": 50,
+   "source": {
+    "title": "TNAU Agritech — Irrigated maize fertilizer",
+    "url": "https://agritech.tnau.ac.in/agriculture/millets_maize_irrigated_maize_fertilizer.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal, before sowing",
+     "n": 0.25,
+     "p": 1,
+     "k": 1
+    }
+   ],
+   "note": "A quarter of the N and all the P₂O₅ and K₂O before sowing; the page does not state when to give the remaining N. With Azospirillum the N drops to 100 kg/ha."
+  },
+  {
+   "id": "maize-hybrid",
+   "crop": "maize",
+   "label": {
+    "en": "Maize — hybrid",
+    "ta": "மக்காச்சோளம் — ஒட்டு ரகம்"
+   },
+   "n": 150,
+   "p": 75,
+   "k": 75,
+   "source": {
+    "title": "TNAU Agritech — Maize nutrient management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_maize.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": null,
+   "note": "The TNAU maize page lists this dose under its rainfed section; it gives no split timing."
+  },
+  {
+   "id": "sugarcane-plant",
+   "crop": "sugarcane",
+   "label": {
+    "en": "Sugarcane — plant crop for sugar mills (TNAU expert system)",
+    "ta": "கரும்பு — ஆலைக்கான நடவுப் பயிர் (TNAU நிபுணர் அமைப்பு)"
+   },
+   "n": 275,
+   "p": 62.5,
+   "k": 112.5,
+   "source": {
+    "title": "TNAU Expert System for Sugarcane — Nutrient management",
+    "url": "https://agritech.tnau.ac.in/expert_system/sugar/nutrientmanagement.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "p": 1
+    },
+    {
+     "when": "30–45 days after planting",
+     "n": 0.32727272727272727,
+     "k": 0.3333333333333333
+    },
+    {
+     "when": "75–90 days after planting",
+     "n": 0.33636363636363636,
+     "k": 0.3333333333333333
+    },
+    {
+     "when": "120–135 days after planting",
+     "n": 0.33636363636363636,
+     "k": 0.3333333333333333
+    }
+   ],
+   "note": "Another TNAU page (sugarcane nutrient management) gives a blanket 300:100:200 kg/ha — see that option. For ratoon cane add 25% extra N."
+  },
+  {
+   "id": "sugarcane-blanket",
+   "crop": "sugarcane",
+   "label": {
+    "en": "Sugarcane — blanket dose, no soil test (TNAU nutrient page)",
+    "ta": "கரும்பு — மண் பரிசோதனை இல்லாத பொது அளவு (TNAU பக்கம்)"
+   },
+   "n": 300,
+   "p": 100,
+   "k": 200,
+   "source": {
+    "title": "TNAU Agritech — Sugarcane nutrient management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_sugarcane.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal, along the furrows (as super phosphate)",
+     "p": 1
+    }
+   ],
+   "note": "The page says to apply super phosphate (625 kg/ha) basally; it does not give one split schedule for this dose. The TNAU expert system gives 275:62.5:112.5 kg/ha instead — the two TNAU pages differ."
+  },
+  {
+   "id": "sugarcane-jaggery",
+   "crop": "sugarcane",
+   "label": {
+    "en": "Sugarcane — for jaggery (plant and ratoon)",
+    "ta": "கரும்பு — வெல்லத்திற்கு (நடவு & மறுதாம்பு)"
+   },
+   "n": 225,
+   "p": 62.5,
+   "k": 112.5,
+   "source": {
+    "title": "TNAU Agritech — Sugarcane nutrient management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_sugarcane.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": null,
+   "note": "Split timing is not stated for this dose."
+  },
+  {
+   "id": "groundnut-irrigated",
+   "crop": "groundnut",
+   "label": {
+    "en": "Groundnut — irrigated",
+    "ta": "நிலக்கடலை — பாசனம்"
+   },
+   "n": 17,
+   "p": 34,
+   "k": 54,
+   "source": {
+    "title": "TNAU Agritech — Groundnut crop production",
+    "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Oilseeds/oilseeds_groundnut01.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": null,
+   "note": "The page labels the columns N, P, K without saying whether P and K are oxides; this calculator treats them as N : P₂O₅ : K₂O, as blanket recommendations usually are — confirm with your Agricultural Officer. Also apply gypsum 400 kg/ha beside the plants on day 40–45, hoe in and earth up (not on calcareous soils), and sulphur sludge 60 kg/ha.",
+   "extra": {
+    "gypsum_kg_ha": 400,
+    "gypsum_when": "40–45 days after sowing"
+   }
+  },
+  {
+   "id": "groundnut-rainfed",
+   "crop": "groundnut",
+   "label": {
+    "en": "Groundnut — rainfed",
+    "ta": "நிலக்கடலை — மானாவாரி"
+   },
+   "n": 10,
+   "p": 10,
+   "k": 45,
+   "source": {
+    "title": "TNAU Agritech — Groundnut crop production",
+    "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Oilseeds/oilseeds_groundnut01.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": null,
+   "note": "The page labels the columns N, P, K without saying whether P and K are oxides; treated as N : P₂O₅ : K₂O — confirm locally. Gypsum 400 kg/ha beside the plants on day 40–70 depending on soil moisture (not on calcareous soils).",
+   "extra": {
+    "gypsum_kg_ha": 400,
+    "gypsum_when": "40–70 days after sowing, depending on soil moisture"
+   }
+  },
+  {
+   "id": "cotton-mcu5",
+   "crop": "cotton",
+   "label": {
+    "en": "Cotton — irrigated varieties MCU 5, MCU 12, MCU 13, Suvin, SVPR 2",
+    "ta": "பருத்தி — பாசன ரகங்கள் MCU 5, MCU 12, MCU 13, சுவின், SVPR 2"
+   },
+   "n": 80,
+   "p": 40,
+   "k": 40,
+   "source": {
+    "title": "TNAU Agritech — Cotton crop production",
+    "url": "https://agritech.tnau.ac.in/CropProduction/Fibre%20crops/fibrecrops_cotton.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "n": 0.5,
+     "p": 1,
+     "k": 0.5
+    },
+    {
+     "when": "40–45 days after sowing",
+     "n": 0.5,
+     "k": 0.5
+    }
+   ],
+   "note": "Blanket dose only when no soil test is available."
+  },
+  {
+   "id": "cotton-mcu7",
+   "crop": "cotton",
+   "label": {
+    "en": "Cotton — irrigated varieties MCU 7, SVPR 3 (also rice-fallow cotton)",
+    "ta": "பருத்தி — பாசன ரகங்கள் MCU 7, SVPR 3 (நெல் தரிசுப் பருத்தியும்)"
+   },
+   "n": 60,
+   "p": 30,
+   "k": 30,
+   "source": {
+    "title": "TNAU Agritech — Cotton crop production",
+    "url": "https://agritech.tnau.ac.in/CropProduction/Fibre%20crops/fibrecrops_cotton.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal",
+     "n": 0.5,
+     "p": 1,
+     "k": 0.5
+    },
+    {
+     "when": "40–45 days after sowing",
+     "n": 0.5,
+     "k": 0.5
+    }
+   ],
+   "note": "Blanket dose only when no soil test is available. Rice-fallow cotton in the delta has its own timing on the source page."
+  },
+  {
+   "id": "cotton-hybrid",
+   "crop": "cotton",
+   "label": {
+    "en": "Cotton — hybrid TCHB 213",
+    "ta": "பருத்தி — ஒட்டு TCHB 213"
+   },
+   "n": 120,
+   "p": 60,
+   "k": 60,
+   "source": {
+    "title": "TNAU Agritech — Cotton crop production",
+    "url": "https://agritech.tnau.ac.in/CropProduction/Fibre%20crops/fibrecrops_cotton.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": null,
+   "note": "N in three doses: basal, 40–45 and 60–65 days after sowing (the page does not give the share of each). Blanket dose only when no soil test is available."
+  },
+  {
+   "id": "cotton-rainfed",
+   "crop": "cotton",
+   "label": {
+    "en": "Cotton — rainfed SVPR 2 / KC 2",
+    "ta": "பருத்தி — மானாவாரி SVPR 2 / KC 2"
+   },
+   "n": 40,
+   "p": 20,
+   "k": 40,
+   "source": {
+    "title": "TNAU Agritech — Cotton crop production",
+    "url": "https://agritech.tnau.ac.in/CropProduction/Fibre%20crops/fibrecrops_cotton.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "splits": [
+    {
+     "when": "Basal, with sowing",
+     "n": 1,
+     "p": 1,
+     "k": 1
+    }
+   ],
+   "note": "For K 11 the page gives 20 kg N only."
+  }
+ ],
+ "irrigation": [
+  {
+   "crop": "rice",
+   "label": {
+    "en": "Rice — transplanted, puddled",
+    "ta": "நெல் — நடவு, சேறு வயல்"
+   },
+   "duration_days": 110,
+   "water_mm": 1250,
+   "water_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "method": "Cyclic submergence (surface)",
+   "source": {
+    "title": "TNAU Agritech — Irrigation of transplanted puddled rice",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_rice_transplantedpuddled.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Puddling",
+     "days": "before transplanting",
+     "advice": "Keep 2.5 cm of water (at least 7 days for sunnhemp green manure, 15 days for fibrous ones)."
+    },
+    {
+     "stage": "Transplanting",
+     "days": "0–7 days after transplanting",
+     "advice": "2 cm of water."
+    },
+    {
+     "stage": "Rest of the crop",
+     "days": "from establishment",
+     "advice": "Irrigate to 5 cm depth again after the ponded water disappears: loamy soil — 1 day after in summer, 3 days after in winter; clay soil — just before or immediately after in summer, 1–2 days after in winter. Keep standing water at 5 cm or less."
+    },
+    {
+     "stage": "Stop",
+     "days": "about 15 days before harvest",
+     "advice": "Last irrigation about 15 days before harvest."
+    }
+   ],
+   "critical": "Panicle initiation, booting, heading and flowering — do not let the interval run longer than stated.",
+   "interval_days": null
+  },
+  {
+   "crop": "sugarcane",
+   "label": {
+    "en": "Sugarcane",
+    "ta": "கரும்பு"
+   },
+   "duration_days": 360,
+   "water_mm": 2200,
+   "water_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "method": "Furrow; drip suggested",
+   "source": {
+    "title": "TNAU Agritech — Sugarcane irrigation management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_sugarcane.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Germination",
+     "days": "0–35",
+     "advice": "Shallow wetting, 2–3 cm of water at short intervals (especially on sandy soil); sprinklers suit this stage."
+    },
+    {
+     "stage": "Tillering",
+     "days": "36–100",
+     "advice": "Every 8 days on sandy soil, every 10 days on clay soil."
+    },
+    {
+     "stage": "Grand growth",
+     "days": "101–270",
+     "advice": "Every 8 days on sandy soil, every 10 days on clay soil."
+    },
+    {
+     "stage": "Maturity",
+     "days": "271 to harvest",
+     "advice": "Every 10 days on sandy soil, every 14 days on clay soil."
+    }
+   ],
+   "drip": "Drip: once every three days by crop water demand; paired rows 30×30×30 / 150 cm, 12 mm laterals 240 cm apart, 8 LPH drippers 75 cm apart, laterals not longer than 30–40 m.",
+   "critical": null,
+   "interval_days": {
+    "sandy": [
+     8,
+     8,
+     10
+    ],
+    "clay": [
+     10,
+     10,
+     14
+    ]
+   }
+  },
+  {
+   "crop": "groundnut",
+   "label": {
+    "en": "Groundnut — irrigated",
+    "ta": "நிலக்கடலை — பாசனம்"
+   },
+   "duration_days": 105,
+   "water_mm": 510,
+   "water_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "method": "Surface",
+   "source": {
+    "title": "TNAU Agritech — Groundnut irrigation management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_groundnut.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Sowing",
+     "days": "0",
+     "advice": "Sowing (or pre-sowing) irrigation; life irrigation 4–5 days after sowing."
+    },
+    {
+     "stage": "Pre-flowering",
+     "days": "1–25",
+     "advice": "An irrigation about 20–25 days after sowing."
+    },
+    {
+     "stage": "Flowering",
+     "days": "26–60",
+     "advice": "Two irrigations at flowering; one or two at pegging."
+    },
+    {
+     "stage": "Pod development / maturity",
+     "days": "61–105",
+     "advice": "Two or three irrigations depending on the soil type."
+    }
+   ],
+   "critical": "Pegging, flowering and pod development.",
+   "interval_days": null,
+   "also": {
+    "text": "Another TNAU page found irrigation once in 7–9 days optimum.",
+    "source": {
+     "title": "TNAU Agritech — Irrigation technology options for non-rice crops",
+     "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_ito_nonrice.html"
+    }
+   }
+  },
+  {
+   "crop": "cotton",
+   "label": {
+    "en": "Cotton — irrigated",
+    "ta": "பருத்தி — பாசனம்"
+   },
+   "duration_days": 165,
+   "water_mm": 600,
+   "water_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "method": "Furrow (alternate or skip furrow saves water)",
+   "source": {
+    "title": "TNAU Agritech — Cotton irrigation management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_cotton.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Germination",
+     "days": "1–15",
+     "advice": "Immediately after sowing and on day 5."
+    },
+    {
+     "stage": "Vegetative",
+     "days": "16–44",
+     "advice": "Light soil: day 20–21 and day 35–36. Heavy soil: day 20–21 and day 40."
+    },
+    {
+     "stage": "Flowering (irrigate copiously)",
+     "days": "45–100",
+     "advice": "Light soil: days 48, 60, 72, 84 (96 for TCHB 213 and Suvin). Heavy soil: days 55, 70, 85, 100."
+    },
+    {
+     "stage": "Maturity (control irrigation)",
+     "days": "after 100",
+     "advice": "Light soil: days 108, 120, 130, 144. Heavy soil: days 115, 130. Stop after day 150 (after day 160 for Suvin and TCHB 213)."
+    }
+   ],
+   "critical": "Flowering phase — irrigate copiously.",
+   "interval_days": null
+  },
+  {
+   "crop": "sorghum",
+   "label": {
+    "en": "Sorghum — irrigated",
+    "ta": "சோளம் — பாசனம்"
+   },
+   "duration_days": 105,
+   "water_mm": 500,
+   "water_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "method": "Furrow",
+   "source": {
+    "title": "TNAU Agritech — Irrigation technology options for non-rice crops",
+    "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_ito_nonrice.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "First 20 days",
+     "days": "0–20",
+     "advice": "The page says furrow irrigation once in 15–16 days during the first 20 days after sowing."
+    },
+    {
+     "stage": "Rest of the crop",
+     "days": "after 20",
+     "advice": "Six irrigations at 6-day intervals."
+    }
+   ],
+   "critical": null,
+   "interval_days": null
+  },
+  {
+   "crop": "maize",
+   "label": {
+    "en": "Maize",
+    "ta": "மக்காச்சோளம்"
+   },
+   "duration_days": 100,
+   "water_mm": 500,
+   "water_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "method": "Surface",
+   "source": {
+    "title": "TNAU Agritech — Irrigation technology options for non-rice crops",
+    "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_ito_nonrice.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Whole crop",
+     "days": "0–100",
+     "advice": "Irrigate at 10-day intervals."
+    }
+   ],
+   "critical": null,
+   "interval_days": 10
+  },
+  {
+   "crop": "banana",
+   "label": {
+    "en": "Banana",
+    "ta": "வாழை"
+   },
+   "duration_days": null,
+   "water_mm": null,
+   "method": "Drip with high-density planting and fertigation preferred",
+   "source": {
+    "title": "TNAU Agritech — Irrigation technology options for non-rice crops",
+    "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_ito_nonrice.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Whole crop",
+     "days": "",
+     "advice": "Irrigate at an IW/CPE ratio of 0.75–0.9 (water given equals 75–90% of pan evaporation since the last irrigation). The page gives no fixed interval."
+    }
+   ],
+   "critical": null,
+   "interval_days": null
+  },
+  {
+   "crop": "tomato",
+   "label": {
+    "en": "Tomato",
+    "ta": "தக்காளி"
+   },
+   "duration_days": null,
+   "water_mm": null,
+   "method": "Furrow; drip with micro-sprinklers for hybrids",
+   "source": {
+    "title": "TNAU Agritech — Irrigation technology options for non-rice crops",
+    "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_ito_nonrice.html"
+   },
+   "verification": "Read on the source page on 2026-10-26.",
+   "stages": [
+    {
+     "stage": "Fruit formation and ripening",
+     "days": "",
+     "advice": "Irrigate at an IW/CPE ratio of 1.0. The page gives no fixed interval."
+    }
+   ],
+   "critical": null,
+   "interval_days": null
+  }
+ ],
+ "water_requirement": {
+  "rows": [
+   {
+    "crop": "rice",
+    "duration_days": 110,
+    "water_mm": 1250
+   },
+   {
+    "crop": "sugarcane",
+    "duration_days": 360,
+    "water_mm": 2200
+   },
+   {
+    "crop": "groundnut",
+    "duration_days": 105,
+    "water_mm": 510
+   },
+   {
+    "crop": "sorghum",
+    "duration_days": 105,
+    "water_mm": 500
+   },
+   {
+    "crop": "maize",
+    "duration_days": 100,
+    "water_mm": 500
+   },
+   {
+    "crop": "ragi",
+    "duration_days": 95,
+    "water_mm": 310
+   },
+   {
+    "crop": "cotton",
+    "duration_days": 165,
+    "water_mm": 600
+   },
+   {
+    "crop": "blackgram",
+    "duration_days": 65,
+    "water_mm": 280
+   },
+   {
+    "crop": "soybean",
+    "duration_days": 85,
+    "water_mm": 320
+   },
+   {
+    "crop": "sesame",
+    "duration_days": 85,
+    "water_mm": 150
+   },
+   {
+    "crop": "sunflower",
+    "duration_days": 110,
+    "water_mm": 450
+   }
+  ],
+  "source": {
+   "title": "TNAU Agritech — Water requirements of crops",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+  },
+  "note": "Total water requirement for surface irrigation at 5 cm depth per irrigation (TNAU table)."
+ },
+ "drip_vs_surface": {
+  "rows": [
+   {
+    "crop": "banana",
+    "drip_cm": 97,
+    "surface_cm": 176,
+    "surface_name": "surface",
+    "saving_pct": 45,
+    "yield_increase_pct": 52
+   },
+   {
+    "crop": "sugarcane",
+    "drip_cm": 94,
+    "surface_cm": 215,
+    "surface_name": "furrow",
+    "saving_pct": 56,
+    "yield_increase_pct": 33
+   },
+   {
+    "crop": "grapes",
+    "drip_cm": 27.8,
+    "surface_cm": 53.2,
+    "surface_name": "surface",
+    "saving_pct": 48,
+    "yield_increase_pct": 23
+   },
+   {
+    "crop": "cotton",
+    "drip_cm": 28,
+    "surface_cm": 83,
+    "surface_name": "furrow",
+    "saving_pct": 66.27,
+    "yield_increase_pct": 25
+   },
+   {
+    "crop": "tomato",
+    "drip_cm": 18.4,
+    "surface_cm": null,
+    "surface_name": "surface",
+    "saving_pct": 39,
+    "yield_increase_pct": 50
+   }
+  ],
+  "source": {
+   "title": "Tamil Nadu Crop Production Guide — Micro Irrigation (data pack extract)",
+   "url": "https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf"
+  },
+  "verification": "From the Namma Vivasayee data pack (transcribed from the guide); not re-checked against the PDF. Trial results reported in the guide, not a promise for every farm."
+ },
+ "crops": [
+  {
+   "id": "rice",
+   "name": {
+    "en": "Rice (paddy)",
+    "ta": "நெல்"
+   },
+   "duration_days": [
+    105,
+    160
+   ],
+   "duration_note": "Depends on the variety — see varieties.",
+   "seasons": [
+    {
+     "name": "Kuruvai",
+     "months": [
+      6,
+      7
+     ],
+     "zone": "cauvery-delta"
+    },
+    {
+     "name": "Samba",
+     "months": [
+      8
+     ],
+     "zone": "cauvery-delta"
+    },
+    {
+     "name": "Late Samba / Thaladi",
+     "months": [
+      9,
+      10
+     ],
+     "zone": "cauvery-delta"
+    },
+    {
+     "name": "Navarai",
+     "months": [
+      12,
+      1
+     ],
+     "zone": "cauvery-delta"
+    }
+   ],
+   "seasons_source": {
+    "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+    "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+   },
+   "seasons_verification": "From the Namma Vivasayee data pack (transcribed from the guide); not re-checked against the PDF. Seasons are for the Cauvery Delta zone; other districts have their own windows.",
+   "varieties": [
+    {
+     "name": "ADT 37",
+     "days": [
+      105,
+      105
+     ],
+     "yield": 6200,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    },
+    {
+     "name": "CO 51",
+     "days": [
+      105,
+      110
+     ],
+     "yield": 6641,
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+     },
+     "note": "TNAU Agritech gives 6,623 kg/ha"
+    },
+    {
+     "name": "ADT 43",
+     "days": [
+      110,
+      110
+     ],
+     "yield": 5900,
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+     },
+     "note": "Recommended for Kar, Sornavari and Kuruvai; not in cold weather (guide note). TNAU's ADT 43 page gives 5,500 kg/ha."
+    },
+    {
+     "name": "ADT 36",
+     "days": [
+      110,
+      110
+     ],
+     "yield": 5500,
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+     },
+     "note": "TNAU Agritech list gives 4,000 kg/ha"
+    },
+    {
+     "name": "CORH 3 (hybrid)",
+     "days": [
+      110,
+      115
+     ],
+     "yield": 7500,
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+     }
+    },
+    {
+     "name": "MDU 6",
+     "days": [
+      115,
+      120
+     ],
+     "yield": 6118,
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+     }
+    },
+    {
+     "name": "TPS 5",
+     "days": [
+      118,
+      118
+     ],
+     "yield": 6301,
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+     }
+    },
+    {
+     "name": "ADT 38",
+     "days": [
+      130,
+      135
+     ],
+     "yield": 6200,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    },
+    {
+     "name": "ADT (R) 46",
+     "days": [
+      135,
+      135
+     ],
+     "yield": 6656,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    },
+    {
+     "name": "CO 43",
+     "days": [
+      135,
+      140
+     ],
+     "yield": 5200,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    },
+    {
+     "name": "White Ponni",
+     "days": [
+      135,
+      140
+     ],
+     "yield": 4500,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    },
+    {
+     "name": "ADT (R) 44",
+     "days": [
+      148,
+      148
+     ],
+     "yield": 6214,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    },
+    {
+     "name": "Ponmani",
+     "days": [
+      155,
+      160
+     ],
+     "yield": 5300,
+     "source": {
+      "title": "TNAU Agritech — Promising cereal varieties",
+      "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+     }
+    }
+   ],
+   "seed_rate": null,
+   "fert": [
+    "rice-short-cdz",
+    "rice-short-other",
+    "rice-medium-long",
+    "rice-hybrid"
+   ]
+  },
+  {
+   "id": "groundnut",
+   "name": {
+    "en": "Groundnut",
+    "ta": "நிலக்கடலை"
+   },
+   "duration_days": [
+    105,
+    105
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Groundnut irrigation management",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_groundnut.html"
+   },
+   "seasons": [
+    {
+     "name": "Chithiraipattam",
+     "months": [
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Anippattam",
+     "months": [
+      6,
+      7
+     ]
+    },
+    {
+     "name": "Margazhipattam",
+     "months": [
+      12,
+      1
+     ]
+    }
+   ],
+   "seasons_source": {
+    "title": "Tamil Nadu Crop Production Guide — Groundnut (data pack extract)",
+    "url": "https://tnagriculture.in/dashboard/CPG/05_Groundnut.pdf"
+   },
+   "seasons_verification": "From the Namma Vivasayee data pack (transcribed from the guide); not re-checked against the PDF. Examples only; the exact season depends on the zone and on irrigated or rainfed growing.",
+   "seed_rate": {
+    "irrigated": 125,
+    "rainfed": 120,
+    "unit": "kg kernels/ha",
+    "note": "Increase by 15% for bold-seeded varieties. Spacing 30 × 10 cm (15 × 15 cm where bud necrosis is common).",
+    "source": {
+     "title": "TNAU Agritech — Groundnut crop production",
+     "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Oilseeds/oilseeds_groundnut01.html"
+    }
+   },
+   "fert": [
+    "groundnut-irrigated",
+    "groundnut-rainfed"
+   ]
+  },
+  {
+   "id": "sorghum",
+   "name": {
+    "en": "Sorghum (cholam)",
+    "ta": "சோளம்"
+   },
+   "duration_days": [
+    95,
+    105
+   ],
+   "duration_source": {
+    "title": "Tamil Nadu Crop Production Guide — Sorghum (data pack extract)",
+    "url": "https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf"
+   },
+   "varieties": [
+    {
+     "name": "K 12",
+     "days": [
+      95,
+      100
+     ],
+     "yield": 3123,
+     "yield_note": "rainfed grain",
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Sorghum (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf"
+     }
+    },
+    {
+     "name": "CO 30",
+     "days": [
+      95,
+      105
+     ],
+     "yield": 2400,
+     "yield_note": "rainfed grain; 3,360 kg/ha irrigated",
+     "source": {
+      "title": "Tamil Nadu Crop Production Guide — Sorghum (data pack extract)",
+      "url": "https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf"
+     }
+    }
+   ],
+   "seasons": [],
+   "seed_rate": {
+    "irrigated": 10,
+    "rainfed": 15,
+    "transplanted": 7.5,
+    "unit": "kg/ha",
+    "note": "Irrigated transplanted 7.5, irrigated direct-sown 10, rainfed direct-sown 15 kg/ha.",
+    "source": {
+     "title": "Tamil Nadu Crop Production Guide — Sorghum (data pack extract)",
+     "url": "https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf"
+    }
+   },
+   "fert": [
+    "sorghum-irrigated"
+   ]
+  },
+  {
+   "id": "maize",
+   "name": {
+    "en": "Maize",
+    "ta": "மக்காச்சோளம்"
+   },
+   "duration_days": [
+    100,
+    100
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": [
+    "maize-irrigated",
+    "maize-hybrid"
+   ]
+  },
+  {
+   "id": "cotton",
+   "name": {
+    "en": "Cotton",
+    "ta": "பருத்தி"
+   },
+   "duration_days": [
+    150,
+    165
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "duration_note": "165 days in TNAU's water-requirement table; irrigation stops after day 150 (160 for Suvin and TCHB 213).",
+   "seasons": [],
+   "seed_rate": null,
+   "fert": [
+    "cotton-mcu5",
+    "cotton-mcu7",
+    "cotton-hybrid",
+    "cotton-rainfed"
+   ]
+  },
+  {
+   "id": "sugarcane",
+   "name": {
+    "en": "Sugarcane",
+    "ta": "கரும்பு"
+   },
+   "duration_days": [
+    360,
+    360
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": [
+    "sugarcane-plant",
+    "sugarcane-blanket",
+    "sugarcane-jaggery"
+   ]
+  },
+  {
+   "id": "ragi",
+   "name": {
+    "en": "Finger millet (ragi)",
+    "ta": "கேழ்வரகு"
+   },
+   "duration_days": [
+    95,
+    95
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": []
+  },
+  {
+   "id": "blackgram",
+   "name": {
+    "en": "Black gram (urad)",
+    "ta": "உளுந்து"
+   },
+   "duration_days": [
+    65,
+    65
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": []
+  },
+  {
+   "id": "sesame",
+   "name": {
+    "en": "Sesame (gingelly)",
+    "ta": "எள்"
+   },
+   "duration_days": [
+    85,
+    85
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": []
+  },
+  {
+   "id": "sunflower",
+   "name": {
+    "en": "Sunflower",
+    "ta": "சூரியகாந்தி"
+   },
+   "duration_days": [
+    110,
+    110
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": []
+  },
+  {
+   "id": "soybean",
+   "name": {
+    "en": "Soybean",
+    "ta": "சோயாபீன்"
+   },
+   "duration_days": [
+    85,
+    85
+   ],
+   "duration_source": {
+    "title": "TNAU Agritech — Water requirements of crops",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+   },
+   "seasons": [],
+   "seed_rate": null,
+   "fert": []
+  }
+ ],
+ "zones": {
+  "rows": [
+   {
+    "id": "north-eastern",
+    "name": "North Eastern",
+    "districts": [
+     "Kanchipuram",
+     "Chengalpattu",
+     "Tiruvallur",
+     "Cuddalore",
+     "Villupuram",
+     "Kallakurichi",
+     "Vellore",
+     "Tirupathur",
+     "Ranipet",
+     "Tiruvannamalai"
+    ],
+    "crops": [
+     "groundnut",
+     "sesame",
+     "sorghum",
+     "pearl millet",
+     "rice"
+    ],
+    "rain": "About 352 mm in the south-west monsoon; growing season about 200 days"
+   },
+   {
+    "id": "north-western",
+    "name": "North Western",
+    "districts": [
+     "Dharmapuri",
+     "Salem",
+     "Namakkal"
+    ],
+    "crops": [
+     "sorghum",
+     "rice",
+     "millets",
+     "groundnut",
+     "horse gram",
+     "cotton",
+     "sugarcane",
+     "tapioca"
+    ],
+    "rain": "About 400 mm in the south-west monsoon; growing season about 180 days"
+   },
+   {
+    "id": "western",
+    "name": "Western",
+    "districts": [
+     "Erode",
+     "Coimbatore",
+     "Karur (part)",
+     "Namakkal (part)",
+     "Dindigul (part)",
+     "Theni (part)"
+    ],
+    "crops": [
+     "rice",
+     "sugarcane",
+     "banana",
+     "sorghum",
+     "groundnut",
+     "small millets",
+     "pulses",
+     "cotton",
+     "Bengal gram",
+     "sunflower"
+    ],
+    "rain": "Mean 715 mm over 45 rainy days, 49% in the north-east monsoon"
+   },
+   {
+    "id": "cauvery-delta",
+    "name": "Cauvery Delta",
+    "districts": [
+     "Tiruchi",
+     "Perambalur",
+     "Pudukottai (part)",
+     "Thanjavur",
+     "Nagapattinam",
+     "Mayiladuthurai",
+     "Tiruvarur",
+     "Cuddalore (part)"
+    ],
+    "crops": [
+     "rice",
+     "sugarcane",
+     "banana",
+     "sorghum",
+     "groundnut"
+    ],
+    "rain": "Mean 984 mm, more than half from the north-east monsoon"
+   },
+   {
+    "id": "southern",
+    "name": "Southern",
+    "districts": [
+     "Madurai",
+     "Sivagangai",
+     "Ramanathapuram",
+     "Virudhunagar",
+     "Tirunelveli",
+     "Tenkasi",
+     "Thoothukudi"
+    ],
+    "crops": [
+     "rice",
+     "cotton",
+     "millets",
+     "sugarcane",
+     "sunflower",
+     "coriander",
+     "Bengal gram",
+     "sorghum"
+    ],
+    "rain": "Mean 857 mm over 43 rainy days, about 400 mm from the north-east monsoon"
+   },
+   {
+    "id": "high-rainfall",
+    "name": "High Rainfall",
+    "districts": [],
+    "crops": [
+     "rice",
+     "tapioca",
+     "coconut",
+     "rubber",
+     "pepper",
+     "cardamom"
+    ],
+    "rain": "Mean 1,420 mm over 64 rainy days (districts not listed on the page)"
+   },
+   {
+    "id": "hilly",
+    "name": "Hilly and High Altitude",
+    "districts": [
+     "Nilgiris",
+     "Kodaikanal"
+    ],
+    "crops": [
+     "tea",
+     "coffee",
+     "vegetables",
+     "paddy",
+     "groundnut"
+    ],
+    "rain": "Annual normal 2,124 mm; above 2,000 m"
+   }
+  ],
+  "source": {
+   "title": "TNAU — Tamil Nadu Agro Climatic Zones",
+   "url": "https://tnau.ac.in/tamil-nadu-agro-climatic-zones/"
+  },
+  "aliases": {
+   "chengalpet": "Chengalpattu",
+   "kallakuruchi": "Kallakurichi",
+   "trichy": "Tiruchi",
+   "tiruchirappalli": "Tiruchi",
+   "tuticorin": "Thoothukudi",
+   "ooty": "Nilgiris",
+   "the nilgiris": "Nilgiris",
+   "kodai": "Kodaikanal",
+   "nagai": "Nagapattinam",
+   "tanjore": "Thanjavur",
+   "pudukkottai": "Pudukottai"
+  },
+  "note": "Districts marked (part) are split between zones."
+ },
+ "sources": {
+  "rice_fert": {
+   "title": "TNAU Agritech — Rice (transplanted) inorganic fertilizer",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereals_rice_tranpudlow_mainfield_nutrient_mgmt_inorganic.html"
+  },
+  "sorghum_fert": {
+   "title": "TNAU Agritech — Sorghum main field fertilizer",
+   "url": "https://agritech.tnau.ac.in/agriculture/millets_sorghum_mainfield_preparation_fertilizer.html"
+  },
+  "maize_irr_fert": {
+   "title": "TNAU Agritech — Irrigated maize fertilizer",
+   "url": "https://agritech.tnau.ac.in/agriculture/millets_maize_irrigated_maize_fertilizer.html"
+  },
+  "maize_nut": {
+   "title": "TNAU Agritech — Maize nutrient management",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_maize.html"
+  },
+  "cane_expert": {
+   "title": "TNAU Expert System for Sugarcane — Nutrient management",
+   "url": "https://agritech.tnau.ac.in/expert_system/sugar/nutrientmanagement.html"
+  },
+  "cane_nut": {
+   "title": "TNAU Agritech — Sugarcane nutrient management",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_sugarcane.html"
+  },
+  "groundnut": {
+   "title": "TNAU Agritech — Groundnut crop production",
+   "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Oilseeds/oilseeds_groundnut01.html"
+  },
+  "cotton": {
+   "title": "TNAU Agritech — Cotton crop production",
+   "url": "https://agritech.tnau.ac.in/CropProduction/Fibre%20crops/fibrecrops_cotton.html"
+  },
+  "water": {
+   "title": "TNAU Agritech — Water requirements of crops",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_waterrequirements.html"
+  },
+  "rice_irr": {
+   "title": "TNAU Agritech — Irrigation of transplanted puddled rice",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_rice_transplantedpuddled.html"
+  },
+  "cane_irr": {
+   "title": "TNAU Agritech — Sugarcane irrigation management",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_sugarcane.html"
+  },
+  "gn_irr": {
+   "title": "TNAU Agritech — Groundnut irrigation management",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_groundnut.html"
+  },
+  "cotton_irr": {
+   "title": "TNAU Agritech — Cotton irrigation management",
+   "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_cotton.html"
+  },
+  "nonrice": {
+   "title": "TNAU Agritech — Irrigation technology options for non-rice crops",
+   "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_ito_nonrice.html"
+  },
+  "micro_pack": {
+   "title": "Tamil Nadu Crop Production Guide — Micro Irrigation (data pack extract)",
+   "url": "https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf"
+  },
+  "rice_cpg": {
+   "title": "Tamil Nadu Crop Production Guide — Rice (data pack extract)",
+   "url": "https://tnagriculture.in/dashboard/CPG/01_Rice.pdf"
+  },
+  "sorghum_cpg": {
+   "title": "Tamil Nadu Crop Production Guide — Sorghum (data pack extract)",
+   "url": "https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf"
+  },
+  "gn_cpg": {
+   "title": "Tamil Nadu Crop Production Guide — Groundnut (data pack extract)",
+   "url": "https://tnagriculture.in/dashboard/CPG/05_Groundnut.pdf"
+  },
+  "rice_var": {
+   "title": "TNAU Agritech — Promising cereal varieties",
+   "url": "https://agritech.tnau.ac.in/crop_improvement/crop_imprv_prom_varieties_cereals.html"
+  },
+  "zones": {
+   "title": "TNAU — Tamil Nadu Agro Climatic Zones",
+   "url": "https://tnau.ac.in/tamil-nadu-agro-climatic-zones/"
+  }
+ }
+}

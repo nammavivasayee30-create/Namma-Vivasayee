@@ -1,0 +1,539 @@
+/* ==========================================================================
+   My Slot Bookings & Requests - Modern Mobile-First UI Styling
+   ========================================================================== */
+
+.mb-shell {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 16px 80px 16px;
+  font-family: inherit;
+}
+
+/* Header Section */
+.mb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.mb-header__title {
+  margin: 0 0 6px 0;
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #12331f;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mb-header__icon {
+  color: var(--primary-color, #009e4f);
+  display: inline-flex;
+}
+
+.mb-header__sub {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #4b6656;
+  line-height: 1.45;
+}
+
+.mb-header__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--primary-color, #009e4f);
+  color: #ffffff !important;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 22px;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 12px rgba(0, 158, 79, 0.22);
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.mb-header__cta:hover {
+  background: #008241;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 158, 79, 0.3);
+}
+
+/* Tabs Navigation */
+.mb-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mb-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.mb-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #ffffff;
+  border: 1.5px solid #dbe6df;
+  border-radius: 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #40594b;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.mb-tab:hover {
+  background: #f0f7f2;
+  border-color: #b5d6c0;
+}
+
+.mb-tab.is-active {
+  background: #143823;
+  color: #ffffff;
+  border-color: #143823;
+  box-shadow: 0 3px 10px rgba(20, 56, 35, 0.25);
+}
+
+.mb-tab__count {
+  font-size: 0.78rem;
+  padding: 2px 7px;
+  border-radius: 10px;
+  background: #eef5f1;
+  color: #2e4d3a;
+  font-weight: 700;
+}
+
+.mb-tab.is-active .mb-tab__count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+/* Search Bar */
+.mb-search {
+  position: relative;
+  margin-bottom: 22px;
+  max-width: 440px;
+}
+
+.mb-search input {
+  width: 100%;
+  height: 44px;
+  padding: 0 16px 0 42px;
+  background: #ffffff;
+  border: 1.5px solid #d4e3d9;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  color: #1e3627;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.mb-search input:focus {
+  border-color: #009e4f;
+  box-shadow: 0 0 0 3px rgba(0, 158, 79, 0.15);
+}
+
+.mb-search__icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #799484;
+  pointer-events: none;
+  display: inline-flex;
+}
+
+/* Bookings Cards List */
+.mb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mb-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1.5px solid #e1eee5;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mb-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+}
+
+/* Card Header */
+.mb-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.mb-card__id-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.mb-card__id {
+  font-family: monospace;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #008743;
+  background: #e8f6ed;
+  padding: 3px 9px;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+}
+
+.mb-card__date {
+  font-size: 0.82rem;
+  color: #6b8274;
+}
+
+.mb-card__title {
+  margin: 0 0 6px 0;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #153320;
+}
+
+.mb-card__meta-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mb-card__cat {
+  font-size: 0.84rem;
+  color: #385946;
+  font-weight: 600;
+}
+
+.mb-card__provider {
+  font-size: 0.8rem;
+  color: #007036;
+  background: #f0f9f3;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.mb-card__badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mb-mode-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 8px;
+}
+
+.mb-mode-badge--online {
+  background: #e8f0fe;
+  color: #1a73e8;
+}
+
+.mb-mode-badge--site {
+  background: #f2f5f3;
+  color: #3d5948;
+}
+
+/* Status Badges */
+.mb-status {
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mb-status--pending {
+  background: #fff8e6;
+  color: #b78103;
+  border: 1px solid #ffe699;
+}
+
+.mb-status--accepted {
+  background: #e6f7ec;
+  color: #0b8043;
+  border: 1px solid #b7e6c5;
+}
+
+.mb-status--completed {
+  background: #e8f4fd;
+  color: #1260a3;
+  border: 1px solid #badcf7;
+}
+
+.mb-status--rejected {
+  background: #fdf2f2;
+  color: #d93025;
+  border: 1px solid #f9c7c4;
+}
+
+.mb-status--cancelled {
+  background: #f4f4f4;
+  color: #666666;
+  border: 1px solid #e0e0e0;
+}
+
+/* Schedule Info Grid */
+.mb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  background: #f7faf8;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #e3eee6;
+}
+
+.mb-grid__item-label {
+  font-size: 0.74rem;
+  color: #5c7868;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.mb-grid__item-val {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1f3527;
+}
+
+/* Google Meet Highlight Banner */
+.mb-meet {
+  background: linear-gradient(135deg, #e8f5ec 0%, #d8f3e0 100%);
+  border: 1.5px solid #a8e3bc;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.mb-meet__title {
+  margin: 0 0 4px 0;
+  color: #007736;
+  font-size: 1rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mb-meet__sub {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #385945;
+}
+
+.mb-meet__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #009e4f;
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 158, 79, 0.25);
+  transition: all 0.2s ease;
+}
+
+.mb-meet__btn:hover {
+  background: #008241;
+  transform: translateY(-1px);
+}
+
+/* Callout Alerts */
+.mb-callout {
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.mb-callout--warn {
+  background: #fef9ed;
+  border-left: 4px solid #f9ab00;
+  color: #634a00;
+}
+
+.mb-callout--danger {
+  background: #fdf3f3;
+  border-left: 4px solid #ea4335;
+  color: #7d1c14;
+}
+
+.mb-callout--note {
+  background: #f4f7f5;
+  border-left: 4px solid #94ad9d;
+  color: #496353;
+  font-size: 0.84rem;
+}
+
+/* Card Actions */
+.mb-card__footer {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px dashed #e2ede5;
+  padding-top: 10px;
+}
+
+.mb-cancel-btn {
+  background: transparent;
+  border: 1.5px solid #f5c2c7;
+  color: #dc3545;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mb-cancel-btn:hover {
+  background: #fdf2f3;
+  border-color: #dc3545;
+}
+
+/* Empty State */
+.mb-empty {
+  text-align: center;
+  padding: 60px 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1.5px dashed #c8ded0;
+}
+
+.mb-empty__icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.mb-empty__title {
+  margin: 0 0 8px 0;
+  color: #173822;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.mb-empty__text {
+  margin: 0 0 20px 0;
+  color: #557563;
+  font-size: 0.94rem;
+  max-width: 440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Help Desk Footer */
+.mb-help {
+  margin-top: 40px;
+  background: #f2f9f5;
+  border: 1.5px solid #cce8d5;
+  border-radius: 16px;
+  padding: 22px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.mb-help__title {
+  margin: 0 0 4px 0;
+  color: #143320;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.mb-help__sub {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #42614e;
+}
+
+.mb-help__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.mb-help__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 18px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.mb-help__btn--primary {
+  background: #009e4f;
+  color: #ffffff !important;
+}
+
+.mb-help__btn--primary:hover {
+  background: #008241;
+}
+
+.mb-help__btn--outline {
+  background: #ffffff;
+  border: 1.5px solid #009e4f;
+  color: #009e4f !important;
+}
+
+.mb-help__btn--outline:hover {
+  background: #eaf6ee;
+}
+
+@media (max-width: 600px) {
+  .mb-shell {
+    padding: 16px 12px 70px 12px;
+  }
+  .mb-card {
+    padding: 16px;
+  }
+  .mb-header__title {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,11 @@
+crop,variety,duration_days,average_yield_kg_ha,source_url,source_note
+Rice,CO 51,105–110,6641,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Rice,MDU 6,115–120,6118,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Rice,TPS 5,118,6301,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Rice,ADT 36,110,5500,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Rice,ADT 37,105,6200,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Rice,ADT 43,110,5900,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Guide cautions ADT 43 is recommended for Kar, Sornavari and Kuruvai and should not be grown during cold weather."
+Rice,Anna (R) 4,105–110,3700,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Rice,CORH 3 (hybrid),110–115,7500,https://tnagriculture.in/dashboard/CPG/01_Rice.pdf,"Values transcribed from Tamil Nadu Crop Production Guide. Yield is a guide-reported average, not a guarantee."
+Sorghum,K 12,95–100,3123,https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf,Guide-reported rainfed grain yield; irrigated yield not stated for K 12 in this table.
+Sorghum,CO 30,95–105,2400,https://tnagriculture.in/dashboard/CPG/02_Sorghum.pdf,"Guide-reported rainfed grain yield; guide also lists irrigated grain yield 3,360 kg/ha for CO 30."

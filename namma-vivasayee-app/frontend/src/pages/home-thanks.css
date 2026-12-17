@@ -1,0 +1,138 @@
+/* Home in the Airtel Thanks app style — greeting band, account card, short widgets, round category widgets,
+   offer banners, compact cards — in Namma Vivasayee's colours. */
+.th { padding-bottom: 40px; }
+.th-hero { background: radial-gradient(120% 140% at 0% 0%, #12955a 0%, var(--brand) 45%, var(--brand-ink) 100%); color: #fff; padding: 22px 0 70px; border-radius: 0 0 28px 28px; }
+.th-hero__inner { display: flex; flex-direction: column; gap: 6px; }
+.th-hero__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.th-hero__brand { display: inline-flex; align-items: center; gap: 10px; flex: none; text-align: right; font-family: var(--font-head); font-weight: 800; font-size: clamp(15px, 2vw, 20px); color: #fff; letter-spacing: 0.01em; }
+.th-hero__guest { width: 46px; height: 46px; border-radius: 50%; background: rgba(255, 255, 255, 0.16); display: inline-flex; align-items: center; justify-content: center; font-size: 22px; }
+.th-hero__hi { display: flex; align-items: center; gap: 12px; }
+.th-hero__hi .avatar { box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5); }
+.th-hero__logo { width: 42px; height: 42px; border-radius: 12px; background: #fff; object-fit: contain; box-shadow: 0 0 0 2px var(--sun); }
+.th-hero__small { margin: 0; font-size: 13px; color: rgba(255, 255, 255, 0.82); }
+.th-hero h1 { margin: 0; color: #fff; font-size: clamp(22px, 3vw, 30px); font-weight: 700; }
+.th-hero__lead { margin: 4px 0 0; color: rgba(255, 255, 255, 0.86); font-size: 15px; }
+
+.th-body { display: flex; flex-direction: column; gap: 18px; margin-top: -54px; }
+.th-account { background: var(--paper); border-radius: 18px; padding: 16px 18px; box-shadow: 0 12px 30px rgba(12, 42, 28, 0.14); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr) auto; gap: 14px 20px; align-items: center; }
+.th-account__id { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.th-account__label { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); }
+.th-account__id strong { font-family: var(--font-head); font-size: 20px; color: var(--brand-ink); letter-spacing: 0.02em; overflow-wrap: anywhere; }
+.th-account__role { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; font-size: 13px; color: var(--brand); font-weight: 600; }
+.th-account__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.th-account__stats a { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; border-radius: 12px; background: var(--mist); color: var(--text); text-align: center; }
+.th-account__stats a:hover { background: var(--spring-50); }
+.th-account__stats b { font-family: var(--font-head); font-size: 20px; color: var(--brand-ink); line-height: 1.2; display: inline-flex; }
+.th-account__stats span { font-size: 12px; color: var(--muted); line-height: 1.3; }
+.th-account__cta { white-space: nowrap; }
+.th-account__join { display: flex; gap: 8px; flex-wrap: wrap; grid-column: span 2; justify-content: flex-end; }
+
+.th-sec { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.th-sec__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 2px; }
+.th-sec__head h2 { margin: 0; font-size: 18px; font-weight: 700; color: var(--brand-ink); }
+.th-sec__head a { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600; color: var(--brand); }
+
+.th-widgets { background: var(--paper); border-radius: 18px; padding: 16px 10px; box-shadow: var(--card-line); display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 14px 6px; }
+.th-widget { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; color: var(--text); border: 0; background: none; font: inherit; cursor: pointer; padding: 2px; border-radius: 12px; }
+.th-widget:hover .th-widget__icon { transform: translateY(-2px); }
+.th-widget__icon { width: 52px; height: 52px; border-radius: 16px; display: inline-flex; align-items: center; justify-content: center; color: #fff; transition: transform 0.15s; }
+.th-widget__icon svg { width: 26px; height: 26px; }
+.th-widget__icon--more { background: var(--mist); color: var(--brand-ink); box-shadow: inset 0 0 0 1px var(--line); }
+.th-widget__label { font-size: 12.5px; font-weight: 600; line-height: 1.25; color: var(--text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.th-cats { display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 10px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.th-cat { scroll-snap-align: start; background: var(--paper); border-radius: 16px; padding: 14px 8px 12px; box-shadow: var(--card-line); display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; color: var(--text); }
+.th-cat:hover { box-shadow: 0 8px 20px rgba(12, 42, 28, 0.12); }
+.th-cat__icon { width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(135deg, var(--spring-50), #fff8dc); box-shadow: inset 0 0 0 1px var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 26px; }
+.th-cat__label { font-size: 12.5px; font-weight: 600; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.5em; }
+.th-cat small { font-size: 11.5px; color: var(--brand); font-weight: 600; }
+
+.th-offers { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(250px, 300px); gap: 12px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x mandatory; }
+.th-offer { scroll-snap-align: start; position: relative; border-radius: 18px; padding: 16px; min-height: 140px; display: flex; flex-direction: column; gap: 4px; color: #fff; overflow: hidden; }
+.th-offer::after { content: ""; position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: rgba(255, 255, 255, 0.12); }
+.th-offer--0 { background: linear-gradient(135deg, #0a6b3d, #12955a); }
+.th-offer--1 { background: linear-gradient(135deg, #7a4b00, #c78400); }
+.th-offer--2 { background: linear-gradient(135deg, #1f4f8a, #2f72c0); }
+.th-offer--3 { background: linear-gradient(135deg, #6d2a5a, #a94487); }
+.th-offer__off { align-self: flex-start; background: var(--sun); color: var(--brand-ink); font-weight: 800; font-size: 13px; padding: 3px 10px; border-radius: 999px; }
+.th-offer strong { font-size: 16px; line-height: 1.3; margin-top: 4px; }
+.th-offer span { font-size: 13px; color: rgba(255, 255, 255, 0.86); }
+.th-offer__cat { margin-top: auto; }
+.th-offer__lock { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; }
+
+.th-two { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.th-side { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.th-posts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.th-post { background: var(--paper); border-radius: 14px; overflow: hidden; box-shadow: var(--card-line); display: flex; flex-direction: column; gap: 2px; color: var(--text); padding-bottom: 10px; }
+.th-post__media { position: relative; aspect-ratio: 4 / 5; background: #0c1a12; }
+.th-post__media img { width: 100%; height: 100%; object-fit: cover; }
+.th-post__play { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; border-radius: 50%; background: rgba(0, 0, 0, 0.55); color: #fff; display: inline-flex; align-items: center; justify-content: center; }
+.th-post strong { font-size: 13.5px; padding: 6px 10px 0; line-height: 1.3; }
+.th-post small { font-size: 12px; color: var(--muted); padding: 0 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.th-post-cta { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--paper); box-shadow: var(--card-line); font-weight: 600; color: var(--brand); }
+.th-card { background: var(--paper); border-radius: 16px; padding: 12px 14px; box-shadow: var(--card-line); font-size: 14px; }
+.th-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; padding: 10px 0 0; font-size: 13px; color: var(--muted); }
+.th-foot a { color: var(--muted); }
+.th-foot a:hover { color: var(--brand); }
+.th-foot span { display: inline-flex; align-items: center; gap: 6px; }
+.th-foot img { width: 18px; height: 18px; border-radius: 4px; }
+
+@media (max-width: 1100px) {
+  .th-widgets { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .th-two { grid-template-columns: minmax(0, 1fr); }
+  .th-account { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  .th-account__cta { grid-column: 1 / -1; justify-content: center; }
+}
+@media (max-width: 767px) {
+  .th-hero { padding: 14px 0 58px; border-radius: 0 0 20px 20px; }
+  .th-body { gap: 12px; margin-top: -46px; }
+  .th-account { grid-template-columns: minmax(0, 1fr); padding: 14px; border-radius: 16px; }
+  .th-account__join { grid-column: auto; justify-content: stretch; }
+  .th-account__join .btn { flex: 1; }
+  .th-widgets { padding: 14px 6px; gap: 10px 2px; border-radius: 16px; }
+  .th-widget__icon { width: 48px; height: 48px; border-radius: 14px; }
+  .th-widget__label { font-size: 11.5px; }
+  .th-posts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .th-post { border-radius: 12px; }
+  .th-offers { grid-auto-columns: minmax(220px, 260px); }
+  .th-offer { min-height: 120px; padding: 14px; border-radius: 14px; }
+}
+
+/* Thirukkural card at the top of home (same parts as the earlier farming-page card) */
+.th-kural { position: relative; background: linear-gradient(135deg, #fffaf0, #fff3d6); border-radius: 18px; padding: 14px 16px; box-shadow: 0 12px 30px rgba(12, 42, 28, 0.14); border-left: 5px solid var(--sun); display: flex; flex-direction: column; gap: 6px; }
+.th-kural__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.th-kural__badge { font-size: 13px; font-weight: 700; color: #7a4b00; background: rgba(199, 132, 0, 0.14); padding: 3px 10px; border-radius: 999px; }
+.th-kural__no { font-size: 12.5px; font-weight: 700; color: var(--brand); }
+.th-kural__verse { margin: 0; font-size: clamp(15px, 1.8vw, 17px); font-weight: 600; line-height: 1.7; color: var(--brand-ink); }
+.th-kural__more { align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 2px 0; font: inherit; font-size: 13.5px; font-weight: 700; color: var(--brand); cursor: pointer; }
+.th-kural__porul { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text); background: rgba(255, 255, 255, 0.7); border-radius: 10px; padding: 8px 10px; }
+.th-kural + .th-account { box-shadow: var(--card-line); }
+
+/* Tighter spacing on home */
+.th-body { gap: 14px; }
+.th-sec { gap: 8px; }
+.th-widgets { padding: 12px 8px; gap: 10px 4px; }
+
+/* Book My Slot widgets sized to their content */
+.th-cats { grid-auto-columns: max-content; gap: 8px; padding: 2px 2px 10px; }
+.th-cat { width: 100px; padding: 10px 6px 8px; gap: 4px; border-radius: 14px; }
+.th-cat__icon { width: 46px; height: 46px; font-size: 22px; }
+.th-cat__label { min-height: 0; font-size: 12px; }
+.th-cat small { font-size: 11px; }
+
+/* Horizontal rows: visible scrollbar, arrow buttons, wheel scrolling */
+.th-cats, .th-offers { scrollbar-width: thin; scrollbar-color: rgba(10, 107, 61, 0.45) transparent; scroll-snap-type: x proximity; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+.th-cats::-webkit-scrollbar, .th-offers::-webkit-scrollbar { height: 8px; }
+.th-cats::-webkit-scrollbar-thumb, .th-offers::-webkit-scrollbar-thumb { background: rgba(10, 107, 61, 0.4); border-radius: 8px; }
+.th-cats::-webkit-scrollbar-track, .th-offers::-webkit-scrollbar-track { background: transparent; }
+.hrow { position: relative; }
+.hrow__btn { position: absolute; top: calc(50% - 22px); z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--paper); color: var(--brand-ink); box-shadow: 0 4px 14px rgba(12, 42, 28, 0.22); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.hrow__btn:hover { background: var(--spring-50); }
+.hrow__btn--l { left: -6px; } .hrow__btn--r { right: -6px; }
+.hrow__btn[hidden] { display: none; }
+@media (hover: none) { .hrow__btn { display: none; } }
+@media (max-width: 767px) {
+  .th-hero__brand span { font-size: 14px; max-width: 9ch; line-height: 1.15; }
+  .th-hero__logo { width: 36px; height: 36px; }
+  .th-hero h1 { font-size: 20px; }
+}

@@ -1,0 +1,397 @@
+{
+  "checked": "2026-10-13",
+  "millets": {
+    "en": {
+      "title": "Millets",
+      "lead": "Hardy grains that grow with little water and give more fibre, iron and calcium than polished rice. Seasons and yields are for Tamil Nadu (TNAU)."
+    },
+    "facts": [
+      {
+        "en": "Millets grow on dry land with few inputs and stand up to climate shocks better than other cereals.",
+        "source": "https://www.fao.org/millets-2023/about/en"
+      },
+      {
+        "en": "They are gluten-free, have a low glycaemic index and are good sources of minerals, dietary fibre and protein.",
+        "source": "https://www.fao.org/millets-2023/about/en"
+      },
+      {
+        "en": "The United Nations declared 2023 the International Year of Millets on India's proposal. India calls millets \"Shree Anna\" and is the world's largest producer.",
+        "source": "https://www.investindia.gov.in/team-india-blogs/budget-2023-india-become-global-hub-millets-shree-anna"
+      },
+      {
+        "en": "Finger millet (ragi) is the richest in calcium: 364 mg in 100 g.",
+        "source": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447"
+      }
+    ],
+    "items": [
+      {
+        "id": "ragi",
+        "en": {
+          "name": "Finger millet (Ragi)",
+          "season": "Irrigated: Margazhi (Dec–Jan), Chithirai (Apr–May), summer (Jan–Feb). Rainfed: Adi (Jun–Jul), Purattasi (Sep–Oct)",
+          "duration": "95–120 days (CO 9: 100–105)",
+          "yield": "CO 9: 4,500 kg/ha irrigated, 3,100 kg/ha rainfed",
+          "soil": "Rainfed crop needs about 450–500 mm of well-spread rain; the TRY 1 variety suits sodic or saline soil"
+        },
+        "nutrients": {
+          "protein": 7.16,
+          "fibre": 11.2,
+          "iron": 4.6,
+          "calcium": 364,
+          "energy": 320
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/millets_ragi.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "கேழ்வரகு / ராகி (Finger millet)",
+          "season": "பாசனம்: மார்கழி (டிச–ஜன), சித்திரை (ஏப்–மே), கோடை (ஜன–பிப்). மானாவாரி: ஆடிப்பட்டம் (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்)",
+          "duration": "95–120 நாட்கள் (CO 9: 100–105 நாட்கள்)",
+          "yield": "CO 9: பாசனத்தில் ஹெக்டேருக்கு 4,500 கிலோ, மானாவாரியில் 3,100 கிலோ",
+          "soil": "மானாவாரிப் பயிருக்கு 450–500 மி.மீ மழை தேவை; TRY 1 ரகம் உவர்/கார நிலங்களுக்கும் ஏற்றது"
+        }
+      },
+      {
+        "id": "cumbu",
+        "en": {
+          "name": "Pearl millet (Cumbu)",
+          "season": "Irrigated: Chithirai (Mar–Apr), Masi (Jan–Feb). Rainfed: Adi (Jun–Jul), Purattasi (Sep–Oct)",
+          "duration": "75–100 days",
+          "yield": "CO 9 hybrid: 3,728 kg/ha irrigated, 2,707 kg/ha rainfed",
+          "soil": "About 8 irrigations on light soils and 7 on heavy soils"
+        },
+        "nutrients": {
+          "protein": 10.96,
+          "fibre": 11.5,
+          "iron": 6.4,
+          "calcium": 27.4,
+          "energy": 347
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/millets_cumbu.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "கம்பு (Pearl millet)",
+          "season": "பாசனம்: சித்திரை (மார்–ஏப்), மாசி (ஜன–பிப்). மானாவாரி: ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்)",
+          "duration": "75–100 நாட்கள் (CO 9: 85–90 நாட்கள்)",
+          "yield": "CO 9 ஒட்டு: பாசனத்தில் ஹெக்டேருக்கு 3,728 கிலோ, மானாவாரியில் 2,707 கிலோ",
+          "soil": "வடிகால் வசதியுள்ள செம்மண் அல்லது மணற்பாங்கான நிலங்கள் மிகவும் ஏற்றவை"
+        }
+      },
+      {
+        "id": "sorghum",
+        "en": {
+          "name": "Sorghum",
+          "season": "Irrigated: Thai (Jan–Feb), Chithirai (Apr–May). Rainfed: Adi (Jun–Jul), Purattasi (Sep–Oct)",
+          "duration": "90–150 days (most varieties 95–110)",
+          "yield": "CO 30: 3,360 kg/ha irrigated, 2,400 kg/ha rainfed",
+          "soil": "Grown on red soils and black cotton soils"
+        },
+        "nutrients": {
+          "protein": 9.97,
+          "fibre": 10.2,
+          "iron": 3.9,
+          "calcium": 27.6,
+          "energy": 334
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/millets_sorghum.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "சோளம் (Sorghum)",
+          "season": "பாசனம்: ஜனவரி–பிப்ரவரி, ஏப்ரல்–மே. மானாவாரி: ஆடிப்பட்டம் (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்)",
+          "duration": "90–110 நாட்கள் (CO 30: 105 நாட்கள்)",
+          "yield": "CO 30: ஹெக்டேருக்கு 3,360 கிலோ தானியம் மற்றும் 9 டன் உலர் தட்டை",
+          "soil": "கரிசல் மற்றும் செம்மண் நிலங்கள் ஏற்றவை; வறட்சியைத் தாங்கி வளரக்கூடியது"
+        }
+      },
+      {
+        "id": "tenai",
+        "en": {
+          "name": "Foxtail millet (Tenai)",
+          "season": "Rainfed: Jun–Jul and Sep–Oct. Irrigated: Feb–Mar and Sep–Oct",
+          "duration": "80–90 days",
+          "yield": "CO (Te) 7: 1,855 kg/ha",
+          "soil": ""
+        },
+        "nutrients": {
+          "protein": 12.3,
+          "fibre": 10.7,
+          "iron": 2.8,
+          "calcium": 31,
+          "energy": 331
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/minormillets_tenai.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "தினை (Foxtail millet)",
+          "season": "மானாவாரி: ஆடி (ஜூன்–ஜூலை), புரட்டாசி (செப்–அக்). பாசனம்: கோடை (ஜனவரி–பிப்ரவரி)",
+          "duration": "80–90 நாட்கள் (CO 7: 85–90 நாட்கள்)",
+          "yield": "CO 7: ஹெக்டேருக்கு 1,850 கிலோ (மானாவாரி), 2,400 கிலோ (பாசனம்)",
+          "soil": "குறைந்த மழையளவு கொண்ட செம்மண் மற்றும் சரளை நிலங்களில் நன்கு வளரும்"
+        }
+      },
+      {
+        "id": "samai",
+        "en": {
+          "name": "Little millet (Samai)",
+          "season": "Jun–Jul (hill slopes of Coimbatore and Erode), Jul–Aug (Dharmapuri), Sep–Oct",
+          "duration": "75–110 days",
+          "yield": "CO (Samai) 4: 1,567 kg/ha rainfed",
+          "soil": "Rainfed crop"
+        },
+        "nutrients": {
+          "protein": 10.13,
+          "fibre": 7.7,
+          "iron": 1.3,
+          "calcium": 16.1,
+          "energy": 346
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/minormillets_samai.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "சாமை (Little millet)",
+          "season": "ஆடிப்பட்டம் (ஜூன்–ஜூலை), புரட்டாசிப் பட்டம் (செப்டம்பர்–அக்டோபர்)",
+          "duration": "75–85 நாட்கள் (CO 4: 75–80 நாட்கள்)",
+          "yield": "CO 4: ஹெக்டேருக்கு 1,570 கிலோ தானியம்",
+          "soil": "வளம் குறைந்த மலைப்பகுதிகள், மேட்டு நிலங்கள் மற்றும் வறண்ட நிலங்களுக்கு ஏற்றது"
+        }
+      },
+      {
+        "id": "varagu",
+        "en": {
+          "name": "Kodo millet (Varagu)",
+          "season": "Rainfed: Jun–Jul or Jul–Aug",
+          "duration": "About 120 days (CO 3)",
+          "yield": "1,500–1,800 kg/ha rainfed",
+          "soil": "Rainfed crop"
+        },
+        "nutrients": {
+          "protein": 8.92,
+          "fibre": 6.4,
+          "iron": 2.3,
+          "calcium": 15.3,
+          "energy": 331
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/minormillets_varagu.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "வரகு (Kodo millet)",
+          "season": "ஆடிப்பட்டம் (ஜூன்–ஜூலை), புரட்டாசி (செப்டம்பர்–அக்டோபர்)",
+          "duration": "100–115 நாட்கள் (CO 3: 110 நாட்கள்)",
+          "yield": "CO 3: ஹெக்டேருக்கு 1,800–2,200 கிலோ தானியம்",
+          "soil": "வறட்சியை மிகச் சிறப்பாகத் தாங்கும்; கரிசல் மற்றும் செம்மண் நிலங்களுக்கு உகந்தது"
+        }
+      },
+      {
+        "id": "kudiraivali",
+        "en": {
+          "name": "Barnyard millet (Kudiraivali)",
+          "season": "Rainfed: Sep–Oct. Irrigated: Feb–Mar",
+          "duration": "75–95 days",
+          "yield": "CO (KV) 2: 2,650 kg/ha",
+          "soil": "Sandy loam to loam; drought tolerant and copes with partly waterlogged land"
+        },
+        "nutrients": {
+          "protein": 6.2,
+          "fibre": 12.6,
+          "iron": 5,
+          "calcium": 20,
+          "energy": 307
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/millets_kudiraivali.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "குதிரைவாலி (Barnyard millet)",
+          "season": "புரட்டாசி–ஐப்பசி (செப்–நவம்பர்), சித்திரைப்பட்டம் (ஏப்ரல்–மே)",
+          "duration": "90–100 நாட்கள் (CO 2: 95 நாட்கள்)",
+          "yield": "CO 2: ஹெக்டேருக்கு 2,200–2,600 கிலோ தானியம்",
+          "soil": "ஈரப்பதத்தை நன்கு தாங்கும்; உவர் மற்றும் சதுப்பு நிலங்களிலும் விளையக்கூடியது"
+        }
+      },
+      {
+        "id": "panivaragu",
+        "en": {
+          "name": "Proso millet (Panivaragu)",
+          "season": "Rainfed: Sep–Oct. Irrigated: Feb–Mar",
+          "duration": "70–75 days",
+          "yield": "K 2: 3,184 kg/ha rainfed",
+          "soil": "Loam or sandy loam (not coarse sand); a summer crop needs 2–4 irrigations"
+        },
+        "nutrients": {
+          "protein": 11.5,
+          "fibre": 9.6,
+          "iron": 2,
+          "calcium": 30,
+          "energy": 341
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/minormillets_panivaragu.html",
+        "nutrientSource": "https://epubs.icar.org.in/index.php/IndFarm/article/download/132588/49113/348447",
+        "ta": {
+          "name": "பனிவரகு (Proso millet)",
+          "season": "மாசிப்பட்டம் (ஜனவரி–பிப்ரவரி), ஆடிப்பட்டம் (ஜூன்–ஜூலை)",
+          "duration": "65–75 நாட்கள் (மிகக் குறுகிய கால தானியம்)",
+          "yield": "CO 5: ஹெக்டேருக்கு 1,700–2,100 கிலோ தானியம்",
+          "soil": "குறைந்த தண்ணீர் வசதியுள்ள அனைத்து வகையான மண் வகைகளுக்கும் ஏற்றது"
+        }
+      }
+    ],
+    "note": {
+      "en": "Nutrient values are per 100 g of grain from ICAR-IIMR (2023), which uses the National Institute of Nutrition food tables; barnyard millet fibre is from a separate study. Yields are TNAU figures for the named varieties."
+    },
+    "ta": {
+      "title": "சிறு தானியங்கள்",
+      "lead": "குறைந்த தண்ணீரில் விளையும் ஊட்டச்சத்து மிக்க தானியங்கள். தீட்டப்பட்ட அரிசியை விட அதிக நார்ச்சத்தும், இரும்புச்சத்தும், கால்சியமும் கொண்டவை. பருவங்களும் விளைச்சலும் தமிழ்நாட்டிற்கானவை (TNAU)."
+    }
+  },
+  "nuts": {
+    "en": {
+      "title": "Nuts & oilseeds",
+      "lead": "Groundnut, gingelly and cashew are grown across Tamil Nadu. A small daily handful adds protein and good fats."
+    },
+    "facts": [
+      {
+        "en": "The National Institute of Nutrition's \"My Plate\" (2024) advises about 35 g of nuts and seeds a day in a 2,000 kcal diet.",
+        "source": "https://www.nin.res.in/brief/Policy%20Brief%20My%20Plate%20J18%2024.pdf"
+      },
+      {
+        "en": "Gingelly (sesame) seed is very rich in calcium: 1,450 mg in 100 g.",
+        "source": "https://agritech.tnau.ac.in/postharvest/pht_oilseeds_nutritive%20value%20of%20oilseeds.html"
+      }
+    ],
+    "items": [
+      {
+        "id": "groundnut",
+        "en": {
+          "name": "Groundnut",
+          "grow": "Irrigated groundnut is sown in nine seasons, from Chithirai (Apr–May) to Thai (Jan–Feb); for example Aani (Jun–Jul) in Coimbatore, Erode, Salem and Trichy, and Margazhi (Dec–Jan) in the delta districts. Varieties take 90–130 days (VRI 3: 90 days); pod yields are about 1,100–2,720 kg/ha."
+        },
+        "nutrients": {
+          "energy": 567,
+          "protein": 25,
+          "fat": 40,
+          "fibre": 3
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/oilseeds_groundnut.html",
+        "nutrientSource": "https://agritech.tnau.ac.in/postharvest/pht_oilseeds_nutritive%20value%20of%20oilseeds.html",
+        "ta": {
+          "name": "நிலக்கடலை / வேர்க்கடலை (Groundnut)",
+          "season": "சித்திரைப்பட்டம் (ஏப்–மே), ஆடிப்பட்டம் (ஜூன்–ஜூலை), கார்த்திகைப் பட்டம் (நவ–டிச)",
+          "duration": "105–115 நாட்கள் (TMV 7, VRI 8, கதிரி லெபாக்ஷி)",
+          "yield": "ஹெக்டேருக்கு 2,500–3,200 கிலோ காய்கள் (பாசனம்)",
+          "soil": "நல்ல வடிகால் வசதியுள்ள மணற்பாங்கான செம்பொறை மண்"
+        }
+      },
+      {
+        "id": "sesame",
+        "en": {
+          "name": "Gingelly (sesame)",
+          "grow": "Sown in eight seasons; for example Masi (Feb–Mar) in Coimbatore, Erode, Thanjavur and Tirunelveli, and Thai (Jan–Feb) in the delta districts. Varieties take 75–90 days; TMV 7 takes 80–85 days and yields 850 kg/ha rainfed or 920 kg/ha irrigated."
+        },
+        "nutrients": {
+          "energy": 563,
+          "protein": 18,
+          "fat": 43,
+          "fibre": 3
+        },
+        "source": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_gingelly.html",
+        "nutrientSource": "https://agritech.tnau.ac.in/postharvest/pht_oilseeds_nutritive%20value%20of%20oilseeds.html",
+        "ta": {
+          "name": "எள் (Gingelly / Sesame)",
+          "season": "மாசிப்பட்டம் (பிப்ரவரி–மார்ச்), சித்திரை (ஏப்ரல்–மே), ஆடிப்பட்டம் (ஜூலை–ஆகஸ்ட்)",
+          "duration": "80–85 நாட்கள் (TMV 7, VRI 3, SVPR 1)",
+          "yield": "ஹெக்டேருக்கு 800–1,100 கிலோ விதை (பாசனம்)",
+          "soil": "செம்மண், இருமண்பாடு நிலங்கள் மற்றும் டெல்டா நெல் தரிசு நிலங்கள்"
+        }
+      },
+      {
+        "id": "cashew",
+        "en": {
+          "name": "Cashew",
+          "grow": "Grown mainly in Cuddalore and Tirunelveli districts (main markets: Panruti, Vridhachalam, Jayankondam). Red sandy loam is best; plant between June and December. Trees start bearing in the 3rd year and give 3–4 kg of nuts a year; the harvest peaks in March–May. Varieties: VRI 1 to VRI 4 and VRI (CW) H1."
+        },
+        "nutrients": null,
+        "source": "https://agritech.tnau.ac.in/horticulture/horti_plantation%20crops_cashewnut.html",
+        "ta": {
+          "name": "முந்திரி (Cashew nut)",
+          "season": "ஜூன்–டிசம்பர் (நடவு காலம்); பிப்ரவரி–மே (அறுவடை காலம்)",
+          "duration": "பல்லாண்டு பயிர் (3-ம் ஆண்டிலிருந்து மகசூல் தொடங்கும்)",
+          "yield": "VRI 3: மரத்திற்கு 10–12 கிலோ முந்திரி கொட்டை",
+          "soil": "பண்ருட்டி மற்றும் கடலூர் செம்மண் நிலங்கள் மிகவும் ஏற்றவை"
+        }
+      }
+    ],
+    "note": {
+      "en": "Values are per 100 g from TNAU. No verified figures were available for cashew, almond, walnut or coconut, so none are shown."
+    },
+    "ta": {
+      "title": "கொட்டைகள் & எண்ணெய் வித்துக்கள்",
+      "lead": "இதயத்திற்கு நலம் பயக்கும் ஆரோக்கியமான நல்ல கொழுப்பு, புரதம் மற்றும் வைட்டமின் E நிறைந்த இயற்கை உணவுகள்."
+    }
+  },
+  "sprouts": {
+    "en": {
+      "title": "Sprouts",
+      "lead": "Sprouted grains and grams are easy to digest. Grow them clean and cook them well."
+    },
+    "facts": [
+      {
+        "en": "Sprouted grains are easily digestible and provide good nutrition.",
+        "source": "https://www.nin.res.in/downloads/DietaryGuidelinesforNINwebsite.pdf"
+      },
+      {
+        "en": "To absorb more iron, the National Institute of Nutrition advises eating fermented and sprouted grams with foods rich in vitamin C.",
+        "source": "https://www.nin.res.in/downloads/DietaryGuidelinesforNINwebsite.pdf"
+      },
+      {
+        "en": "Germinating pulses for 3–5 days produced vitamin C in one study, but cooking destroyed much of it. Cook sprouts anyway — safety comes first.",
+        "source": "https://www.nature.com/articles/1600524"
+      }
+    ],
+    "steps": [
+      {
+        "en": "Pick clean, whole grains or grams and wash them well in clean water.",
+        "source": ""
+      },
+      {
+        "en": "Soak them in clean water. For ragi, about 6–8 hours or overnight.",
+        "source": "https://www.onmanorama.com/food/features/2024/06/06/how-to-make-sprouted-ragi-at-home.amp.html"
+      },
+      {
+        "en": "Drain, tie them loosely in a clean damp cloth and keep them in a dark place until short sprouts appear — about 12–24 hours for ragi; the NIN example for wheat is 24–48 hours.",
+        "source": "https://www.nin.res.in/downloads/DietaryGuidelinesforNINwebsite.pdf"
+      },
+      {
+        "en": "Rinse, then cook them thoroughly before eating.",
+        "source": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+      }
+    ],
+    "safety": {
+      "en": "Sprouts grow in warm, humid conditions that also suit harmful bacteria such as Salmonella, Listeria and E. coli. Children, older adults, pregnant women and people with weak immunity should not eat raw or lightly cooked sprouts of any kind. Cooking them thoroughly kills these bacteria.",
+      "source": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+    },
+    "ta": {
+      "title": "முளைகட்டிய பயிர்கள்",
+      "lead": "பயிர்களை முளைகட்டுவதன் மூலம் வைட்டமின் சி, என்சைம்கள் மற்றும் செரிமானத் திறன் 3 முதல் 5 மடங்கு அதிகரிக்கிறது."
+    }
+  },
+  "labels": {
+    "en": {
+      "season": "Season in Tamil Nadu",
+      "duration": "Crop duration",
+      "yield": "Yield",
+      "soil": "Soil and water",
+      "protein": "Protein",
+      "fibre": "Fibre",
+      "iron": "Iron",
+      "calcium": "Calcium",
+      "energy": "Energy",
+      "fat": "Fat",
+      "per100": "per 100 g",
+      "grow": "Growing in Tamil Nadu",
+      "source": "Source",
+      "nutrientSourceLabel": "Nutrient source",
+      "howTo": "How to sprout at home",
+      "safetyTitle": "Food safety",
+      "didYouKnow": "Good to know",
+      "checked": "Checked on"
+    }
+  }
+}

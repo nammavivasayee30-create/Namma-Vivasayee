@@ -1,0 +1,9 @@
+file,source_label,title_columns,verification
+Crop_Guide_Extracts.csv,Tamil Nadu Crop Production Guide (data pack extract),crop|topic,"Transcribed in the Namma Vivasayee data pack from the official Tamil Nadu Crop Production Guide. The guide PDFs on tnagriculture.in could not be opened from the build workspace on 2026-10-26, so these values were not re-checked against the PDF."
+Variety_Stats.csv,Tamil Nadu Crop Production Guide (data pack extract),crop|variety,"Transcribed in the data pack from the Tamil Nadu Crop Production Guide; not re-checked against the PDF. Some varieties were cross-checked against TNAU Agritech pages on 2026-10-26 and differ — see the cross-check entries."
+Sorghum_Yields.csv,Tamil Nadu Crop Production Guide (data pack extract),crop|variety|condition,"Transcribed in the data pack from the Tamil Nadu Crop Production Guide (Sorghum); not re-checked against the PDF."
+Irrigation_Comparisons.csv,Tamil Nadu Crop Production Guide — Micro Irrigation (data pack extract),crop|method,"Transcribed in the data pack from the Micro Irrigation guide; not re-checked against the PDF. Results from trials reported in the guide, not a promise for every farm."
+Irrigation_Notes.csv,Tamil Nadu Crop Production Guide — Micro Irrigation (data pack extract),topic,"Transcribed in the data pack from the Micro Irrigation guide; not re-checked against the PDF."
+Machinery_Extracts.csv,Tamil Nadu Crop Production Guide — Farm Implements (data pack extract),implement,"Transcribed in the data pack; costs are the guide's approximate figures and may be outdated — not current market prices."
+Dataset_Sources.csv,Official data sources register (data pack),category|source,"Catalogue of official sources listed in the data pack. Live data (prices, weather, schemes) must be fetched from the source."
+Verified_Web_Facts.csv,Read on the official websites,topic|title,"Read on the named official page on the date shown in the entry."

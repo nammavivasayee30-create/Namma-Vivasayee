@@ -1,0 +1,1135 @@
+{
+ "note": "Book My Slot services: each category's products grouped by what they are. Seed data for bms_services (migration 015) and the preview; administrators edit it in Admin ▸ Book My Slot catalogue.",
+ "services": [
+  {
+   "id": "tractors",
+   "categoryId": "equipment-rental",
+   "sort": 0,
+   "art": "tractor",
+   "en": {
+    "title": "Tractors",
+    "description": "Tractors from 24 HP to 75 HP for ploughing, haulage and inter-cultivation."
+   },
+   "ta": {
+    "title": "டிராக்டர்கள்"
+   },
+   "productIds": [
+    "tractor-24hp-compact",
+    "tractor-50hp",
+    "tractor-75hp-heavy"
+   ]
+  },
+  {
+   "id": "tillage-implements",
+   "categoryId": "equipment-rental",
+   "sort": 1,
+   "art": "tiller",
+   "en": {
+    "title": "Rotavators, ploughs & harrows",
+    "description": "Tractor implements for primary and secondary tillage."
+   },
+   "ta": {
+    "title": "ரோட்டவேட்டர், கலப்பை & பரம்பு"
+   },
+   "productIds": [
+    "rotavator-7ft",
+    "mb-plough-hydraulic",
+    "disc-harrow-heavy",
+    "cultivator-9tyne",
+    "spring-cultivator-11tyne"
+   ]
+  },
+  {
+   "id": "power-tillers-weeders",
+   "categoryId": "equipment-rental",
+   "sort": 2,
+   "art": "tiller",
+   "en": {
+    "title": "Power tillers & weeders",
+    "description": "Walk-behind tillers, weeders and brush cutters for small plots."
+   },
+   "ta": {
+    "title": "பவர் டில்லர் & களை எடுக்கும் கருவிகள்"
+   },
+   "productIds": [
+    "power-tiller-14hp",
+    "mini-power-weeder-7hp",
+    "brush-cutter-4stroke"
+   ]
+  },
+  {
+   "id": "harvesters",
+   "categoryId": "equipment-rental",
+   "sort": 3,
+   "art": "harvester",
+   "en": {
+    "title": "Harvesters",
+    "description": "Combine harvesters for paddy and multi-crop harvesting."
+   },
+   "ta": {
+    "title": "அறுவடை இயந்திரங்கள்"
+   },
+   "productIds": [
+    "paddy-harvester",
+    "multicrop-harvester-wheel"
+   ]
+  },
+  {
+   "id": "transplanters-seed-drills",
+   "categoryId": "equipment-rental",
+   "sort": 4,
+   "art": "seedling",
+   "en": {
+    "title": "Transplanters & seed drills",
+    "description": "Paddy transplanters and seed-cum-fertilizer drills."
+   },
+   "ta": {
+    "title": "நடவு இயந்திரம் & விதை விதைப்பான்"
+   },
+   "productIds": [
+    "paddy-transplanter",
+    "paddy-transplanter-4row",
+    "seed-drill-planter"
+   ]
+  },
+  {
+   "id": "sprayers",
+   "categoryId": "equipment-rental",
+   "sort": 5,
+   "art": "sprayer",
+   "en": {
+    "title": "Sprayers",
+    "description": "Battery, engine and tractor-mounted sprayers."
+   },
+   "ta": {
+    "title": "தெளிப்பான்கள்"
+   },
+   "productIds": [
+    "battery-sprayer-16l",
+    "power-sprayer-knapsack",
+    "boom-sprayer-tractor"
+   ]
+  },
+  {
+   "id": "levelling-haulage",
+   "categoryId": "equipment-rental",
+   "sort": 6,
+   "art": "truck",
+   "en": {
+    "title": "Land levelling & trailers",
+    "description": "Laser land levelling and hydraulic tipping trailers."
+   },
+   "ta": {
+    "title": "நிலம் சமன் செய்தல் & டிரெய்லர்"
+   },
+   "productIds": [
+    "laser-leveller",
+    "tractor-trailer-tipping"
+   ]
+  },
+  {
+   "id": "solar-pumps",
+   "categoryId": "equipment-rental",
+   "sort": 7,
+   "art": "pump",
+   "en": {
+    "title": "Solar pumps",
+    "description": "Solar submersible pump systems for irrigation."
+   },
+   "ta": {
+    "title": "சோலார் பம்புகள்"
+   },
+   "productIds": [
+    "solar-pump-5hp"
+   ]
+  },
+  {
+   "id": "paddy-seeds",
+   "categoryId": "seed-shops",
+   "sort": 0,
+   "art": "seed",
+   "en": {
+    "title": "Paddy seeds",
+    "description": "Certified paddy seed varieties."
+   },
+   "ta": {
+    "title": "நெல் விதைகள்"
+   },
+   "productIds": [
+    "paddy-seeds-tnau",
+    "paddy-seeds-bpt5204",
+    "paddy-seeds-cr1009"
+   ]
+  },
+  {
+   "id": "heritage-rice",
+   "categoryId": "seed-shops",
+   "sort": 1,
+   "art": "seed",
+   "en": {
+    "title": "Traditional rice seeds",
+    "description": "Heritage rice varieties of Tamil Nadu."
+   },
+   "ta": {
+    "title": "பாரம்பரிய நெல் விதைகள்"
+   },
+   "productIds": [
+    "heritage-rice-seeds",
+    "heritage-rice-mappillai",
+    "heritage-rice-kavuni",
+    "heritage-rice-poongar"
+   ]
+  },
+  {
+   "id": "millet-seeds",
+   "categoryId": "seed-shops",
+   "sort": 2,
+   "art": "seed",
+   "en": {
+    "title": "Millet seeds",
+    "description": "Certified samai, varagu and thinai seeds."
+   },
+   "ta": {
+    "title": "சிறுதானிய விதைகள்"
+   },
+   "productIds": [
+    "millet-samai-seeds",
+    "millet-varagu-seeds",
+    "millet-thinai-seeds"
+   ]
+  },
+  {
+   "id": "pulse-seeds",
+   "categoryId": "seed-shops",
+   "sort": 3,
+   "art": "seed",
+   "en": {
+    "title": "Pulse seeds",
+    "description": "Certified black gram, green gram and red gram seeds."
+   },
+   "ta": {
+    "title": "பயறு வகை விதைகள்"
+   },
+   "productIds": [
+    "certified-pulse-seeds",
+    "pulse-blackgram-vbn8",
+    "pulse-greengram-co8",
+    "pulse-redgram-brg4"
+   ]
+  },
+  {
+   "id": "vegetable-seeds",
+   "categoryId": "seed-shops",
+   "sort": 4,
+   "art": "seed",
+   "en": {
+    "title": "Vegetable seeds",
+    "description": "Hybrid vegetable and kitchen-garden seed kits."
+   },
+   "ta": {
+    "title": "காய்கறி விதைகள்"
+   },
+   "productIds": [
+    "hybrid-vegetable-seeds",
+    "veg-seed-kit-hybrid"
+   ]
+  },
+  {
+   "id": "maize-cotton-seeds",
+   "categoryId": "seed-shops",
+   "sort": 5,
+   "art": "seed",
+   "en": {
+    "title": "Maize & cotton seeds",
+    "description": "Hybrid maize and Bt cotton seeds."
+   },
+   "ta": {
+    "title": "மக்காச்சோளம் & பருத்தி விதைகள்"
+   },
+   "productIds": [
+    "hybrid-maize-seeds",
+    "cotton-seeds-bt-hybrid"
+   ]
+  },
+  {
+   "id": "fodder-slips",
+   "categoryId": "seed-shops",
+   "sort": 6,
+   "art": "leaf",
+   "en": {
+    "title": "Fodder slips",
+    "description": "Super Napier fodder stems and slips."
+   },
+   "ta": {
+    "title": "தீவனப் புல் கரணைகள்"
+   },
+   "productIds": [
+    "super-napier-slips",
+    "fodder-napier-slips"
+   ]
+  },
+  {
+   "id": "soil-fertility-tests",
+   "categoryId": "soil-testing",
+   "sort": 0,
+   "art": "lab",
+   "en": {
+    "title": "Soil fertility tests",
+    "description": "NPK, pH, EC and micronutrient soil tests."
+   },
+   "ta": {
+    "title": "மண் வள பரிசோதனை"
+   },
+   "productIds": [
+    "basic-soil-test",
+    "soil-health-card-12",
+    "micronutrient-deficiency-pack"
+   ]
+  },
+  {
+   "id": "soil-biology-tests",
+   "categoryId": "soil-testing",
+   "sort": 1,
+   "art": "lab",
+   "en": {
+    "title": "Soil biology & pathogen tests",
+    "description": "Organic carbon, microbial activity, nematode and fungal screening."
+   },
+   "ta": {
+    "title": "மண் உயிரியல் & நோய்க்கிருமி பரிசோதனை"
+   },
+   "productIds": [
+    "organic-carbon-biomass-test",
+    "nematode-fungus-test"
+   ]
+  },
+  {
+   "id": "residue-tests",
+   "categoryId": "soil-testing",
+   "sort": 2,
+   "art": "lab",
+   "en": {
+    "title": "Heavy-metal & residue tests",
+    "description": "Heavy metals and chemical residues in soil."
+   },
+   "ta": {
+    "title": "கன உலோக & எச்ச பரிசோதனை"
+   },
+   "productIds": [
+    "heavy-metals-residue-test"
+   ]
+  },
+  {
+   "id": "water-tests",
+   "categoryId": "soil-testing",
+   "sort": 3,
+   "art": "drop",
+   "en": {
+    "title": "Irrigation water tests",
+    "description": "Salinity, SAR and RSC of irrigation water."
+   },
+   "ta": {
+    "title": "பாசன நீர் பரிசோதனை"
+   },
+   "productIds": [
+    "water-quality-test"
+   ]
+  },
+  {
+   "id": "plant-tissue-tests",
+   "categoryId": "soil-testing",
+   "sort": 4,
+   "art": "leaf",
+   "en": {
+    "title": "Plant tissue analysis",
+    "description": "Leaf and petiole nutrient analysis."
+   },
+   "ta": {
+    "title": "இலை திசு பகுப்பாய்வு"
+   },
+   "productIds": [
+    "leaf-tissue-petiole-test"
+   ]
+  },
+  {
+   "id": "urea",
+   "categoryId": "fertilizer-shops",
+   "sort": 0,
+   "art": "bag",
+   "en": {
+    "title": "Urea",
+    "description": "Neem-coated urea bags."
+   },
+   "ta": {
+    "title": "யூரியா"
+   },
+   "productIds": [
+    "neem-coated-urea",
+    "fertilizer-neem-urea"
+   ]
+  },
+  {
+   "id": "dap",
+   "categoryId": "fertilizer-shops",
+   "sort": 1,
+   "art": "bag",
+   "en": {
+    "title": "DAP",
+    "description": "Di-ammonium phosphate 18:46:0."
+   },
+   "ta": {
+    "title": "டிஏபி"
+   },
+   "productIds": [
+    "dap-fertilizer",
+    "fertilizer-dap-50kg"
+   ]
+  },
+  {
+   "id": "potash",
+   "categoryId": "fertilizer-shops",
+   "sort": 2,
+   "art": "bag",
+   "en": {
+    "title": "Potash (MOP)",
+    "description": "Muriate of potash 0:0:60."
+   },
+   "ta": {
+    "title": "பொட்டாஷ் (MOP)"
+   },
+   "productIds": [
+    "mop-potash",
+    "fertilizer-mop-50kg"
+   ]
+  },
+  {
+   "id": "complex-water-soluble",
+   "categoryId": "fertilizer-shops",
+   "sort": 3,
+   "art": "bag",
+   "en": {
+    "title": "Complex & water-soluble fertilizers",
+    "description": "NPK complexes and drip / foliar grades."
+   },
+   "ta": {
+    "title": "கலப்பு & நீரில் கரையும் உரங்கள்"
+   },
+   "productIds": [
+    "fertilizer-complex-20-20-0-13",
+    "fertilizer-watersoluble-19-19-19",
+    "soluble-calcium-nitrate-boron"
+   ]
+  },
+  {
+   "id": "micronutrients",
+   "categoryId": "fertilizer-shops",
+   "sort": 4,
+   "art": "bag",
+   "en": {
+    "title": "Micronutrient mixtures",
+    "description": "Government-grade micronutrient mixtures."
+   },
+   "ta": {
+    "title": "நுண்ணூட்டக் கலவைகள்"
+   },
+   "productIds": [
+    "micronutrient-tn-grade4"
+   ]
+  },
+  {
+   "id": "bio-fertilizers",
+   "categoryId": "fertilizer-shops",
+   "sort": 5,
+   "art": "bottle",
+   "en": {
+    "title": "Bio-fertilizers",
+    "description": "Azospirillum, phosphobacteria and potash mobilizer."
+   },
+   "ta": {
+    "title": "உயிர் உரங்கள்"
+   },
+   "productIds": [
+    "biofertilizer-combo",
+    "biofertilizer-trio-combo"
+   ]
+  },
+  {
+   "id": "plant-protection",
+   "categoryId": "fertilizer-shops",
+   "sort": 6,
+   "art": "bottle",
+   "en": {
+    "title": "Bio-pesticides & plant protection",
+    "description": "Trichoderma, Pseudomonas, neem oil and fungicides."
+   },
+   "ta": {
+    "title": "உயிர் பூச்சிக்கொல்லி & பயிர் பாதுகாப்பு"
+   },
+   "productIds": [
+    "biopesticide-pack",
+    "biopesticide-trichoderma",
+    "biopesticide-pseudomonas",
+    "neem-oil-10000ppm",
+    "copper-oxychloride-50wp"
+   ]
+  },
+  {
+   "id": "compost-manure",
+   "categoryId": "organic-shops",
+   "sort": 0,
+   "art": "bag",
+   "en": {
+    "title": "Compost & manure",
+    "description": "Vermicompost and farmyard manure."
+   },
+   "ta": {
+    "title": "மண்புழு உரம் & தொழு உரம்"
+   },
+   "productIds": [
+    "vermicompost-50kg",
+    "organic-vermicompost-50kg",
+    "organic-decomposed-cow-manure"
+   ]
+  },
+  {
+   "id": "oil-cakes",
+   "categoryId": "organic-shops",
+   "sort": 1,
+   "art": "bag",
+   "en": {
+    "title": "Oil cakes",
+    "description": "Neem and castor cake manures."
+   },
+   "ta": {
+    "title": "புண்ணாக்கு"
+   },
+   "productIds": [
+    "neem-cake-manure",
+    "organic-neem-cake-25kg",
+    "organic-castor-cake-25kg"
+   ]
+  },
+  {
+   "id": "liquid-bio-inputs",
+   "categoryId": "organic-shops",
+   "sort": 2,
+   "art": "bottle",
+   "en": {
+    "title": "Panchagavya & jeevamrutham",
+    "description": "Fermented liquid organic inputs."
+   },
+   "ta": {
+    "title": "பஞ்சகவ்யம் & ஜீவாமிர்தம்"
+   },
+   "productIds": [
+    "panchagavya-5l",
+    "organic-panchagavya-5l",
+    "organic-jeevamrutham-10l"
+   ]
+  },
+  {
+   "id": "plant-tonics",
+   "categoryId": "organic-shops",
+   "sort": 3,
+   "art": "bottle",
+   "en": {
+    "title": "Plant tonics",
+    "description": "Seaweed extract and humic / fulvic acid."
+   },
+   "ta": {
+    "title": "பயிர் ஊக்கிகள்"
+   },
+   "productIds": [
+    "organic-seaweed-extract-1l",
+    "organic-humic-fulvic-1l"
+   ]
+  },
+  {
+   "id": "cold-pressed-oils",
+   "categoryId": "organic-shops",
+   "sort": 4,
+   "art": "bottle",
+   "en": {
+    "title": "Cold-pressed oils",
+    "description": "Wood-pressed edible oils."
+   },
+   "ta": {
+    "title": "மரச்செக்கு எண்ணெய்கள்"
+   },
+   "productIds": [
+    "cold-pressed-oils",
+    "organic-coldpressed-oil-combo"
+   ]
+  },
+  {
+   "id": "millets-health-foods",
+   "categoryId": "organic-shops",
+   "sort": 5,
+   "art": "grain",
+   "en": {
+    "title": "Millets & health foods",
+    "description": "Unpolished millets and moringa powder."
+   },
+   "ta": {
+    "title": "சிறுதானியங்கள் & ஆரோக்கிய உணவுகள்"
+   },
+   "productIds": [
+    "organic-millet-pack",
+    "organic-millet-combo-5kg",
+    "organic-moringa-powder-1kg"
+   ]
+  },
+  {
+   "id": "video-consultations",
+   "categoryId": "agri-consultants",
+   "sort": 0,
+   "art": "video",
+   "en": {
+    "title": "Online video consultations",
+    "description": "One-to-one agronomist consultations on Google Meet."
+   },
+   "ta": {
+    "title": "ஆன்லைன் வீடியோ ஆலோசனை"
+   },
+   "productIds": [
+    "agronomist-video-meet",
+    "agri-consultant-video-meet"
+   ]
+  },
+  {
+   "id": "nutrition-planning",
+   "categoryId": "agri-consultants",
+   "sort": 1,
+   "art": "leaf",
+   "en": {
+    "title": "Crop nutrition & fertigation plans",
+    "description": "Soil prescriptions and fertigation schedules."
+   },
+   "ta": {
+    "title": "பயிர் ஊட்டச்சத்து & உரப்பாசன திட்டம்"
+   },
+   "productIds": [
+    "crop-fertigation-plan",
+    "consultant-soil-prescription"
+   ]
+  },
+  {
+   "id": "irrigation-polyhouse-projects",
+   "categoryId": "agri-consultants",
+   "sort": 2,
+   "art": "drop",
+   "en": {
+    "title": "Drip & polyhouse projects",
+    "description": "Drip design, polyhouse planning and project reports."
+   },
+   "ta": {
+    "title": "சொட்டுநீர் & பசுமைக்குடில் திட்டங்கள்"
+   },
+   "productIds": [
+    "drip-polyhouse-planning",
+    "consultant-drip-irrigation",
+    "consultant-polyhouse-dpr"
+   ]
+  },
+  {
+   "id": "organic-certification",
+   "categoryId": "agri-consultants",
+   "sort": 3,
+   "art": "certificate",
+   "en": {
+    "title": "Organic certification advisory",
+    "description": "NPOP / PGS organic certification guidance."
+   },
+   "ta": {
+    "title": "இயற்கை சான்றிதழ் ஆலோசனை"
+   },
+   "productIds": [
+    "organic-certification-advisory",
+    "consultant-organic-certification"
+   ]
+  },
+  {
+   "id": "pest-helpline",
+   "categoryId": "agri-consultants",
+   "sort": 4,
+   "art": "bug",
+   "en": {
+    "title": "Pest emergency helpline",
+    "description": "Emergency pest and disease diagnosis."
+   },
+   "ta": {
+    "title": "பூச்சி அவசர உதவி"
+   },
+   "productIds": [
+    "helpline-pest-emergency"
+   ]
+  },
+  {
+   "id": "field-advisory",
+   "categoryId": "expert-services",
+   "sort": 0,
+   "art": "person",
+   "en": {
+    "title": "Field visits & crop planning",
+    "description": "Agronomist and horticulture field advisory."
+   },
+   "ta": {
+    "title": "வயல் வருகை & பயிர் திட்டமிடல்"
+   },
+   "productIds": [
+    "agronomist-consultation",
+    "horticulture-consultation"
+   ]
+  },
+  {
+   "id": "crop-protection-advisory",
+   "categoryId": "expert-services",
+   "sort": 1,
+   "art": "bug",
+   "en": {
+    "title": "Disease & pest advisory",
+    "description": "Disease diagnosis and integrated pest management."
+   },
+   "ta": {
+    "title": "நோய் & பூச்சி ஆலோசனை"
+   },
+   "productIds": [
+    "crop-disease-diagnosis",
+    "pest-mgmt-consultation"
+   ]
+  },
+  {
+   "id": "soil-organic-advisory",
+   "categoryId": "expert-services",
+   "sort": 2,
+   "art": "leaf",
+   "en": {
+    "title": "Soil fertility & organic advisory",
+    "description": "Nutrient prescriptions and organic farming guidance."
+   },
+   "ta": {
+    "title": "மண் வளம் & இயற்கை வேளாண் ஆலோசனை"
+   },
+   "productIds": [
+    "soil-fertility-consultation",
+    "organic-farming-guidance"
+   ]
+  },
+  {
+   "id": "drone-services",
+   "categoryId": "agri-tech",
+   "sort": 0,
+   "art": "drone",
+   "en": {
+    "title": "Drone spraying",
+    "description": "Drone spraying of pesticides, micronutrients and nano urea."
+   },
+   "ta": {
+    "title": "ட்ரோன் தெளிப்பு"
+   },
+   "productIds": [
+    "drone-spraying"
+   ]
+  },
+  {
+   "id": "digital-soil-survey",
+   "categoryId": "agri-tech",
+   "sort": 1,
+   "art": "map",
+   "en": {
+    "title": "Digital soil scan & land survey",
+    "description": "Instant soil scanning and RTK GPS surveys."
+   },
+   "ta": {
+    "title": "டிஜிட்டல் மண் ஆய்வு & நில அளவை"
+   },
+   "productIds": [
+    "soil-testing-tech",
+    "gps-land-surveying"
+   ]
+  },
+  {
+   "id": "precision-monitoring",
+   "categoryId": "agri-tech",
+   "sort": 2,
+   "art": "chart",
+   "en": {
+    "title": "Precision farming & crop monitoring",
+    "description": "Variable-rate nutrient plans and satellite / IoT monitoring."
+   },
+   "ta": {
+    "title": "துல்லிய வேளாண்மை & பயிர் கண்காணிப்பு"
+   },
+   "productIds": [
+    "precision-farming-consult",
+    "crop-monitoring"
+   ]
+  },
+  {
+   "id": "smart-irrigation",
+   "categoryId": "agri-tech",
+   "sort": 3,
+   "art": "chip",
+   "en": {
+    "title": "Smart irrigation controllers",
+    "description": "IoT motor controllers and automated irrigation."
+   },
+   "ta": {
+    "title": "ஸ்மார்ட் பாசனக் கட்டுப்பாடு"
+   },
+   "productIds": [
+    "smart-irrigation-setup"
+   ]
+  },
+  {
+   "id": "cleaning-grading",
+   "categoryId": "post-harvest",
+   "sort": 0,
+   "art": "grain",
+   "en": {
+    "title": "Cleaning & grading",
+    "description": "Pre-cleaning, de-stoning and optical grading."
+   },
+   "ta": {
+    "title": "சுத்தம் & தரம் பிரித்தல்"
+   },
+   "productIds": [
+    "grain-cleaning",
+    "grain-grading"
+   ]
+  },
+  {
+   "id": "milling-oil-extraction",
+   "categoryId": "post-harvest",
+   "sort": 1,
+   "art": "mill",
+   "en": {
+    "title": "Milling & oil extraction",
+    "description": "Paddy hulling and wood-pressed oil extraction."
+   },
+   "ta": {
+    "title": "அரவை & எண்ணெய் பிழிதல்"
+   },
+   "productIds": [
+    "rice-milling",
+    "oil-extraction-services"
+   ]
+  },
+  {
+   "id": "crop-drying",
+   "categoryId": "post-harvest",
+   "sort": 2,
+   "art": "sun",
+   "en": {
+    "title": "Crop drying",
+    "description": "Mechanical and solar crop drying."
+   },
+   "ta": {
+    "title": "பயிர் உலர்த்துதல்"
+   },
+   "productIds": [
+    "crop-drying"
+   ]
+  },
+  {
+   "id": "produce-cold-storage",
+   "categoryId": "post-harvest",
+   "sort": 3,
+   "art": "snow",
+   "en": {
+    "title": "Cold storage booking",
+    "description": "Temperature-controlled storage chambers."
+   },
+   "ta": {
+    "title": "குளிர்பதனக் கிடங்கு முன்பதிவு"
+   },
+   "productIds": [
+    "cold-storage-booking"
+   ]
+  },
+  {
+   "id": "lab-testing",
+   "categoryId": "testing-maintenance",
+   "sort": 0,
+   "art": "lab",
+   "en": {
+    "title": "Soil, water & seed testing",
+    "description": "Accredited laboratory tests."
+   },
+   "ta": {
+    "title": "மண், நீர் & விதை பரிசோதனை"
+   },
+   "productIds": [
+    "soil-testing-appt",
+    "water-quality-testing",
+    "seed-quality-testing"
+   ]
+  },
+  {
+   "id": "fertilizer-prescription",
+   "categoryId": "testing-maintenance",
+   "sort": 1,
+   "art": "leaf",
+   "en": {
+    "title": "Fertilizer prescriptions",
+    "description": "Crop-specific fertilizer and micronutrient prescriptions."
+   },
+   "ta": {
+    "title": "உரப் பரிந்துரைகள்"
+   },
+   "productIds": [
+    "fertilizer-recommendations"
+   ]
+  },
+  {
+   "id": "machinery-repair",
+   "categoryId": "testing-maintenance",
+   "sort": 2,
+   "art": "wrench",
+   "en": {
+    "title": "Machinery repair & servicing",
+    "description": "On-field repair and routine servicing of farm machines."
+   },
+   "ta": {
+    "title": "இயந்திரப் பழுது & பராமரிப்பு"
+   },
+   "productIds": [
+    "farm-machinery-repair",
+    "agri-equipment-maintenance"
+   ]
+  },
+  {
+   "id": "vehicle-hire",
+   "categoryId": "transport-logistics",
+   "sort": 0,
+   "art": "truck",
+   "en": {
+    "title": "Vehicle hire",
+    "description": "Tractor-trailers and goods vehicles."
+   },
+   "ta": {
+    "title": "வாகன வாடகை"
+   },
+   "productIds": [
+    "tractor-trailer-rental",
+    "goods-vehicle-booking"
+   ]
+  },
+  {
+   "id": "produce-haulage",
+   "categoryId": "transport-logistics",
+   "sort": 1,
+   "art": "truck",
+   "en": {
+    "title": "Produce haulage",
+    "description": "Farm-gate haulage and daily market transit."
+   },
+   "ta": {
+    "title": "விளைபொருள் போக்குவரத்து"
+   },
+   "productIds": [
+    "harvest-crop-transport",
+    "farm-to-market-transport"
+   ]
+  },
+  {
+   "id": "loading-labour",
+   "categoryId": "transport-logistics",
+   "sort": 2,
+   "art": "box",
+   "en": {
+    "title": "Loading & unloading",
+    "description": "Skilled loading and unloading labour."
+   },
+   "ta": {
+    "title": "ஏற்றுதல் & இறக்குதல்"
+   },
+   "productIds": [
+    "loading-unloading-services"
+   ]
+  },
+  {
+   "id": "pump-rental-repair",
+   "categoryId": "irrigation-services",
+   "sort": 0,
+   "art": "pump",
+   "en": {
+    "title": "Pump rental & repair",
+    "description": "Diesel / kerosene pump rental and motor repair."
+   },
+   "ta": {
+    "title": "பம்ப் வாடகை & பழுதுபார்ப்பு"
+   },
+   "productIds": [
+    "water-pump-rental",
+    "motor-pump-services"
+   ]
+  },
+  {
+   "id": "drip-sprinkler-installation",
+   "categoryId": "irrigation-services",
+   "sort": 1,
+   "art": "drop",
+   "en": {
+    "title": "Drip & sprinkler installation",
+    "description": "Design and installation of micro-irrigation."
+   },
+   "ta": {
+    "title": "சொட்டுநீர் & தெளிப்புநீர் அமைப்பு"
+   },
+   "productIds": [
+    "drip-irrigation-installation",
+    "sprinkler-system-installation"
+   ]
+  },
+  {
+   "id": "pipe-rental",
+   "categoryId": "irrigation-services",
+   "sort": 2,
+   "art": "pipe",
+   "en": {
+    "title": "Irrigation pipe rental",
+    "description": "HDPE and flexible pipe rental."
+   },
+   "ta": {
+    "title": "பாசனக் குழாய் வாடகை"
+   },
+   "productIds": [
+    "irrigation-pipe-rental"
+   ]
+  },
+  {
+   "id": "borewell-services",
+   "categoryId": "irrigation-services",
+   "sort": 3,
+   "art": "pipe",
+   "en": {
+    "title": "Borewell services",
+    "description": "Borewell flushing and camera inspection."
+   },
+   "ta": {
+    "title": "ஆழ்துளைக் கிணறு சேவைகள்"
+   },
+   "productIds": [
+    "borewell-pump-maintenance"
+   ]
+  },
+  {
+   "id": "multi-commodity-storage",
+   "categoryId": "cold-storage",
+   "sort": 0,
+   "art": "snow",
+   "en": {
+    "title": "Multi-commodity & deep-freeze storage",
+    "description": "Commercial cold storage and sub-zero storage."
+   },
+   "ta": {
+    "title": "பல்பொருள் & உறைநிலை சேமிப்பு"
+   },
+   "productIds": [
+    "cold-storage-commercial",
+    "deep-freeze-perishables"
+   ]
+  },
+  {
+   "id": "fruit-vegetable-storage",
+   "categoryId": "cold-storage",
+   "sort": 1,
+   "art": "snow",
+   "en": {
+    "title": "Fruit & vegetable storage",
+    "description": "Controlled-atmosphere and onion / potato storage."
+   },
+   "ta": {
+    "title": "பழம் & காய்கறி சேமிப்பு"
+   },
+   "productIds": [
+    "ca-fruit-storage",
+    "potato-onion-cold-room"
+   ]
+  },
+  {
+   "id": "seed-storage",
+   "categoryId": "cold-storage",
+   "sort": 2,
+   "art": "seed",
+   "en": {
+    "title": "Seed storage",
+    "description": "Climate-controlled certified seed vaults."
+   },
+   "ta": {
+    "title": "விதை சேமிப்பு"
+   },
+   "productIds": [
+    "seed-cold-storage"
+   ]
+  },
+  {
+   "id": "farm-gate-cold-rooms",
+   "categoryId": "cold-storage",
+   "sort": 3,
+   "art": "sun",
+   "en": {
+    "title": "Farm-gate cold rooms",
+    "description": "Solar-powered micro cold rooms."
+   },
+   "ta": {
+    "title": "பண்ணை குளிர் அறைகள்"
+   },
+   "productIds": [
+    "solar-micro-cold-room"
+   ]
+  },
+  {
+   "id": "sandhai-stalls",
+   "categoryId": "market-yard",
+   "sort": 0,
+   "art": "stall",
+   "en": {
+    "title": "Uzhavar Sandhai & FPO stalls",
+    "description": "Direct-retail and FPO aggregation stalls."
+   },
+   "ta": {
+    "title": "உழவர் சந்தை & FPO கடைகள்"
+   },
+   "productIds": [
+    "uzhavar-sandhai-stall",
+    "fpo-aggregation-stall"
+   ]
+  },
+  {
+   "id": "auction-slots",
+   "categoryId": "market-yard",
+   "sort": 1,
+   "art": "gavel",
+   "en": {
+    "title": "Auction & e-NAM slots",
+    "description": "RMC auctions, terminal auction bays and e-NAM assay."
+   },
+   "ta": {
+    "title": "ஏல & e-NAM இடங்கள்"
+   },
+   "productIds": [
+    "rmc-grain-auction-slot",
+    "wholesale-auction-bay",
+    "enam-quality-assay-slot"
+   ]
+  },
+  {
+   "id": "dispatch-yard",
+   "categoryId": "market-yard",
+   "sort": 2,
+   "art": "box",
+   "en": {
+    "title": "Sorting & dispatch yard",
+    "description": "Sorting, grading and dispatch bays."
+   },
+   "ta": {
+    "title": "தரம் பிரிப்பு & அனுப்பும் முற்றம்"
+   },
+   "productIds": [
+    "farm-dispatch-yard-slot"
+   ]
+  }
+ ]
+}

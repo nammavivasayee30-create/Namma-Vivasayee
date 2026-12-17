@@ -1,0 +1,53 @@
+/* Farm artwork and the few farm-specific pieces of the website's design. */
+
+/* ── Hero landscape ── */
+.fl { display: block; width: 100%; height: 100%; }
+.fl-sun { animation: fl-rise 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.fl-terrace { animation: fl-settle 1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.fl-birds { animation: fl-birds 26s linear infinite; }
+.fl-clump { animation: fl-sway 3.6s ease-in-out infinite alternate; }
+.fl-palm { transform-box: fill-box; transform-origin: 50% 100%; animation: fl-palm 7s ease-in-out infinite alternate; }
+
+@keyframes fl-rise { from { transform: translateY(90px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes fl-settle { from { transform: translateY(46px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes fl-sway { from { transform: rotate(-3.5deg); } to { transform: rotate(3.5deg); } }
+@keyframes fl-palm { from { transform: rotate(-1.2deg); } to { transform: rotate(1.4deg); } }
+@keyframes fl-birds { from { transform: translateX(0); } to { transform: translateX(-1100px); } }
+
+.hero-dawn {
+  background:
+    radial-gradient(1200px 420px at 75% 30%, rgba(255, 233, 163, 0.55), transparent 70%),
+    linear-gradient(180deg, #FFF4D1 0%, #F3F7E4 48%, #E4F0D3 100%);
+}
+.hero-title {
+  font-size: clamp(3.1rem, 9vw, 7rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+/* Headline words rise in once, line by line, after the fields settle. */
+.hero-line { display: block; animation: fl-settle 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+/* ── Furrow divider: a hand-drawn row line between list items ── */
+.furrow {
+  height: 10px;
+  background-repeat: repeat-x;
+  background-size: 60px 10px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='10'%3E%3Cpath d='M0 5 Q 15 1 30 5 T 60 5' fill='none' stroke='%2385A86B' stroke-opacity='0.45' stroke-width='1.6'/%3E%3C/svg%3E");
+}
+
+/* ── Growth path (seed → sprout → harvest) in "How it works" ── */
+.grow-path { stroke-dasharray: 6 8; animation: grow-dash 1.6s linear infinite; }
+@keyframes grow-dash { to { stroke-dashoffset: -28; } }
+
+/* ── Footer: paddy silhouette along the top edge ── */
+.footer-paddy {
+  height: 46px;
+  background-repeat: repeat-x;
+  background-size: 120px 46px;
+  background-position: bottom;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='46'%3E%3Cg fill='none' stroke='%231F4E2C' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 46 Q 10 26 2 14'/%3E%3Cpath d='M14 46 Q 16 22 24 8'/%3E%3Cpath d='M13 46 Q 13 24 13 4'/%3E%3Cpath d='M52 46 Q 48 30 40 22'/%3E%3Cpath d='M54 46 Q 58 28 66 18'/%3E%3Cpath d='M53 46 Q 53 28 55 14'/%3E%3Cpath d='M92 46 Q 88 26 80 16'/%3E%3Cpath d='M94 46 Q 98 24 108 12'/%3E%3Cpath d='M93 46 Q 93 22 91 6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fl-sun, .fl-terrace, .fl-birds, .fl-clump, .fl-palm, .hero-line, .grow-path { animation: none !important; }
+}

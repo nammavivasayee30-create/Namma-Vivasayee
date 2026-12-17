@@ -1,0 +1,10 @@
+crop,method,water_requirement_cm,water_saving_percent,yield_kg_ha,yield_increase_percent,water_use_efficiency_kg_ha_mm,source_url
+Banana,Drip,97.0,45.0,87500,52.0,90.2,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Banana,Surface,176.0,,57500,,32.67,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Sugarcane,Drip,94.0,56.0,170000,33.0,180.85,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Sugarcane,Furrow,215.0,,128000,,59.53,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Grapes,Drip,27.8,48.0,32500,23.0,116.9,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Grapes,Surface,53.2,,26400,,49.62,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Cotton,Drip,28.0,66.27,3250,25.0,116.1,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Cotton,Furrow,83.0,,2600,,31.33,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf
+Tomato,Drip,18.4,39.0,48000,50.0,260.86,https://tnagriculture.in/dashboard/CPG/21_Micro_Irrigation.pdf

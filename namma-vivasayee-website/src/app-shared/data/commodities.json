@@ -1,0 +1,476 @@
+{
+ "note": "Common Agmarknet vegetable and fruit names. `match` words classify any commodity name the feed returns (lower-case substring match); `en` is the display name we translate. Prices for names not listed still show, in English.",
+ "items": [
+  {
+   "en": "Tomato",
+   "cat": "veg",
+   "match": [
+    "tomato"
+   ],
+   "base": 24
+  },
+  {
+   "en": "Onion",
+   "cat": "veg",
+   "match": [
+    "onion"
+   ],
+   "base": 32
+  },
+  {
+   "en": "Small Onion",
+   "cat": "veg",
+   "match": [
+    "small onion",
+    "onion small"
+   ],
+   "base": 55
+  },
+  {
+   "en": "Potato",
+   "cat": "veg",
+   "match": [
+    "potato"
+   ],
+   "base": 26
+  },
+  {
+   "en": "Brinjal",
+   "cat": "veg",
+   "match": [
+    "brinjal"
+   ],
+   "base": 30
+  },
+  {
+   "en": "Bhindi (Ladies Finger)",
+   "cat": "veg",
+   "match": [
+    "bhindi",
+    "ladies finger",
+    "lady finger"
+   ],
+   "base": 34
+  },
+  {
+   "en": "Cabbage",
+   "cat": "veg",
+   "match": [
+    "cabbage"
+   ],
+   "base": 18
+  },
+  {
+   "en": "Cauliflower",
+   "cat": "veg",
+   "match": [
+    "cauliflower"
+   ],
+   "base": 30
+  },
+  {
+   "en": "Green Chilli",
+   "cat": "veg",
+   "match": [
+    "green chilli",
+    "chilli green"
+   ],
+   "base": 45
+  },
+  {
+   "en": "Carrot",
+   "cat": "veg",
+   "match": [
+    "carrot"
+   ],
+   "base": 40
+  },
+  {
+   "en": "Beetroot",
+   "cat": "veg",
+   "match": [
+    "beetroot",
+    "beet root"
+   ],
+   "base": 30
+  },
+  {
+   "en": "Bitter Gourd",
+   "cat": "veg",
+   "match": [
+    "bitter gourd",
+    "bitter guard"
+   ],
+   "base": 38
+  },
+  {
+   "en": "Bottle Gourd",
+   "cat": "veg",
+   "match": [
+    "bottle gourd",
+    "bottle guard"
+   ],
+   "base": 20
+  },
+  {
+   "en": "Ridge Gourd",
+   "cat": "veg",
+   "match": [
+    "ridge gourd",
+    "ridgeguard",
+    "ridge guard"
+   ],
+   "base": 36
+  },
+  {
+   "en": "Snake Gourd",
+   "cat": "veg",
+   "match": [
+    "snake gourd",
+    "snakeguard",
+    "snake guard"
+   ],
+   "base": 28
+  },
+  {
+   "en": "Pumpkin",
+   "cat": "veg",
+   "match": [
+    "pumpkin"
+   ],
+   "base": 16
+  },
+  {
+   "en": "Ash Gourd",
+   "cat": "veg",
+   "match": [
+    "ash gourd",
+    "ashgourd"
+   ],
+   "base": 18
+  },
+  {
+   "en": "Cucumber",
+   "cat": "veg",
+   "match": [
+    "cucumber",
+    "cucumbar"
+   ],
+   "base": 22
+  },
+  {
+   "en": "Drumstick",
+   "cat": "veg",
+   "match": [
+    "drumstick"
+   ],
+   "base": 70
+  },
+  {
+   "en": "Beans",
+   "cat": "veg",
+   "match": [
+    "beans"
+   ],
+   "base": 48
+  },
+  {
+   "en": "Cluster Beans",
+   "cat": "veg",
+   "match": [
+    "cluster beans"
+   ],
+   "base": 40
+  },
+  {
+   "en": "Radish",
+   "cat": "veg",
+   "match": [
+    "radish",
+    "raddish"
+   ],
+   "base": 22
+  },
+  {
+   "en": "Capsicum",
+   "cat": "veg",
+   "match": [
+    "capsicum"
+   ],
+   "base": 50
+  },
+  {
+   "en": "Coriander Leaves",
+   "cat": "veg",
+   "match": [
+    "coriander"
+   ],
+   "base": 60
+  },
+  {
+   "en": "Ginger",
+   "cat": "veg",
+   "match": [
+    "ginger"
+   ],
+   "base": 70
+  },
+  {
+   "en": "Garlic",
+   "cat": "veg",
+   "match": [
+    "garlic"
+   ],
+   "base": 120
+  },
+  {
+   "en": "Tapioca",
+   "cat": "veg",
+   "match": [
+    "tapioca"
+   ],
+   "base": 20
+  },
+  {
+   "en": "Sweet Potato",
+   "cat": "veg",
+   "match": [
+    "sweet potato"
+   ],
+   "base": 30
+  },
+  {
+   "en": "Elephant Yam",
+   "cat": "veg",
+   "match": [
+    "yam",
+    "suran"
+   ],
+   "base": 36
+  },
+  {
+   "en": "Colocasia",
+   "cat": "veg",
+   "match": [
+    "colacasia",
+    "colocasia"
+   ],
+   "base": 40
+  },
+  {
+   "en": "Green Peas",
+   "cat": "veg",
+   "match": [
+    "peas"
+   ],
+   "base": 60
+  },
+  {
+   "en": "Amaranthus",
+   "cat": "veg",
+   "match": [
+    "amaranthus"
+   ],
+   "base": 30
+  },
+  {
+   "en": "Raw Banana",
+   "cat": "veg",
+   "match": [
+    "banana - green",
+    "plantain",
+    "raw banana"
+   ],
+   "base": 25
+  },
+  {
+   "en": "Banana",
+   "cat": "fruit",
+   "match": [
+    "banana"
+   ],
+   "base": 35
+  },
+  {
+   "en": "Mango",
+   "cat": "fruit",
+   "match": [
+    "mango"
+   ],
+   "base": 60
+  },
+  {
+   "en": "Papaya",
+   "cat": "fruit",
+   "match": [
+    "papaya"
+   ],
+   "base": 22
+  },
+  {
+   "en": "Pomegranate",
+   "cat": "fruit",
+   "match": [
+    "pomegranate"
+   ],
+   "base": 110
+  },
+  {
+   "en": "Grapes",
+   "cat": "fruit",
+   "match": [
+    "grapes"
+   ],
+   "base": 70
+  },
+  {
+   "en": "Guava",
+   "cat": "fruit",
+   "match": [
+    "guava"
+   ],
+   "base": 45
+  },
+  {
+   "en": "Apple",
+   "cat": "fruit",
+   "match": [
+    "apple"
+   ],
+   "base": 120
+  },
+  {
+   "en": "Orange",
+   "cat": "fruit",
+   "match": [
+    "orange"
+   ],
+   "base": 60
+  },
+  {
+   "en": "Sweet Lime (Mosambi)",
+   "cat": "fruit",
+   "match": [
+    "mousambi",
+    "mosambi",
+    "sweet lime"
+   ],
+   "base": 50
+  },
+  {
+   "en": "Pineapple",
+   "cat": "fruit",
+   "match": [
+    "pineapple"
+   ],
+   "base": 45
+  },
+  {
+   "en": "Watermelon",
+   "cat": "fruit",
+   "match": [
+    "water melon",
+    "watermelon"
+   ],
+   "base": 15
+  },
+  {
+   "en": "Muskmelon",
+   "cat": "fruit",
+   "match": [
+    "musk melon",
+    "muskmelon"
+   ],
+   "base": 25
+  },
+  {
+   "en": "Sapota",
+   "cat": "fruit",
+   "match": [
+    "sapota",
+    "chikoo"
+   ],
+   "base": 40
+  },
+  {
+   "en": "Jackfruit",
+   "cat": "fruit",
+   "match": [
+    "jack fruit",
+    "jackfruit"
+   ],
+   "base": 30
+  },
+  {
+   "en": "Lemon",
+   "cat": "fruit",
+   "match": [
+    "lemon",
+    "lime"
+   ],
+   "base": 60
+  },
+  {
+   "en": "Amla",
+   "cat": "fruit",
+   "match": [
+    "amla",
+    "nelli"
+   ],
+   "base": 45
+  },
+  {
+   "en": "Coconut",
+   "cat": "fruit",
+   "match": [
+    "coconut"
+   ],
+   "base": 28
+  },
+  {
+   "en": "Custard Apple",
+   "cat": "fruit",
+   "match": [
+    "custard apple"
+   ],
+   "base": 70
+  },
+  {
+   "en": "Paddy",
+   "cat": "other",
+   "match": [
+    "paddy"
+   ]
+  },
+  {
+   "en": "Turmeric",
+   "cat": "other",
+   "match": [
+    "turmeric"
+   ]
+  },
+  {
+   "en": "Cotton",
+   "cat": "other",
+   "match": [
+    "cotton"
+   ]
+  },
+  {
+   "en": "Dry Chilli",
+   "cat": "other",
+   "match": [
+    "chilli red",
+    "dry chilli",
+    "chilli"
+   ]
+  },
+  {
+   "en": "Maize",
+   "cat": "other",
+   "match": [
+    "maize"
+   ]
+  }
+ ]
+}

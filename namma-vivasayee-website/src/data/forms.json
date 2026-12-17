@@ -1,0 +1,194 @@
+{
+  "note": "Form definitions for Uzhavar e-Sevai requests. The server copy (backend/internal/app/forms_spec.json) is generated from this file by `npm run i18n:merge`.",
+  "groups": [
+    { "id": "apply", "en": { "title": "Registration & booking" } },
+    { "id": "field", "en": { "title": "Field services" } },
+    { "id": "permits", "en": { "title": "Permissions & free saplings" } }
+  ],
+  "forms": [
+    {
+      "id": "beneficiary", "group": "apply", "icon": "id", "uzhavan": true,
+      "en": { "title": "Beneficiary registration", "desc": "Register once for subsidy schemes. The agri desk checks your details and tells you which schemes you can apply for." },
+      "fields": [
+        { "name": "name", "type": "text", "required": true, "prefill": "name", "en": { "label": "Farmer name" } },
+        { "name": "guardian", "type": "text", "en": { "label": "Father's / husband's name" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } },
+        { "name": "aadhaar_last4", "type": "text", "pattern": "^\\d{4}$", "en": { "label": "Last 4 digits of Aadhaar", "help": "We never ask for the full Aadhaar number here." } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "block", "type": "text", "required": true, "en": { "label": "Block / taluk" } },
+        { "name": "village", "type": "text", "required": true, "en": { "label": "Village" } },
+        { "name": "survey_no", "type": "text", "required": true, "en": { "label": "Survey number" } },
+        { "name": "land_acres", "type": "number", "required": true, "min": 0, "en": { "label": "Land (acres)" } },
+        { "name": "farmer_category", "type": "select", "required": true, "options": [
+          { "v": "marginal", "en": "Marginal (below 2.5 acres)" }, { "v": "small", "en": "Small (2.5–5 acres)" }, { "v": "other", "en": "Other (above 5 acres)" } ],
+          "en": { "label": "Farmer category" } },
+        { "name": "social_category", "type": "select", "options": [
+          { "v": "general", "en": "General" }, { "v": "bc", "en": "BC / MBC" }, { "v": "sc", "en": "SC" }, { "v": "st", "en": "ST" } ],
+          "en": { "label": "Community category", "help": "Some schemes give extra subsidy to SC/ST farmers." } },
+        { "name": "interests", "type": "checks", "options": [
+          { "v": "micro_irrigation", "en": "Drip / sprinkler" }, { "v": "machinery", "en": "Farm machinery" }, { "v": "solar_pump", "en": "Solar pump" },
+          { "v": "seeds", "en": "Seeds & inputs" }, { "v": "horticulture", "en": "Horticulture" }, { "v": "livestock", "en": "Livestock" } ],
+          "en": { "label": "Schemes you are interested in" } },
+        { "name": "land_photo", "type": "photo", "en": { "label": "Photo of chitta / land record", "help": "Optional — speeds up the check." } }
+      ]
+    },
+    {
+      "id": "input-booking", "group": "apply", "icon": "bag", "uzhavan": true,
+      "en": { "title": "Input pre-booking", "desc": "Book seeds, fertilizers, bio-fertilizers or farm machinery from the department before the season." },
+      "fields": [
+        { "name": "category", "type": "select", "required": true, "options": [
+          { "v": "seeds", "en": "Seeds" }, { "v": "fertilizer", "en": "Fertilizers" }, { "v": "biofertilizer", "en": "Bio-fertilizers" },
+          { "v": "micronutrient", "en": "Micronutrients" }, { "v": "plant_protection", "en": "Plant protection" }, { "v": "machinery", "en": "Farm machinery (Agricultural Engineering)" } ],
+          "en": { "label": "Category" } },
+        { "name": "item", "type": "text", "required": true, "en": { "label": "Item and variety", "help": "For example: paddy seed ADT 53, or power tiller." } },
+        { "name": "quantity", "type": "number", "required": true, "min": 0, "en": { "label": "Quantity" } },
+        { "name": "unit", "type": "select", "required": true, "options": [
+          { "v": "kg", "en": "kg" }, { "v": "bag", "en": "bags" }, { "v": "litre", "en": "litres" }, { "v": "packet", "en": "packets" }, { "v": "number", "en": "number" } ],
+          "en": { "label": "Unit" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "block", "type": "text", "required": true, "en": { "label": "Block / Agricultural Extension Centre" } },
+        { "name": "needed_by", "type": "date", "required": true, "en": { "label": "Needed by" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } }
+      ]
+    },
+    {
+      "id": "machinery-hire", "group": "field", "icon": "tractor", "uzhavan": true,
+      "en": { "title": "Hire farm machinery", "desc": "Book a tractor, harvester, tiller or sprayer for your field." },
+      "fields": [
+        { "name": "machine", "type": "select", "required": true, "options": [
+          { "v": "tractor_rotavator", "en": "Tractor with rotavator" }, { "v": "power_tiller", "en": "Power tiller" }, { "v": "paddy_harvester", "en": "Paddy harvester" },
+          { "v": "combine", "en": "Combine harvester" }, { "v": "transplanter", "en": "Paddy transplanter" }, { "v": "excavator", "en": "Excavator / JCB" },
+          { "v": "sprayer", "en": "Power sprayer" }, { "v": "drone", "en": "Drone spraying" } ],
+          "en": { "label": "Machine" } },
+        { "name": "date", "type": "date", "required": true, "en": { "label": "Date needed" } },
+        { "name": "acres", "type": "number", "required": true, "min": 0, "en": { "label": "Area (acres)" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "village", "type": "text", "required": true, "en": { "label": "Village" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } },
+        { "name": "notes", "type": "textarea", "en": { "label": "Notes", "help": "Crop, field access, preferred time." } }
+      ]
+    },
+    {
+      "id": "soil-test", "group": "field", "icon": "soil", "uzhavan": true,
+      "en": { "title": "Soil test booking", "desc": "Book a soil test for your field and get a soil health card with fertilizer advice." },
+      "fields": [
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "block", "type": "text", "required": true, "en": { "label": "Block" } },
+        { "name": "village", "type": "text", "required": true, "en": { "label": "Village" } },
+        { "name": "survey_no", "type": "text", "required": true, "en": { "label": "Survey number" } },
+        { "name": "subdivision", "type": "text", "en": { "label": "Sub-division number" } },
+        { "name": "next_crop", "type": "text", "en": { "label": "Crop you plan to grow" } },
+        { "name": "sample_ready", "type": "select", "required": true, "options": [
+          { "v": "yes", "en": "Yes, I have collected the sample" }, { "v": "no", "en": "No, please send someone to collect it" } ],
+          "en": { "label": "Is the soil sample ready?" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } }
+      ]
+    },
+    {
+      "id": "crop-registration", "group": "field", "icon": "sprout", "uzhavan": true,
+      "en": { "title": "Register my crop", "desc": "Tell us what you sowed and when. Your dashboard counts the days and the agri desk sends stage-wise advice." },
+      "fields": [
+        { "name": "crop", "type": "text", "required": true, "en": { "label": "Crop" } },
+        { "name": "variety", "type": "text", "en": { "label": "Variety" } },
+        { "name": "season", "type": "select", "required": true, "options": [
+          { "v": "kuruvai", "en": "Kuruvai (Jun–Sep)" }, { "v": "samba", "en": "Samba (Aug–Jan)" }, { "v": "thaladi", "en": "Thaladi (Oct–Feb)" },
+          { "v": "navarai", "en": "Navarai (Dec–Apr)" }, { "v": "kharif", "en": "Kharif" }, { "v": "rabi", "en": "Rabi" }, { "v": "summer", "en": "Summer" } ],
+          "en": { "label": "Season" } },
+        { "name": "sowing_date", "type": "date", "required": true, "en": { "label": "Sowing / planting date" } },
+        { "name": "acres", "type": "number", "required": true, "min": 0, "en": { "label": "Area (acres)" } },
+        { "name": "irrigation", "type": "select", "options": [
+          { "v": "canal", "en": "Canal" }, { "v": "well", "en": "Well / borewell" }, { "v": "tank", "en": "Tank" }, { "v": "drip", "en": "Drip / sprinkler" }, { "v": "rainfed", "en": "Rain-fed" } ],
+          "en": { "label": "Water source" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } }
+      ]
+    },
+    {
+      "id": "pest-report", "group": "field", "icon": "bug", "uzhavan": true,
+      "en": { "title": "Report a pest or disease", "desc": "Send photos of the affected crop. The agri desk replies with what it is and what to do." },
+      "fields": [
+        { "name": "crop", "type": "text", "required": true, "en": { "label": "Crop" } },
+        { "name": "problem", "type": "select", "required": true, "options": [
+          { "v": "insect", "en": "Insects" }, { "v": "disease", "en": "Disease (spots, rot, wilting)" }, { "v": "weed", "en": "Weeds" },
+          { "v": "nutrient", "en": "Yellowing / poor growth" }, { "v": "animal", "en": "Animals or birds" }, { "v": "unknown", "en": "Not sure" } ],
+          "en": { "label": "What do you see?" } },
+        { "name": "symptoms", "type": "textarea", "required": true, "en": { "label": "Describe the problem", "help": "Which part of the plant, since when, how much of the field." } },
+        { "name": "affected_acres", "type": "number", "min": 0, "en": { "label": "Area affected (acres)" } },
+        { "name": "photo1", "type": "photo", "required": true, "en": { "label": "Photo of the affected plant" } },
+        { "name": "photo2", "type": "photo", "en": { "label": "Another photo (close-up)" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "village", "type": "text", "en": { "label": "Village" } }
+      ]
+    },
+    {
+      "id": "crop-insurance", "group": "apply", "icon": "shield", "uzhavan": true,
+      "en": { "title": "Crop insurance help", "desc": "Get help to enrol, report a crop loss or check your claim." },
+      "fields": [
+        { "name": "request", "type": "select", "required": true, "options": [
+          { "v": "enrol", "en": "Help me enrol" }, { "v": "loss", "en": "Report a crop loss" }, { "v": "claim", "en": "Check my claim status" } ],
+          "en": { "label": "What do you need?" } },
+        { "name": "season", "type": "text", "required": true, "en": { "label": "Season and year", "help": "For example: Samba 2026-27." } },
+        { "name": "crop", "type": "text", "required": true, "en": { "label": "Crop" } },
+        { "name": "survey_no", "type": "text", "required": true, "en": { "label": "Survey number" } },
+        { "name": "acres", "type": "number", "min": 0, "en": { "label": "Area insured (acres)" } },
+        { "name": "loss_date", "type": "date", "en": { "label": "Date of loss (if any)" } },
+        { "name": "cause", "type": "select", "options": [
+          { "v": "flood", "en": "Flood / heavy rain" }, { "v": "drought", "en": "Drought" }, { "v": "cyclone", "en": "Cyclone / wind" },
+          { "v": "pest", "en": "Pest or disease" }, { "v": "other", "en": "Other" } ],
+          "en": { "label": "Cause of loss" } },
+        { "name": "loss_photo", "type": "photo", "en": { "label": "Photo of the damage" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } }
+      ]
+    },
+    {
+      "id": "atma-training", "group": "apply", "icon": "users", "uzhavan": true,
+      "en": { "title": "Training & demonstration", "desc": "Book a place in a farmer training, field demonstration or exposure visit." },
+      "fields": [
+        { "name": "kind", "type": "select", "required": true, "options": [
+          { "v": "training", "en": "Training" }, { "v": "demonstration", "en": "Field demonstration" }, { "v": "exposure", "en": "Exposure visit" } ],
+          "en": { "label": "Programme" } },
+        { "name": "topic", "type": "text", "required": true, "en": { "label": "Topic you want", "help": "For example: drip irrigation, organic farming, goat rearing." } },
+        { "name": "month", "type": "text", "en": { "label": "Preferred month" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "block", "type": "text", "en": { "label": "Block" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } }
+      ]
+    },
+    {
+      "id": "officer-visit", "group": "field", "icon": "user", "uzhavan": true,
+      "en": { "title": "Request an officer visit", "desc": "Ask the Assistant Agricultural / Horticultural Officer to visit your field." },
+      "fields": [
+        { "name": "reason", "type": "textarea", "required": true, "en": { "label": "Reason for the visit" } },
+        { "name": "date", "type": "date", "en": { "label": "Preferred date" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "village", "type": "text", "required": true, "en": { "label": "Village" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } }
+      ]
+    },
+    {
+      "id": "sapling-request", "group": "permits", "icon": "tree", "uzhavan": true,
+      "en": { "title": "Free saplings", "desc": "Request free tree saplings for your land under the Green Tamil Nadu mission." },
+      "fields": [
+        { "name": "count", "type": "number", "required": true, "min": 1, "en": { "label": "Number of saplings" } },
+        { "name": "species", "type": "text", "en": { "label": "Trees you would like", "help": "For example: teak, mahogany, neem, fruit trees." } },
+        { "name": "survey_no", "type": "text", "required": true, "en": { "label": "Survey number" } },
+        { "name": "acres", "type": "number", "min": 0, "en": { "label": "Land area (acres)" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "village", "type": "text", "required": true, "en": { "label": "Village" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } }
+      ]
+    },
+    {
+      "id": "palm-felling", "group": "permits", "icon": "palm", "uzhavan": true,
+      "en": { "title": "Palm tree felling permission", "desc": "Apply for permission to cut palm trees on your land." },
+      "fields": [
+        { "name": "trees", "type": "number", "required": true, "min": 1, "en": { "label": "Number of palm trees" } },
+        { "name": "reason", "type": "textarea", "required": true, "en": { "label": "Why must they be cut?" } },
+        { "name": "survey_no", "type": "text", "required": true, "en": { "label": "Survey number" } },
+        { "name": "district", "type": "district", "required": true, "en": { "label": "District" } },
+        { "name": "village", "type": "text", "required": true, "en": { "label": "Village" } },
+        { "name": "tree_photo", "type": "photo", "required": true, "en": { "label": "Photo of the trees" } },
+        { "name": "phone", "type": "tel", "required": true, "prefill": "phone", "en": { "label": "Mobile number" } }
+      ]
+    }
+  ]
+}

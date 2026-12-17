@@ -1,0 +1,99 @@
+/* Your original sign-in / sign-up base styles (from App.css), scoped to the auth pages
+   and re-coloured to the Namma Vivasayee theme through the variables in styles/theme.css. */
+.auth-scope .card-container {
+  background: var(--white);
+  border-radius: 18px;
+  border-top: 6px solid var(--green);
+  box-shadow: 0 10px 30px rgba(11, 42, 26, 0.08);
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+  margin: 2rem auto;
+}
+.auth-scope h1, .auth-scope h2, .auth-scope h3 { color: var(--text-primary); margin: 0 0 1rem; font-family: var(--font-display); }
+.auth-scope .title-center { text-align: center; }
+.auth-scope .form-group { margin-bottom: 1.25rem; text-align: left; }
+.auth-scope .form-group label { display: block; margin-bottom: 0.45rem; font-weight: 600; color: var(--text-primary); }
+.auth-scope .form-control {
+  width: 100%; padding: 0.75rem; border: 1.5px solid #b9dcc6; border-radius: 10px; font-size: 1rem;
+  font-family: inherit; transition: border-color 0.2s; min-height: 48px; background-color: var(--white); color: var(--ink);
+}
+.auth-scope .form-control:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px rgba(0, 112, 60, 0.18); }
+.auth-scope textarea.form-control { resize: vertical; min-height: 96px; }
+.auth-scope .btn { width: 100%; justify-content: center; min-height: 50px; font-size: 1rem; border-radius: 12px; }
+.auth-scope .btn-primary { background: var(--primary-color); color: var(--white); border: 0; }
+.auth-scope .btn-primary:hover { background: #005a30; }
+.auth-scope .btn-primary:disabled { opacity: 0.7; }
+.auth-scope .btn-outline { background: transparent; border: 2px solid var(--primary-color); color: var(--primary-color); }
+.auth-scope .btn-outline:hover:not(:disabled) { background: var(--green-soft); }
+.auth-scope .btn-link { background: none; border: 0; color: var(--primary-color); text-decoration: underline; padding: 0; min-height: auto; width: auto; font: inherit; font-weight: 600; cursor: pointer; }
+.auth-scope .btn-disabled { background: #eef2ef; border-color: #c9d6cd; color: var(--muted); cursor: not-allowed; }
+.auth-scope .error-text { color: var(--error); font-size: 0.875rem; margin-top: 0.25rem; display: block; }
+.auth-scope .optional-tag { font-size: 0.8rem; color: var(--gray); margin-left: 0.25rem; font-weight: normal; }
+.auth-scope .gate-note {
+  display: flex; align-items: center; gap: 10px; text-align: left; background: var(--yellow-tint); border: 1px solid #f0d24a;
+  border-radius: 12px; padding: 12px 14px; font-weight: 600; color: var(--ink); margin: 0 0 0.5rem;
+}
+@media (max-width: 600px) {
+  .auth-scope .card-container { margin: 1rem 0; padding: 1.5rem; border-radius: 14px; }
+}
+
+/* Inside the split auth layout */
+.auth-scope { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 64px 32px 32px; min-width: 0; }
+.auth-scope .card-container { box-shadow: none; border: 0; margin: 0 auto; padding: 8px; max-width: 480px; border-radius: 0; }
+.auth-scope .register-card { max-width: 560px; }
+.auth-scope .auth-page-container, .auth-scope .login-page-container, .auth-scope .register-page-container, .auth-scope .otp-page-container { min-height: 0; padding: 0; width: 100%; }
+.auth-scope .auth-title { font-size: 28px; letter-spacing: 0.04em; }
+.auth-scope .btn { border-radius: var(--r-sm); font-family: var(--font-head); }
+.auth-scope .form-control { border: 1px solid var(--line-strong); border-radius: var(--r-sm); }
+.auth-scope .divider span { background: var(--paper); }
+@media (max-width: 640px) { .auth-scope { padding: 56px 16px 24px; } }
+
+/* Compact single language dropdown pinned to top-right of the auth panel */
+.auth-lang-dropdown-bar {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  z-index: 5;
+  display: flex;
+  justify-content: flex-end;
+}
+@media (max-width: 640px) {
+  .auth-lang-dropdown-bar {
+    top: 12px;
+    right: 16px;
+  }
+}
+.auth-lang-dropdown-bar .lang--light {
+  min-height: 38px;
+  padding: 0 14px;
+  background: #ffffff;
+  border: 1.5px solid #c9dec2;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 158, 79, 0.08);
+  transition: all 0.2s ease;
+}
+.auth-lang-dropdown-bar .lang--light:hover {
+  border-color: var(--primary-color, #00703c);
+  box-shadow: 0 4px 12px rgba(0, 158, 79, 0.14);
+}
+.auth-lang-dropdown-bar select {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1a3824;
+  cursor: pointer;
+}
+
+/* Forgot Namma Vivasayee ID */
+.auth-scope .forgot-link { font-weight: 600; }
+.recover__lead { margin-bottom: 18px; line-height: 1.5; text-align: center; color: var(--text-secondary, #5a6b62); }
+.recover__captcha { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.recover__captcha img { border-radius: 10px; border: 1px solid var(--border-color, #e1e9e4); background: #f0f8f3; }
+.recover__capph { display: inline-block; width: 180px; height: 60px; border-radius: 10px; background: #f0f8f3; }
+.recover__note { margin-top: 14px; font-size: 13px; color: var(--text-secondary, #5a6b62); text-align: center; line-height: 1.5; }
+.recover__done { text-align: center; }
+.recover__label { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--primary-color, #00703c); }
+.recover__id { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 10px 0 4px; }
+.recover__id > span { font-family: var(--font-display); font-size: 32px; font-weight: 700; letter-spacing: 0.06em; color: var(--text-primary, #16241c); }
+.auth-scope .recover__id .btn { width: auto; min-height: 38px; }
+.recover__name { font-weight: 600; }

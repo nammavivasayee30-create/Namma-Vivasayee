@@ -1,0 +1,274 @@
+[
+ {
+  "en": "Tell me {what} — for example “fertilizer for 2 acres of paddy”.",
+  "ta": "{what} சொல்லுங்கள் — உதாரணம்: “2 ஏக்கர் நெல்லுக்கு உரம்”."
+ },
+ {
+  "en": "the crop and the land area",
+  "ta": "பயிரையும் நிலப் பரப்பையும்"
+ },
+ {
+  "en": "the land area (and your district)",
+  "ta": "நிலப் பரப்பையும் (உங்கள் மாவட்டத்தையும்)"
+ },
+ {
+  "en": "I could not find a matching scheme in the app's list. Try words like drip, machinery, solar pump, farm pond, insurance or PM-KISAN.",
+  "ta": "செயலியின் பட்டியலில் பொருந்தும் திட்டம் கிடைக்கவில்லை. சொட்டு நீர், இயந்திரம், சூரிய பம்பு, பண்ணைக் குட்டை, காப்பீடு, PM-KISAN போன்ற சொற்களுடன் கேளுங்கள்."
+ },
+ {
+  "en": "Eligibility",
+  "ta": "தகுதி"
+ },
+ {
+  "en": "Schemes that match (from the app's list, checked on {date}; the official site is final):",
+  "ta": "பொருந்தும் திட்டங்கள் (செயலியின் பட்டியல், {date} அன்று சரிபார்க்கப்பட்டது; அதிகாரப்பூர்வ தளமே இறுதி):"
+ },
+ {
+  "en": "I have filled the application card below from your profile — check it and tap Submit.",
+  "ta": "உங்கள் சுயவிவரத்திலிருந்து கீழே உள்ள விண்ணப்ப அட்டையை நிரப்பியுள்ளேன் — சரிபார்த்து “சமர்ப்பி” தட்டுங்கள்."
+ },
+ {
+  "en": "Say “apply for …” and I will fill the application for you.",
+  "ta": "“… க்கு விண்ணப்பி” என்று சொன்னால் விண்ணப்பத்தை நிரப்பித் தருகிறேன்."
+ },
+ {
+  "en": "Here is the crop calendar for your land, worked out from the verified durations and sowing windows:",
+  "ta": "சரிபார்க்கப்பட்ட காலம், விதைப்புப் பருவங்களின்படி உங்கள் நிலத்துக்கான பயிர் நாட்காட்டி:"
+ },
+ {
+  "en": "Your zone",
+  "ta": "உங்கள் மண்டலம்"
+ },
+ {
+  "en": "Tell me your district to see your zone's crops. These are all the crops with verified data:",
+  "ta": "உங்கள் மண்டலப் பயிர்களைக் காண மாவட்டத்தைச் சொல்லுங்கள். சரிபார்க்கப்பட்ட தரவுள்ள அனைத்துப் பயிர்கள்:"
+ },
+ {
+  "en": "Crops with verified durations and sowing windows:",
+  "ta": "சரிபார்க்கப்பட்ட காலம், விதைப்புப் பருவம் உள்ள பயிர்கள்:"
+ },
+ {
+  "en": "sowing window not stated",
+  "ta": "விதைப்புப் பருவம் குறிப்பிடப்படவில்லை"
+ },
+ {
+  "en": "Choose crops and months, e.g. “plan 2 acres Thanjavur: paddy June, groundnut December”.",
+  "ta": "பயிர்களையும் மாதங்களையும் சொல்லுங்கள், உதாரணம்: “2 ஏக்கர் தஞ்சாவூர் திட்டம்: நெல் ஜூன், நிலக்கடலை டிசம்பர்”."
+ },
+ {
+  "en": "TNAU gives several doses for this crop — which one fits your field?",
+  "ta": "இந்தப் பயிருக்கு TNAU பல அளவுகள் தருகிறது — உங்கள் வயலுக்கு எது பொருந்தும்?"
+ },
+ {
+  "en": "Ask again with a word from the one that fits, e.g. “short”, “hybrid”, “rainfed”.",
+  "ta": "பொருந்தும் வகையின் ஒரு சொல்லுடன் மீண்டும் கேளுங்கள், உதாரணம்: “short”, “hybrid”, “rainfed”."
+ },
+ {
+  "en": "Crops with verified doses",
+  "ta": "சரிபார்க்கப்பட்ட அளவுள்ள பயிர்கள்"
+ },
+ {
+  "en": "Fertilizer for your land, worked out from the verified dose:",
+  "ta": "சரிபார்க்கப்பட்ட அளவின்படி உங்கள் நிலத்துக்கான உரம்:"
+ },
+ {
+  "en": "Irrigation plan for your land from the verified schedule:",
+  "ta": "சரிபார்க்கப்பட்ட அட்டவணைப்படி உங்கள் நிலத்துக்கான பாசனத் திட்டம்:"
+ },
+ {
+  "en": "Fertilizer for your land",
+  "ta": "உங்கள் நிலத்துக்கான உரம்"
+ },
+ {
+  "en": "Irrigation plan",
+  "ta": "நீர்ப்பாசனத் திட்டம்"
+ },
+ {
+  "en": "Crop plan",
+  "ta": "பயிர்த் திட்டம்"
+ },
+ {
+  "en": "Scheme application",
+  "ta": "திட்ட விண்ணப்பம்"
+ },
+ {
+  "en": "Fertilizer",
+  "ta": "உரம்"
+ },
+ {
+  "en": "Bags",
+  "ta": "மூட்டைகள்"
+ },
+ {
+  "en": "Buy",
+  "ta": "வாங்க"
+ },
+ {
+  "en": "Gypsum",
+  "ta": "ஜிப்சம்"
+ },
+ {
+  "en": "When to apply",
+  "ta": "இடும் நேரம்"
+ },
+ {
+  "en": "days",
+  "ta": "நாட்கள்"
+ },
+ {
+  "en": "lakh litres",
+  "ta": "லட்சம் லிட்டர்"
+ },
+ {
+  "en": "Water for the season",
+  "ta": "பருவத்துக்கான நீர்"
+ },
+ {
+  "en": "litres a day on average",
+  "ta": "லிட்டர் நாளொன்றுக்குச் சராசரி"
+ },
+ {
+  "en": "Drip vs surface (trial)",
+  "ta": "சொட்டு நீர் vs பாய்ச்சல் (சோதனை)"
+ },
+ {
+  "en": "Drip",
+  "ta": "சொட்டு நீர்"
+ },
+ {
+  "en": "saves",
+  "ta": "சேமிப்பு"
+ },
+ {
+  "en": "yield +",
+  "ta": "மகசூல் +"
+ },
+ {
+  "en": "Critical stages",
+  "ta": "முக்கியக் கட்டங்கள்"
+ },
+ {
+  "en": "Irrigation dates",
+  "ta": "பாசனத் தேதிகள்"
+ },
+ {
+  "en": "Day",
+  "ta": "நாள்"
+ },
+ {
+  "en": "Rainfed",
+  "ta": "மானாவாரி"
+ },
+ {
+  "en": "Irrigated",
+  "ta": "பாசனம்"
+ },
+ {
+  "en": "Sow",
+  "ta": "விதைப்பு"
+ },
+ {
+  "en": "Harvest",
+  "ta": "அறுவடை"
+ },
+ {
+  "en": "Seed",
+  "ta": "விதை"
+ },
+ {
+  "en": "Guide-average yield",
+  "ta": "வழிகாட்டிச் சராசரி மகசூல்"
+ },
+ {
+  "en": "Name",
+  "ta": "பெயர்"
+ },
+ {
+  "en": "Note",
+  "ta": "குறிப்பு"
+ },
+ {
+  "en": "Check the details. Nothing is sent until you tap Submit; the request goes to the Namma Vivasayee agri desk, which follows up with the department.",
+  "ta": "விவரங்களைச் சரிபாருங்கள். “சமர்ப்பி” தட்டும் வரை எதுவும் அனுப்பப்படாது; கோரிக்கை நம்ம விவசாயி வேளாண் மேசைக்குச் செல்லும், அவர்கள் துறையுடன் தொடர்வார்கள்."
+ },
+ {
+  "en": "Submit application",
+  "ta": "விண்ணப்பத்தைச் சமர்ப்பி"
+ },
+ {
+  "en": "Submitting…",
+  "ta": "சமர்ப்பிக்கிறது…"
+ },
+ {
+  "en": "Submitted — reference {id}. Track it under Uzhavar Sevai → Schemes → My applications.",
+  "ta": "சமர்ப்பிக்கப்பட்டது — குறிப்பு எண் {id}. உழவர் சேவை → திட்டங்கள் → என் விண்ணப்பங்கள் பகுதியில் பாருங்கள்."
+ },
+ {
+  "en": "Sign in to submit",
+  "ta": "சமர்ப்பிக்க உள்நுழையுங்கள்"
+ },
+ {
+  "en": "Rice (transplanted) — short duration, Cauvery delta & Coimbatore tract, dry season",
+  "ta": "நெல் (நடவு) — குறுகிய காலம், காவிரி டெல்டா & கோவைப் பகுதி, வறண்ட பருவம்"
+ },
+ {
+  "en": "Rice (transplanted) — short duration, other tracts, dry season",
+  "ta": "நெல் (நடவு) — குறுகிய காலம், பிற பகுதிகள், வறண்ட பருவம்"
+ },
+ {
+  "en": "Rice (transplanted) — medium & long duration, wet season",
+  "ta": "நெல் (நடவு) — நடுத்தர & நீண்ட காலம், ஈரப் பருவம்"
+ },
+ {
+  "en": "Rice — hybrid",
+  "ta": "நெல் — ஒட்டு ரகம்"
+ },
+ {
+  "en": "Sorghum — irrigated (transplanted or direct-sown)",
+  "ta": "சோளம் — பாசனம் (நடவு அல்லது நேரடி விதைப்பு)"
+ },
+ {
+  "en": "Maize — irrigated (blanket)",
+  "ta": "மக்காச்சோளம் — பாசனம் (பொது அளவு)"
+ },
+ {
+  "en": "Maize — hybrid",
+  "ta": "மக்காச்சோளம் — ஒட்டு ரகம்"
+ },
+ {
+  "en": "Sugarcane — plant crop for sugar mills (TNAU expert system)",
+  "ta": "கரும்பு — ஆலைக்கான நடவுப் பயிர் (TNAU நிபுணர் அமைப்பு)"
+ },
+ {
+  "en": "Sugarcane — blanket dose, no soil test (TNAU nutrient page)",
+  "ta": "கரும்பு — மண் பரிசோதனை இல்லாத பொது அளவு (TNAU பக்கம்)"
+ },
+ {
+  "en": "Sugarcane — for jaggery (plant and ratoon)",
+  "ta": "கரும்பு — வெல்லத்திற்கு (நடவு & மறுதாம்பு)"
+ },
+ {
+  "en": "Groundnut — irrigated",
+  "ta": "நிலக்கடலை — பாசனம்"
+ },
+ {
+  "en": "Groundnut — rainfed",
+  "ta": "நிலக்கடலை — மானாவாரி"
+ },
+ {
+  "en": "Cotton — irrigated varieties MCU 5, MCU 12, MCU 13, Suvin, SVPR 2",
+  "ta": "பருத்தி — பாசன ரகங்கள் MCU 5, MCU 12, MCU 13, சுவின், SVPR 2"
+ },
+ {
+  "en": "Cotton — irrigated varieties MCU 7, SVPR 3 (also rice-fallow cotton)",
+  "ta": "பருத்தி — பாசன ரகங்கள் MCU 7, SVPR 3 (நெல் தரிசுப் பருத்தியும்)"
+ },
+ {
+  "en": "Cotton — hybrid TCHB 213",
+  "ta": "பருத்தி — ஒட்டு TCHB 213"
+ },
+ {
+  "en": "Cotton — rainfed SVPR 2 / KC 2",
+  "ta": "பருத்தி — மானாவாரி SVPR 2 / KC 2"
+ }
+]

@@ -1,0 +1,780 @@
+{
+ "beneficiary": [
+  {
+   "name": "name",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "guardian",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "aadhaar_last4",
+   "type": "text",
+   "required": false,
+   "pattern": "^\\d{4}$",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "block",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "survey_no",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "land_acres",
+   "type": "number",
+   "required": true,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "farmer_category",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "marginal",
+    "small",
+    "other"
+   ]
+  },
+  {
+   "name": "social_category",
+   "type": "select",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "general",
+    "bc",
+    "sc",
+    "st"
+   ]
+  },
+  {
+   "name": "interests",
+   "type": "checks",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "micro_irrigation",
+    "machinery",
+    "solar_pump",
+    "seeds",
+    "horticulture",
+    "livestock"
+   ]
+  },
+  {
+   "name": "land_photo",
+   "type": "photo",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "input-booking": [
+  {
+   "name": "category",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "seeds",
+    "fertilizer",
+    "biofertilizer",
+    "micronutrient",
+    "plant_protection",
+    "machinery"
+   ]
+  },
+  {
+   "name": "item",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "quantity",
+   "type": "number",
+   "required": true,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "unit",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "kg",
+    "bag",
+    "litre",
+    "packet",
+    "number"
+   ]
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "block",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "needed_by",
+   "type": "date",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "machinery-hire": [
+  {
+   "name": "machine",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "tractor_rotavator",
+    "power_tiller",
+    "paddy_harvester",
+    "combine",
+    "transplanter",
+    "excavator",
+    "sprayer",
+    "drone"
+   ]
+  },
+  {
+   "name": "date",
+   "type": "date",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "acres",
+   "type": "number",
+   "required": true,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "notes",
+   "type": "textarea",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "soil-test": [
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "block",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "survey_no",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "subdivision",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "next_crop",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "sample_ready",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "crop-registration": [
+  {
+   "name": "crop",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "variety",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "season",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "kuruvai",
+    "samba",
+    "thaladi",
+    "navarai",
+    "kharif",
+    "rabi",
+    "summer"
+   ]
+  },
+  {
+   "name": "sowing_date",
+   "type": "date",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "acres",
+   "type": "number",
+   "required": true,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "irrigation",
+   "type": "select",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "canal",
+    "well",
+    "tank",
+    "drip",
+    "rainfed"
+   ]
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "pest-report": [
+  {
+   "name": "crop",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "problem",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "insect",
+    "disease",
+    "weed",
+    "nutrient",
+    "animal",
+    "unknown"
+   ]
+  },
+  {
+   "name": "symptoms",
+   "type": "textarea",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "affected_acres",
+   "type": "number",
+   "required": false,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "photo1",
+   "type": "photo",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "photo2",
+   "type": "photo",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "crop-insurance": [
+  {
+   "name": "request",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "enrol",
+    "loss",
+    "claim"
+   ]
+  },
+  {
+   "name": "season",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "crop",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "survey_no",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "acres",
+   "type": "number",
+   "required": false,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "loss_date",
+   "type": "date",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "cause",
+   "type": "select",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "flood",
+    "drought",
+    "cyclone",
+    "pest",
+    "other"
+   ]
+  },
+  {
+   "name": "loss_photo",
+   "type": "photo",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "atma-training": [
+  {
+   "name": "kind",
+   "type": "select",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": [
+    "training",
+    "demonstration",
+    "exposure"
+   ]
+  },
+  {
+   "name": "topic",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "month",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "block",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "officer-visit": [
+  {
+   "name": "reason",
+   "type": "textarea",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "date",
+   "type": "date",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "sapling-request": [
+  {
+   "name": "count",
+   "type": "number",
+   "required": true,
+   "pattern": "",
+   "min": 1,
+   "options": []
+  },
+  {
+   "name": "species",
+   "type": "text",
+   "required": false,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "survey_no",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "acres",
+   "type": "number",
+   "required": false,
+   "pattern": "",
+   "min": 0,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ],
+ "palm-felling": [
+  {
+   "name": "trees",
+   "type": "number",
+   "required": true,
+   "pattern": "",
+   "min": 1,
+   "options": []
+  },
+  {
+   "name": "reason",
+   "type": "textarea",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "survey_no",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "district",
+   "type": "district",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "village",
+   "type": "text",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "tree_photo",
+   "type": "photo",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  },
+  {
+   "name": "phone",
+   "type": "tel",
+   "required": true,
+   "pattern": "",
+   "min": null,
+   "options": []
+  }
+ ]
+}

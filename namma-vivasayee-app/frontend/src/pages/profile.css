@@ -1,0 +1,403 @@
+/* My Profile — Vibrant & Colorful Agricultural Suite UI */
+.profile {
+  padding-bottom: 40px;
+}
+
+.welcome {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #d6f7e4 0%, #effcf4 100%);
+  border: 1.5px solid #5bc98b;
+  color: #09351e;
+  box-shadow: 0 8px 22px rgba(15, 107, 62, 0.12);
+}
+.welcome svg { flex: none; margin-top: 2px; color: #0f6b3e; }
+.welcome strong { font-family: var(--font-display); font-size: 19px; color: #09351e; }
+
+/* Hero Profile Card */
+.pcard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 22px;
+  align-items: stretch;
+  border: 1.5px solid #9bd9b5;
+  border-top: 5px solid #0f6b3e;
+  border-radius: 22px;
+  padding: 24px;
+  background: linear-gradient(135deg, #daf6e6 0%, #fffdf0 52%, #e5f8ee 100%);
+  box-shadow: 0 14px 34px rgba(15, 107, 62, 0.12);
+}
+.pcard__main { display: flex; gap: 20px; align-items: center; min-width: 0; }
+.pcard__avatar { position: relative; flex: none; }
+.pcard__avatar .avatar {
+  border: 4px solid #f5bd00;
+  box-shadow: 0 0 0 4px #0f6b3e, 0 10px 24px rgba(15, 107, 62, 0.28);
+}
+.pcard__logo {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  object-fit: contain;
+  background: #ffffff;
+  border: 2px solid #72c795;
+  box-shadow: 0 4px 12px rgba(15, 107, 62, 0.16);
+}
+.pcard__who { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.pcard__who h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #08301c;
+  line-height: 1.15;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.pcard__co { font-weight: 700; color: #0f6b3e; font-size: 16px; margin: 0; }
+.pcard__contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #2f5b44;
+  font-size: 14.5px;
+  font-weight: 600;
+  margin: 2px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.role-chip {
+  align-self: flex-start;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #d8f3e3, #bfead1);
+  color: #084726;
+  border: 1px solid #82cfa2;
+}
+.role-chip--farmer {
+  background: linear-gradient(135deg, #0d7a45, #18a55f);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(13, 122, 69, 0.3);
+}
+.role-chip--manufacturer {
+  background: linear-gradient(135deg, #f5bd00, #ff9f1c);
+  color: #1a1a1a;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(245, 189, 0, 0.32);
+}
+.role-chip--entrepreneur {
+  background: linear-gradient(135deg, #0e7490, #0d9488);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+}
+
+/* Namma Vivasayee Digital ID Card */
+.idcard {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 12px;
+  align-content: center;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #0a3822 0%, #0f6b3e 55%, #168754 100%);
+  color: #ffffff;
+  border-left: 7px solid #ffd026;
+  box-shadow: 0 10px 26px rgba(11, 56, 34, 0.28);
+}
+.idcard__label {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffe270;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.idcard__id {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.4vw, 31px);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.idcard__copy {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 0;
+  background: linear-gradient(135deg, #ffd43b, #f5bd00);
+  color: #0b2a1a;
+  font-weight: 800;
+  font-size: 13.5px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(245, 189, 0, 0.38);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+.idcard__copy:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 7px 16px rgba(245, 189, 0, 0.48);
+}
+.idcard__note {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: #d6f5e3;
+}
+.pcard__noid {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #e5f7ed, #f2fbf6);
+  border: 1px solid #9fd9b8;
+  color: #0b3b23;
+  font-size: 14px;
+  max-width: 420px;
+}
+
+/* Edit / Action Bar */
+.pbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff3c4 0%, #ffe699 100%);
+  border: 1.5px solid #f0c029;
+  box-shadow: 0 6px 16px rgba(245, 189, 0, 0.16);
+}
+.pbar__hint, .pbar__unlocked {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14.5px;
+  color: #5c4300;
+}
+.pbar__unlocked { color: #0b5d34; }
+.pbar__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Section Cards */
+.psec {
+  background: linear-gradient(180deg, #ffffff 0%, #f9fdfb 100%);
+  border: 1px solid #c5e3d1;
+  border-top: 4px solid #169452;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 8px 24px rgba(15, 107, 62, 0.07);
+}
+.psec:nth-of-type(2) {
+  border-top-color: #0d9488;
+}
+.psec:nth-of-type(3) {
+  border-top-color: #e6a100;
+}
+.psec h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: #08341e;
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #dcf0e4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.psec h2::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 22px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #0f6b3e, #24b468);
+}
+.psec:nth-of-type(2) h2::before {
+  background: linear-gradient(180deg, #0e7490, #14b8a6);
+}
+.psec:nth-of-type(3) h2::before {
+  background: linear-gradient(180deg, #d97706, #f5bd00);
+}
+.psec__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #785500;
+  background: #fff8e1;
+  border: 1px solid #f7dc88;
+  padding: 8px 12px;
+  border-radius: 10px;
+  align-self: flex-start;
+  margin: -2px 0 0;
+}
+
+/* Info Tiles Grid */
+.fields {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.fieldrow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  background: linear-gradient(135deg, #f0faf4 0%, #ffffff 100%);
+  border: 1px solid #cce7d7;
+  border-left: 4px solid #169452;
+  border-radius: 14px;
+  padding: 14px 16px;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+}
+.fieldrow:hover {
+  transform: translateY(-2px);
+  border-color: #7cc99c;
+  background: linear-gradient(135deg, #e2f7eb 0%, #ffffff 100%);
+  box-shadow: 0 6px 16px rgba(15, 107, 62, 0.1);
+}
+.fieldrow--wide { grid-column: 1 / -1; }
+.fieldrow dt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #166a3e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.fieldrow dd {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0a2417;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.fieldrow input,
+.fieldrow textarea,
+.fieldrow select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid #5cb883;
+  border-radius: 10px;
+  font-size: 15.5px;
+  background: #ffffff;
+  color: #0a2417;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.fieldrow input:focus,
+.fieldrow textarea:focus,
+.fieldrow select:focus {
+  outline: none;
+  border-color: #0f6b3e;
+  box-shadow: 0 0 0 3px rgba(15, 107, 62, 0.18);
+}
+.fieldrow textarea { padding: 10px 12px; resize: vertical; }
+.fieldrow input[aria-invalid="true"] { border-color: var(--danger); }
+.fieldrow.is-locked {
+  background: linear-gradient(135deg, #fff9ea 0%, #ffffff 100%);
+  border-color: #f0d88b;
+  border-left-color: #e5a912;
+}
+.fieldrow.is-locked dt {
+  color: #8a6100;
+}
+.fieldrow.is-locked dd {
+  color: #4f4320;
+}
+.perm {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #fef0c7;
+  color: #8a5a00;
+  border: 1px solid #f5d376;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Photo / Logo Upload Cards */
+.img-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.img-edit {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  background: linear-gradient(135deg, #eaf9f0 0%, #f1f9ff 100%);
+  border: 1px solid #b8e3ca;
+  border-left: 4px solid #169452;
+  border-radius: 14px;
+}
+.img-edit img,
+.img-edit .avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  object-fit: cover;
+  border: 2.5px solid #f5bd00;
+  box-shadow: 0 4px 12px rgba(15, 107, 62, 0.16);
+}
+.img-edit__label { font-weight: 800; color: #09351e; font-size: 15.5px; }
+.img-edit__state { color: #2b6647; font-size: 13.5px; font-weight: 600; margin-top: 2px; }
+.img-edit label.btn { cursor: pointer; margin-top: 8px; }
+
+.acc-pending {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff5d6, #fffaeb);
+  border: 1.5px solid #f3c84c;
+  color: #5c4300;
+}
+.acc-pending svg { flex: none; margin-top: 2px; }
+.acc-pending p { margin: 4px 0 0; font-size: 14px; }
+
+@media (max-width: 900px) {
+  .pcard { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .pcard { padding: 18px; border-radius: 18px; }
+  .pcard__main { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .pcard__who h1 { font-size: 23px; }
+  .idcard { padding: 16px; }
+  .idcard__id { font-size: 24px; }
+  .psec { padding: 18px; border-radius: 16px; }
+  .fields { grid-template-columns: 1fr; }
+  .pbar__actions { width: 100%; }
+  .pbar__actions .btn { flex: 1; }
+}
